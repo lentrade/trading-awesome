@@ -1,0 +1,11 @@
+name: Fear Gauge by Trifecta Signals
+url: https://trifectasignals.com/fear-gauge
+category: signals
+description: Daily close-based stock market fear gauge (0-100) published as a free JSON feed and updated after each market close.
+scope: U.S. equities market sentiment; Traditional markets; Research / automation
+api: '[API docs](https://github.com/trifectasignals/fear-gauge-feed) · Py/Go/PHP: —'
+pricing: Free; see [the feed repository](https://github.com/trifectasignals/fear-gauge-feed).
+repo: https://github.com/trifectasignals/fear-gauge-feed
+affiliation: vendor
+added: 2026-11-29
+last_verified: 2026-11-29
