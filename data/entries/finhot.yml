@@ -1,0 +1,11 @@
+name: FinHot
+url: https://finhot.wangdada8208.xyz/en
+category: signals
+description: Anonymous read-only REST and MCP API for bilingual Chinese and global financial news hot lists, event timelines, and daily, weekly, and monthly briefs.
+scope: China and global markets / financial news; Traditional markets; Research / automation
+api: '[API docs](https://finhot.wangdada8208.xyz/en/agent) · Py/Go/PHP: — · [MCP](https://github.com/wangdada8208/finhot-mcp)'
+pricing: Anonymous read-only access is free with no API key; commercial redistribution requires written permission; see [official pricing](https://finhot.wangdada8208.xyz/en/llms-full.txt).
+repo: https://github.com/wangdada8208/finhot-mcp
+affiliation: vendor
+added: 2026-12-05
+last_verified: 2026-12-05
