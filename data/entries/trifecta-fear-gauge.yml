@@ -1,0 +1,11 @@
+name: Trifecta Fear Gauge
+url: https://trifectasignals.com/fear-gauge
+category: signals
+description: Daily close-based U.S. stock market fear/greed gauge (0–100) built from six components, including momentum, volatility, breadth, and safe-haven demand; published as a keyless JSON and RSS feed with daily history since 2020.
+scope: U.S. equities market sentiment; Traditional markets; Research / automation
+api: '[API docs](https://github.com/trifectasignals/fear-gauge-feed) · Py/Go/PHP: —'
+pricing: Free; no API key or sign-up required.
+repo: https://github.com/trifectasignals/fear-gauge-feed
+affiliation: vendor
+added: 2026-12-08
+last_verified: 2026-12-08
