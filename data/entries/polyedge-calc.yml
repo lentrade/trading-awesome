@@ -1,0 +1,10 @@
+name: PolyEdge Calc
+url: https://vutantai95.github.io/paydesk-tools/tools/polyedge/
+category: portfolio-risk
+description: Client-side browser calculator and zero-dependency MIT Python CLI (polyedge-cli) for Polymarket and Kalshi binary EV, slippage-adjusted fractional Kelly sizing, multi-outcome Dutch-Book arbitrage, and cross-venue spread analysis.
+scope: Prediction markets; Polymarket & Kalshi; Position sizing & arbitrage; Research / automation
+api: 'Py: [polyedge-cli](https://github.com/vutantai95/polyedge-cli) ? JS/Go/PHP: ?'
+pricing: Free client-side web calculator and MIT Python CLI; optional $3 USDT lifetime Pro unlock for unlimited trade journal and CSV export.
+affiliation: vendor
+added: 2026-12-05
+last_verified: 2026-12-05
