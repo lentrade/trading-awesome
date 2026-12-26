@@ -48,6 +48,8 @@ def collect_links(entries) -> dict[str, list[tuple[str, bool]]]:
 
 
 def links_report(entries) -> tuple[str, bool]:
+    policy = load_policy().get("maintenance") or {}
+    status_exceptions = policy.get("link_status_exceptions") or {}
     links = collect_links(entries)
     with ThreadPoolExecutor(max_workers=12) as pool:
         results = dict(zip(links, pool.map(fetch, links)))
@@ -57,10 +59,11 @@ def links_report(entries) -> tuple[str, bool]:
         owners = links[url]
         names = ", ".join(sorted({n for n, _ in owners}))
         primary = any(is_primary for _, is_primary in owners)
-        if result.broken:
-            broken.append(f"| {names} | {'site' if primary else 'link'} | {url} | {neutralize(result.describe())} |")
-        elif result.unverifiable:
+        exception_statuses = status_exceptions.get(url, {}).get("statuses", ())
+        if result.unverifiable or result.status in exception_statuses:
             unverifiable.append(f"- {names}: {url} ({result.describe()})")
+        elif result.broken:
+            broken.append(f"| {names} | {'site' if primary else 'link'} | {url} | {neutralize(result.describe())} |")
         if primary and result.final_url and result.moved_domain:
             moved.append(f"| {names} | {url} | {neutralize(result.final_url)} |")
 
@@ -82,8 +85,7 @@ def links_report(entries) -> tuple[str, bool]:
         lines += ["## Broken links", "", "| Entry | Kind | URL | Result |", "| --- | --- | --- | --- |", *broken, ""]
     if unverifiable:
         lines += [
-            "<details><summary>Could not verify automatically (bot protection or rate limits): "
-            f"{len(unverifiable)}</summary>",
+            f"<details><summary>Could not verify automatically: {len(unverifiable)}</summary>",
             "",
             *unverifiable,
             "",

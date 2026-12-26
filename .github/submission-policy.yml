@@ -23,6 +23,14 @@ anomalies:
 maintenance:
   stale_after_days: 180
   repo_inactive_days: 365
+  # Report these HTTP responses as unverifiable for the exact URL.
+  link_status_exceptions:
+    https://trendspider.com/:
+      statuses: [502]
+      reason: The homepage loaded in a browser on December 26, 2026 (issue #20).
+    https://www.investopedia.com/:
+      statuses: [402]
+      reason: The homepage loaded in a browser on December 26, 2026 (issue #20).
   # Skip only the inactivity finding for these repository URLs.
   repo_inactivity_exceptions:
     https://github.com/matplotlib/mplfinance: >-
