@@ -1,0 +1,11 @@
+name: HistoricalData.net
+url: https://historicaldata.net/
+category: market-data
+description: Offers US stock and end-of-day option chain CSV archives with a public coverage API and open-source Python tools for local analysis.
+scope: US stocks, ETFs and listed options; Traditional markets; Research / automation
+api: '[API docs](https://historicaldata.net/api.html) · Py/Go/PHP: —'
+pricing: Free coverage API, samples and Python tools. One-time personal options archives cost $160 for 12 months or $580 for full history; see [official pricing](https://historicaldata.net/options.html).
+repo: https://github.com/HistoricalData-net/historicaldata-mcp
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26
