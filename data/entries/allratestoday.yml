@@ -1,0 +1,11 @@
+name: AllRatesToday
+url: https://allratestoday.com/
+category: market-data
+description: REST API for mid-market FX and official rate tables from 141 central banks and 68 tax and customs authorities, with historical data whose hourly `1d` series is modeled between two observations.
+scope: 160+ fiat currencies; central bank and tax and customs authority reference rates; Traditional markets; Forex / FX; Research / automation
+api: '[API docs](https://allratestoday.com/docs/) · Py: [official](https://github.com/AllRates-Today/exchange-rates-api/tree/main/sdks/python) · Go: [official](https://github.com/AllRates-Today/allratestoday-go) · PHP: [official](https://github.com/AllRates-Today/exchange-rates-api/tree/main/sdks/php) · JS: [official](https://github.com/AllRates-Today/exchange-rates-api/tree/main/sdks/javascript) · [MCP](https://github.com/AllRates-Today/mcp-server)'
+pricing: Free plan has a one-time quota that does not reset. Small is **€4.99/month** for the latest rates. Full history starts at **€9.99/month** on Medium ([official pricing](https://allratestoday.com/pricing/)).
+repo: https://github.com/AllRates-Today/exchange-rates-api
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26
