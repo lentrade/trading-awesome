@@ -10,8 +10,45 @@ from unittest.mock import Mock, patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from common import Entry, today  # noqa: E402
-from maintenance import stale_report  # noqa: E402
-from netcheck import latest_pypi_upload  # noqa: E402
+from maintenance import links_report, stale_report  # noqa: E402
+from netcheck import FetchResult, latest_pypi_upload  # noqa: E402
+
+
+class LinksReportTest(unittest.TestCase):
+    def test_browser_verified_statuses_are_unverifiable(self):
+        cases = {
+            "TrendSpider": ("https://trendspider.com/", 502),
+            "Investopedia": ("https://www.investopedia.com/", 402),
+            "Northstar": ("https://crypto.daan.gg/", 530),
+            "Other site": ("https://example.com/", 502),
+        }
+        entries = [Entry(Path("example.yml"), {"name": name, "url": url})
+                   for name, (url, _) in cases.items()]
+        results = {url: FetchResult(url, status=status, final_url=url) for url, status in cases.values()}
+        with patch("maintenance.fetch", side_effect=results.__getitem__):
+            body, findings = links_report(entries)
+
+        self.assertTrue(findings)
+        broken, unverified = body.split("<details>")
+        self.assertIn("| Northstar |", broken)
+        self.assertIn("| Other site |", broken)
+        for name in ("TrendSpider", "Investopedia"):
+            url, status = cases[name]
+            self.assertNotIn(name, broken)
+            self.assertIn(f"- {name}: {url} (HTTP {status})", unverified)
+
+    def test_other_statuses_and_domain_changes_still_count_as_findings(self):
+        url = "https://trendspider.com/"
+        entry = Entry(Path("trendspider.yml"), {"name": "TrendSpider", "url": url})
+        with patch("maintenance.fetch", return_value=FetchResult(url, status=404, final_url=url)):
+            body, findings = links_report([entry])
+        self.assertTrue(findings)
+        self.assertIn(f"| TrendSpider | site | {url} | HTTP 404 |", body)
+
+        with patch("maintenance.fetch", return_value=FetchResult(url, status=502, final_url="https://example.com/")):
+            body, findings = links_report([entry])
+        self.assertTrue(findings)
+        self.assertIn(f"| TrendSpider | {url} | https://example.com/ |", body)
 
 
 class PyPIUploadTest(unittest.TestCase):
