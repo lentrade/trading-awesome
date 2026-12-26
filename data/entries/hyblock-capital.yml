@@ -1,0 +1,9 @@
+name: Hyblock Capital
+url: https://hyblockcapital.com/
+category: crypto-intelligence
+description: Crypto market analytics terminal with a REST API for cross-exchange order book depth, open interest, funding rates, and estimated liquidation levels and heatmaps.
+scope: Crypto spot and perpetual futures; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[REST API v2 docs](https://docs.hyblockcapital.com/quickstart-2541130m0) · [MCP](https://hyblockcapital.com/mcp) · Go: [hyblock-go](https://github.com/tigusigalpa/hyblock-go) (community, MIT)'
+pricing: Free includes an API key for Tier 1 endpoints and 10 days of history. Advanced starts at **$69/month billed annually** and adds liquidation heatmaps and up to one year of API history on that billing plan ([pricing](https://hyblockcapital.com/pricing)).
+added: 2026-12-26
+last_verified: 2026-12-26
