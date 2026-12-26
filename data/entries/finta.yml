@@ -6,5 +6,7 @@ scope: Multi-asset technical analysis; Research
 api: 'Py: [official](https://github.com/peerchemist/finta) · Go/PHP: —'
 pricing: Open source.
 repo: https://github.com/peerchemist/finta
+status: deprecated
+deprecation_note: The maintainer archived the repository.
 added: 2026-09-12
-last_verified: 2026-09-12
+last_verified: 2026-12-26
