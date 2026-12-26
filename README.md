@@ -9,7 +9,7 @@
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
-> A curated directory of **<!-- BEGIN GENERATED:count -->221<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
+> A curated directory of **<!-- BEGIN GENERATED:count -->222<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
 
 Reliable trading infrastructure is a prerequisite for serious research and automation. This list makes it easier to compare **market-data APIs**, **brokerage APIs**, **crypto exchange APIs**, **forex platforms**, and **on-chain analytics tools** without treating fundamentally different products as interchangeable. It is intended as a practical discovery resource—not as an endorsement or a trading recommendation.
 
@@ -62,6 +62,7 @@ In addition to the main directory, this repository includes focused guides for s
 | --- | --- | --- |
 | 2026-12-26 | [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) | [11. Feature engineering & technical analysis](#11-feature-engineering--technical-analysis) |
 | 2026-12-26 | [Trifecta Oscillator](https://trifectasignals.com/oscillator) | [11. Feature engineering & technical analysis](#11-feature-engineering--technical-analysis) |
+| 2026-12-26 | [TradeCanvas](https://github.com/bonguynvan/tradecanvas) | [12. Financial visualization](#12-financial-visualization) |
 | 2026-12-26 | [Pine Strategies Backtested](https://github.com/xozxro/pine-strategies-backtested) | [8. Backtesting engines & trading frameworks](#8-backtesting-engines--trading-frameworks) |
 | 2026-12-26 | [HistoricalData.net](https://historicaldata.net/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
 | 2026-12-26 | [Charts](https://chartsgg.com/) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
@@ -69,7 +70,6 @@ In addition to the main directory, this repository includes focused guides for s
 | 2026-12-26 | [AlphaSift](https://alphasift.zhulinsen.tech/) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
 | 2026-12-26 | [AlphaOSINT US Congress Trading API](https://alphaosint.com/sources/congress-financial-disclosures/) | [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) |
 | 2026-12-26 | [AllRatesToday](https://allratestoday.com/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
-| 2026-12-22 | [Moon Catcher Wire](https://www.mooncatcherwire.com/) | [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) |
 <!-- END GENERATED:recent -->
 
 Want to add a service? Use the [submission form](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml); see [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
@@ -402,6 +402,7 @@ Visualization libraries differ from data vendors: most render data that you must
 | **[mplfinance](https://github.com/matplotlib/mplfinance)** | Matplotlib-based Python package for candlestick, OHLC, volume, overlays, panels, and static financial charts. | Research visualization; notebooks; reports | Py: [official repository](https://github.com/matplotlib/mplfinance) · Go/PHP: — | Open source. |
 | **[Perspective](https://perspective-dev.github.io/)** | Streaming analytics and visualization component (originally open-sourced via FINOS) for large, live-updating datasets in browser dashboards. | Streaming dashboards; time series; Research / automation | [Docs](https://perspective-dev.github.io/guide/) · JS/TS/Py: [official](https://github.com/perspective-dev/perspective) · Go/PHP: — | Open source under Apache 2.0. |
 | **[Plotly](https://plotly.com/)** | Interactive graphing ecosystem with candlestick, OHLC, time-series, statistical, and dashboard-friendly charts. | Research visualization; dashboards; financial reporting | [Python docs](https://plotly.com/python/) · Py: [official](https://github.com/plotly/plotly.py) · JS: [official](https://github.com/plotly/plotly.js) | Open-source graphing libraries; commercial hosting and enterprise products are separate. |
+| **[TradeCanvas](https://github.com/bonguynvan/tradecanvas)** | Embeddable TypeScript library for financial charts with technical indicators, drawing tools, synchronized charts, and simulated orders during historical bar replay. | Web charting with user-supplied market data; Research / automation | [Getting started](https://github.com/bonguynvan/tradecanvas#up-and-running-in-a-minute) · JS/TS: [`@tradecanvas/chart`](https://github.com/bonguynvan/tradecanvas/tree/main/packages/library) | Open source under [MIT](https://github.com/bonguynvan/tradecanvas/blob/main/LICENSE). |
 | **[TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/)** | Compact open-source JavaScript library for responsive, streaming financial charts using custom data. | Web charting; candlesticks; time series; Research / automation | [Docs](https://tradingview.github.io/lightweight-charts/) · JS/TS: official · no market data included | Open source under Apache 2.0. |
 <!-- END GENERATED:table:visualization -->
 
