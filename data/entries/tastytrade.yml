@@ -1,10 +1,9 @@
 name: tastytrade
 url: https://tastytrade.com/
 category: brokerage
-description: Active-trader brokerage emphasizing U.S. options and futures, with a public developer platform and Python SDK.
+description: Brokerage focused on U.S. options and futures, with a public REST API for orders, market data, and account management.
 scope: U.S. stocks / ETFs / options / futures; crypto; Brokerage / execution
-api: '[Developer docs](https://developer.tastytrade.com/) · Py: [official](https://github.com/tastytrade/tastytrade-sdk-python) · Go: — · PHP: —'
-pricing: 'U.S. stocks/ETFs: $0 commission; public options pricing is **$1/contract, capped at $10/leg**; other product fees apply.'
-repo: https://github.com/tastytrade/tastytrade-sdk-python
+api: '[Official REST API docs](https://developer.tastytrade.com/)'
+pricing: 'U.S. stocks and ETFs have $0 commission. Equity options cost **$1/contract to open, capped at $10/leg**, with $0 closing commission. Other fees apply ([official fees](https://tastytrade.com/commissions-and-fees/)).'
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26

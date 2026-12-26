@@ -6,5 +6,7 @@ scope: Tabular and temporal ML; alternative data; Research
 api: '[Docs](https://featuretools.alteryx.com/en/stable/) · Py: [official](https://github.com/alteryx/featuretools) · Go/PHP: —'
 pricing: Open source; managed compute is not included.
 repo: https://github.com/alteryx/featuretools
+status: deprecated
+deprecation_note: Alteryx archived the repository and ended maintenance.
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26
