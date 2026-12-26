@@ -1,0 +1,11 @@
+name: TradeCanvas
+url: https://github.com/bonguynvan/tradecanvas
+category: visualization
+description: Embeddable TypeScript library for financial charts with technical indicators, drawing tools, synchronized charts, and simulated orders during historical bar replay.
+scope: Web charting with user-supplied market data; Research / automation
+api: '[Getting started](https://github.com/bonguynvan/tradecanvas#up-and-running-in-a-minute) · JS/TS: [`@tradecanvas/chart`](https://github.com/bonguynvan/tradecanvas/tree/main/packages/library)'
+pricing: Open source under [MIT](https://github.com/bonguynvan/tradecanvas/blob/main/LICENSE).
+repo: https://github.com/bonguynvan/tradecanvas
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26
