@@ -6,5 +6,6 @@ scope: Forex / FX; CFDs; broker-dependent multi-asset execution
 api: '[Open API docs](https://help.ctrader.com/open-api/) · Py: [official SDK source](https://github.com/spotware/OpenApiPy) and [installation](https://help.ctrader.com/open-api/python-SDK/python-sdk-index/) · Go: [community](https://github.com/diegobernardes/ctrader) · PHP: —'
 pricing: Core platform access is typically provided by brokers. cBots and indicators have free or paid listings in the [cTrader Store](https://ctrader.com/guide), and copy-trading fees vary by strategy.
 repo: https://github.com/spotware/OpenApiPy
+repo_role: sdk
 added: 2026-07-27
 last_verified: 2026-12-26

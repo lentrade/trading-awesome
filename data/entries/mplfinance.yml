@@ -6,5 +6,6 @@ scope: Research visualization; notebooks; reports
 api: 'Py: [official repository](https://github.com/matplotlib/mplfinance) · Go/PHP: —'
 pricing: Open source.
 repo: https://github.com/matplotlib/mplfinance
+pypi: mplfinance
 added: 2026-07-27
 last_verified: 2026-07-27

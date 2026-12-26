@@ -37,6 +37,8 @@ ENTRY_FIELDS = (
     "api",
     "pricing",
     "repo",
+    "repo_role",
+    "pypi",
     "status",
     "deprecation_note",
     "affiliation",
@@ -56,6 +58,8 @@ REQUIRED_FIELDS = (
 )
 STATUSES = ("active", "deprecated")
 AFFILIATIONS = ("none", "vendor", "other")
+REPO_ROLES = ("project", "sdk")
+PYPI_NAME_RE = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?")
 
 COVERAGE_LABELS = (
     "Crypto — spot / on-chain / DeFi",
