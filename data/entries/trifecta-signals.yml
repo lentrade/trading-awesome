@@ -1,0 +1,11 @@
+name: Trifecta Signals
+url: https://trifectasignals.com/api
+category: market-data
+description: Public JSON feeds for 44 U.S. household and consumer statistics and trailing 1- and 3-year Sharpe ratios, annualized returns, and annualized volatility for covered U.S. stocks and ETFs.
+scope: Consumer Health rebuilt weekly; series update on source schedules; Sharpe refreshes daily after close for stocks and weekly on Wednesdays for ETFs; Traditional markets; Research / automation
+api: '[OpenAPI spec](https://github.com/trifectasignals/public-api/blob/main/openapi.yaml) · [Consumer Health JSON](https://trifectasignals.com/consumer-health-data.json) · [Sharpe Ratio Lookup JSON](https://trifectasignals.com/sharpe-lookup.json)'
+pricing: Both feeds are free with no account or API key. [Attribution](https://trifectasignals.com/api) is required.
+repo: https://github.com/trifectasignals/public-api
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26
