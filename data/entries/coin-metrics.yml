@@ -3,8 +3,8 @@ url: https://www.talos.com/our-solutions/data/overview
 category: crypto-intelligence
 description: Institutional digital-asset market and network-data service, now presented within Talos data solutions.
 scope: Crypto — spot / on-chain; reference rates; indexes
-api: '[API docs](https://docs.coinmetrics.io/api/v4/) · Py: [official](https://github.com/coinmetrics/api-client-python) · Go: — · PHP: —'
-pricing: Community access exists for selected data; commercial pricing is contact sales.
+api: '[API getting started guide](https://kb.talostrading.com/coinmetrics/getting-started) · Py: [official client docs](https://kb.talostrading.com/coinmetrics/python-api-client)'
+pricing: Selected data is available through the free Community API. Commercial access is available through [Talos](https://www.talos.com/our-solutions/data/overview).
 repo: https://github.com/coinmetrics/api-client-python
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26
