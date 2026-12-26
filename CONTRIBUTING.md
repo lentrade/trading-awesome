@@ -139,6 +139,8 @@ Typical review time is **3–7 days**.
 
 ## Removal and deprecation
 
+Maintainers can record evidence of ongoing support under `maintenance.repo_inactivity_exceptions` in the [submission policy](.github/submission-policy.yml). Maintenance skips the inactivity check for those repository URLs and still reports archived, moved, or missing repositories.
+
 An entry is removed or marked deprecated when:
 
 - Its links stay broken for **30 days** of weekly checks

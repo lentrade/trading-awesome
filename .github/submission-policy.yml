@@ -23,6 +23,11 @@ anomalies:
 maintenance:
   stale_after_days: 180
   repo_inactive_days: 365
+  # Skip only the inactivity finding for these repository URLs.
+  repo_inactivity_exceptions:
+    https://github.com/matplotlib/mplfinance: >-
+      Maintainer Daniel Goldfarb responded to a user issue on September 4, 2026.
+      https://github.com/matplotlib/mplfinance/issues/690#issuecomment-5534293233
 
 # GitHub logins and registrable domains (example.com) that may not submit or be listed.
 blocked_users: []

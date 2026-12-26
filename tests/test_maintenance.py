@@ -87,6 +87,21 @@ class StaleReportTest(unittest.TestCase):
         self.assertIn("repository is archived", body)
         self.assertNotIn("no pushes", body)
 
+    def test_inactivity_exception_preserves_other_findings(self):
+        policy = {"maintenance": {"repo_inactivity_exceptions": {self.repo: "Maintainer answered a user issue."}}}
+        with patch("maintenance.load_policy", return_value=policy):
+            body, findings = stale_report([self.entry], self.gh)
+            self.assertFalse(findings)
+            self.assertNotIn("no pushes", body)
+
+            self.entry.data["last_verified"] = today() - dt.timedelta(days=181)
+            self.gh.repo_info.return_value["archived"] = True
+            body, findings = stale_report([self.entry], self.gh)
+        self.assertTrue(findings)
+        self.assertIn("Not verified", body)
+        self.assertIn("repository is archived", body)
+        self.assertNotIn("no pushes", body)
+
     def test_sdk_repository_problems_remain_visible(self):
         self.entry.data["repo_role"] = "sdk"
         self.gh.repo_info.return_value.update(archived=True, html_url="https://github.com/new/project")
