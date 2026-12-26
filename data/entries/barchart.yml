@@ -3,8 +3,8 @@ url: https://www.barchart.com/
 category: market-data
 description: Market-data, news, charting, and OnDemand API provider with extensive exchange and reference-data coverage.
 scope: Traditional markets; Forex / FX; crypto
-api: '[OnDemand API](https://www.barchart.com/ondemand/api) · Py: [official](https://github.com/barchart/barchart-ondemand-client-python) · Go: — · PHP: [official](https://github.com/barchart/barchart-ondemand-client-php)'
-pricing: Data packages and OnDemand access vary; public end-of-day data is listed from **$49/month**.
+api: '[OnDemand API docs](https://docs.barchart.com/ondemand/) · Py: [official client](https://github.com/barchart/barchart-ondemand-client-python) (latest release in April 2023) · PHP: [official](https://github.com/barchart/barchart-ondemand-client-php)'
+pricing: OnDemand pricing depends on data usage. A limited trial is available ([official OnDemand overview](https://www.barchart.com/solutions/services/ondemand)).
 repo: https://github.com/barchart/barchart-ondemand-client-python
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26
