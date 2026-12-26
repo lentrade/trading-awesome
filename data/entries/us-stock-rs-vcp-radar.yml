@@ -1,0 +1,11 @@
+name: US Stock RS VCP Radar
+url: https://github.com/farapril/-us-stock-rs-vcp-radar-
+category: feature-engineering
+description: Python screener for Mark Minervini's eight-point Trend Template with relative strength rankings within the scanned ticker list and a market regime filter based on the 200-day moving averages of QQQ and SPY.
+scope: U.S. equities; technical screening; Traditional markets; Research / automation
+api: 'No public API identified · Py: [source script](https://github.com/farapril/-us-stock-rs-vcp-radar-/blob/main/free_trend_template_lite.py) · Go/PHP: —'
+pricing: Free and open source under the [MIT license](https://github.com/farapril/-us-stock-rs-vcp-radar-/blob/main/LICENSE).
+repo: https://github.com/farapril/-us-stock-rs-vcp-radar-
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26
