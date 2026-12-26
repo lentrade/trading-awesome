@@ -98,6 +98,7 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
     policy = (load_policy().get("maintenance") or {})
     stale_after = int(policy.get("stale_after_days", 180))
     inactive_days = int(policy.get("repo_inactive_days", 365))
+    inactivity_exceptions = policy.get("repo_inactivity_exceptions") or {}
 
     stale = []
     for entry in entries:
@@ -114,7 +115,8 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
             repo = data.get("repo")
             if not repo or data.get("status") == "deprecated":
                 continue
-            threshold = None if data.get("repo_role") == "sdk" else inactive_days
+            check_inactivity = data.get("repo_role") != "sdk" and repo not in inactivity_exceptions
+            threshold = inactive_days if check_inactivity else None
             package = data.get("pypi") if threshold is not None else None
             if package and package not in uploads:
                 uploads[package] = latest_pypi_upload(package)
