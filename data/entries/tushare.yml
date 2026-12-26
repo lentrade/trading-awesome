@@ -6,5 +6,6 @@ scope: Traditional markets; China markets
 api: '[Pro API docs](https://tushare.pro/document/2) · Py: [official installation guide](https://tushare.pro/document/1?doc_id=7) and [source](https://github.com/waditu/tushare)'
 pricing: Free tier with point system; higher-rate Pro access is paid.
 repo: https://github.com/waditu/tushare
+pypi: tushare
 added: 2026-09-12
 last_verified: 2026-12-26

@@ -6,5 +6,6 @@ scope: Forex / FX; CFDs and region-dependent instruments; Brokerage / execution
 api: '[REST v20 docs](https://developer.oanda.com/rest-live-v20/introduction/) · Py: [legacy official wrapper](https://github.com/oanda/v20-python) and [OANDA examples](https://developer.oanda.com/rest-live-v20/sample-code/)'
 pricing: Spread, commission, financing, and product availability are jurisdiction-specific; [official pricing](https://www.oanda.com/) applies by entity.
 repo: https://github.com/oanda/v20-python
+repo_role: sdk
 added: 2026-07-27
 last_verified: 2026-12-26

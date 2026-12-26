@@ -4,8 +4,8 @@ Commands:
     links           Check every link; report broken links and primary sites that now
                     redirect to a different domain (a common sign of a hijacked or
                     sold domain).
-    stale           Report entries not verified recently and source repositories that
-                    are archived, missing, or inactive.
+    stale           Report entries not verified recently, repository problems, and
+                    projects without recent pushes or PyPI uploads.
     publish-readme  Regenerate README.md and commit it to the default branch if it
                     changed (used after merges, with the GitHub App token).
 
@@ -25,7 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 from build_readme import render
 from common import README_FILE, as_date, load_categories, load_entries, load_policy, today
 from github_api import GitHub, GitHubError, neutralize
-from netcheck import fetch, repo_health
+from netcheck import fetch, latest_pypi_upload, repo_health
 from policy import links_in
 
 REPORTS = {
@@ -108,12 +108,19 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
 
     repo_problems = []
     if gh is not None:
+        uploads = {}
         for entry in entries:
-            repo = entry.data.get("repo")
-            if repo and entry.data.get("status") != "deprecated":
-                problems = repo_health(gh, repo, inactive_days=inactive_days)
-                if problems:
-                    repo_problems.append(f"| {entry.name} | {repo} | {'; '.join(problems)} |")
+            data = entry.data
+            repo = data.get("repo")
+            if not repo or data.get("status") == "deprecated":
+                continue
+            threshold = None if data.get("repo_role") == "sdk" else inactive_days
+            package = data.get("pypi") if threshold is not None else None
+            if package and package not in uploads:
+                uploads[package] = latest_pypi_upload(package)
+            problems = repo_health(gh, repo, inactive_days=threshold, latest_upload=uploads.get(package))
+            if problems:
+                repo_problems.append(f"| {entry.name} | {repo} | {'; '.join(problems)} |")
 
     lines = []
     if stale:
@@ -131,7 +138,7 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
         lines += ["## Source repositories needing attention", "",
                   "| Entry | Repository | Problem |", "| --- | --- | --- |", *repo_problems, ""]
     if not lines:
-        lines.append("All entries were verified recently and their repositories look active.")
+        lines.append("No entries or repositories need attention.")
     return "\n".join(lines), bool(stale or repo_problems)
 
 

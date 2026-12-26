@@ -103,6 +103,8 @@ last_verified: 2026-10-10
 | `api` | yes | `[API docs](…)` (or `No public API identified`), then `Py`, `Go`, `PHP` package links marked `official` or `community`, or `—`. Link source repositories, not registry pages. |
 | `pricing` | yes | Public entry price or plan description with a link to the source. Use "contact sales" only when no public price exists. |
 | `repo` | no | Main GitHub repository, used by the weekly maintenance report. |
+| `repo_role` | no | Defaults to `project`. Use `sdk` when `repo` is a client for a separately operated API. The report still flags missing, moved, or archived SDK repositories. |
+| `pypi` | no | Official PyPI package name for a project with a `repo`. A recent non-yanked upload counts as activity alongside GitHub pushes. |
 | `status` | no | `active` (default) or `deprecated`, with `deprecation_note`. |
 | `affiliation` | no | `none`, `vendor`, or `other`. Set by the submission form. |
 | `added` | yes | Date the entry joined the list (`YYYY-MM-DD`). |
@@ -141,7 +143,7 @@ An entry is removed or marked deprecated when:
 
 - Its links stay broken for **30 days** of weekly checks
 - The service shuts down, is acquired and discontinued, or closes its API
-- Its repository is archived or has no activity for more than 12 months without a maintained successor
+- Its project repository is archived or the project has been inactive for more than 12 months without a maintained successor
 - It no longer meets the editorial criteria, or the affiliation policy was violated
 
 A **compromised or malicious** link is removed immediately; see [SECURITY.md](SECURITY.md). Vendors can request removal of their own entry with the update form.
