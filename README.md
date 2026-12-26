@@ -9,7 +9,7 @@
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
-> A curated directory of **<!-- BEGIN GENERATED:count -->215<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
+> A curated directory of **<!-- BEGIN GENERATED:count -->216<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
 
 Reliable trading infrastructure is a prerequisite for serious research and automation. This list makes it easier to compare **market-data APIs**, **brokerage APIs**, **crypto exchange APIs**, **forex platforms**, and **on-chain analytics tools** without treating fundamentally different products as interchangeable. It is intended as a practical discovery resource—not as an endorsement or a trading recommendation.
 
@@ -63,13 +63,13 @@ In addition to the main directory, this repository includes focused guides for s
 | 2026-12-26 | [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) | [11. Feature engineering & technical analysis](#11-feature-engineering--technical-analysis) |
 | 2026-12-26 | [Pine Strategies Backtested](https://github.com/xozxro/pine-strategies-backtested) | [8. Backtesting engines & trading frameworks](#8-backtesting-engines--trading-frameworks) |
 | 2026-12-26 | [HistoricalData.net](https://historicaldata.net/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
+| 2026-12-26 | [Charts](https://chartsgg.com/) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
 | 2026-12-22 | [Moon Catcher Wire](https://www.mooncatcherwire.com/) | [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) |
 | 2026-12-17 | [Rate-API](https://rate-api.com/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
 | 2026-12-12 | [DexTrading](https://dextrading.com/) | [4. Crypto market intelligence & on-chain analytics](#4-crypto-market-intelligence--on-chain-analytics) |
 | 2026-12-08 | [Trifecta Fear Gauge](https://trifectasignals.com/fear-gauge) | [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) |
 | 2026-12-05 | [PolyEdge Calc](https://vutantai95.github.io/paydesk-tools/tools/polyedge/) | [9. Portfolio analytics & risk](#9-portfolio-analytics--risk) |
 | 2026-12-01 | [ValuEdge](https://valuedge.app) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
-| 2026-11-22 | [Coinpred](https://coinpred.com/) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
 <!-- END GENERATED:recent -->
 
 Want to add a service? Use the [submission form](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml); see [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
@@ -226,6 +226,7 @@ These services are valuable to discretionary and hybrid workflows even when they
 <!-- BEGIN GENERATED:table:charting-research -->
 | Service | What it does | Markets / scope | API & packages | Public pricing / tariff |
 | --- | --- | --- | --- | --- |
+| **[Charts](https://chartsgg.com/)** | Browser charting platform with Pine Script indicators, MQL4/MQL5 support on paid plans, Telegram alerts, and crypto analytics for liquidations, funding rates, and open interest. | Crypto spot and perpetuals; stocks; commodities; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Traditional markets; Forex / FX; Research / automation | [MCP server docs](https://chartsgg.com/mcp-server) · Py/Go/PHP: — | Free tier. Plus is **$25/month** or **$240/year**, and Premium is **$50/month** or **$480/year** ([official pricing](https://chartsgg.com/pricing)). |
 | **[Coinpred](https://coinpred.com/)** | AI technical-analysis workspace for short-term BTC and ETH, returning a directional view with probabilities, confidence, and supporting market evidence. | BTC and ETH short-term analysis; Crypto — derivatives; Research / automation | No public API identified · Py/Go/PHP: — | Free daily credits; paid plans are $20 per 37 days or $188 per 455 days, paid in USDT on Arbitrum One; see [official pricing](https://coinpred.com/). |
 | **[CoinQuant](https://www.coinquant.ai/)** | No-code, AI-assisted strategy builder and backtesting platform for market research and systematic experimentation. | Crypto; traditional markets; Research / automation | [Public API skills pack](https://www.coinquant.ai/documentation/public-api-skills-pack) · Py: — · Go: — · PHP: — | Free credits; public paid plans listed from **$12.99/week**. |
 | **[Fair Value Calculator](https://www.fairvalue-calculator.com/)** | Web-based stock valuation tool that estimates a fair value for 40,000+ listed companies worldwide from 26 valuation models, with a quality score, screener, watchlist and an MCP server. | Global equities (40,000+ stocks); Traditional markets; Research / automation | No public API identified · Py/Go/PHP: — · [MCP](https://www.fairvalue-calculator.com/mcp) | Free tier without sign-up; Pro is **$9.90/month** or **$99/year**, first month $1; see [official pricing](https://www.fairvalue-calculator.com/pro/). |
