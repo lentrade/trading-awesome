@@ -9,7 +9,7 @@
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
-> A curated directory of **<!-- BEGIN GENERATED:count -->213<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
+> A curated directory of **<!-- BEGIN GENERATED:count -->214<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
 
 Reliable trading infrastructure is a prerequisite for serious research and automation. This list makes it easier to compare **market-data APIs**, **brokerage APIs**, **crypto exchange APIs**, **forex platforms**, and **on-chain analytics tools** without treating fundamentally different products as interchangeable. It is intended as a practical discovery resource—not as an endorsement or a trading recommendation.
 
@@ -60,6 +60,7 @@ In addition to the main directory, this repository includes focused guides for s
 <!-- BEGIN GENERATED:recent -->
 | Added | Service | Section |
 | --- | --- | --- |
+| 2026-12-26 | [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) | [11. Feature engineering & technical analysis](#11-feature-engineering--technical-analysis) |
 | 2026-12-26 | [HistoricalData.net](https://historicaldata.net/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
 | 2026-12-22 | [Moon Catcher Wire](https://www.mooncatcherwire.com/) | [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) |
 | 2026-12-17 | [Rate-API](https://rate-api.com/) | [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) |
@@ -69,7 +70,6 @@ In addition to the main directory, this repository includes focused guides for s
 | 2026-12-01 | [ValuEdge](https://valuedge.app) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
 | 2026-11-22 | [Coinpred](https://coinpred.com/) | [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) |
 | 2026-11-11 | [Monero Merchant Index (XMRList)](https://xmrlist.com/) | [14. Alternative data & external intelligence](#14-alternative-data--external-intelligence) |
-| 2026-11-11 | [AlphaYou](https://alphayou.net) | [14. Alternative data & external intelligence](#14-alternative-data--external-intelligence) |
 <!-- END GENERATED:recent -->
 
 Want to add a service? Use the [submission form](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml); see [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
@@ -378,6 +378,7 @@ Feature libraries make transformations repeatable; they do not make a feature pr
 | **[TA-Lib](https://ta-lib.org/)** | Long-established C/C++ technical-analysis library with indicators, candlestick recognition, and language wrappers. | Multi-asset technical analysis; Research / automation | [Function list](https://ta-lib.org/functions/) · Py: [community wrapper](https://github.com/TA-Lib/ta-lib-python) · other wrappers listed by project | Open source under BSD terms. |
 | **[Technical Analysis Library in Python](https://github.com/bukosabino/ta)** | Pure-Python indicator library built around pandas series for momentum, trend, volatility, and volume features. | Multi-asset technical analysis; Research | [Docs](https://technical-analysis-library-in-python.readthedocs.io/) · Py: [official](https://github.com/bukosabino/ta) · Go/PHP: — | Open source. |
 | **[tsfresh](https://tsfresh.readthedocs.io/)** | Automated extraction and relevance filtering of large collections of time-series characteristics for ML pipelines. | Time-series ML; feature extraction; Research | [Docs](https://tsfresh.readthedocs.io/) · Py: [official](https://github.com/blue-yonder/tsfresh) · Go/PHP: — | Open source. |
+| **[US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-)** | Python screener for Mark Minervini's eight-point Trend Template with relative strength rankings within the scanned ticker list and a market regime filter based on the 200-day moving averages of QQQ and SPY. | U.S. equities; technical screening; Traditional markets; Research / automation | No public API identified · Py: [source script](https://github.com/farapril/-us-stock-rs-vcp-radar-/blob/main/free_trend_template_lite.py) · Go/PHP: — | Free and open source under the [MIT license](https://github.com/farapril/-us-stock-rs-vcp-radar-/blob/main/LICENSE). |
 <!-- END GENERATED:table:feature-engineering -->
 
 ---
