@@ -1,0 +1,9 @@
+name: Etherscan API V2
+url: https://docs.etherscan.io/introduction
+category: web3-defi
+description: Block explorer REST API for account balances, transactions, token transfers, event logs, and contract source code and ABIs across supported EVM networks with one API key.
+scope: Ethereum and other supported EVM networks; Crypto — spot / on-chain / DeFi; Research / automation
+api: '[Endpoint reference](https://docs.etherscan.io/endpoint-overview) · [V2 migration](https://docs.etherscan.io/v2-migration) · Py/Go/PHP: direct HTTP'
+pricing: The free plan requires an API key and allows 3 requests per second and up to 100,000 per day on [selected chains](https://docs.etherscan.io/supported-chains). PRO endpoints require Standard or higher ([plan limits](https://docs.etherscan.io/rate-limits)).
+added: 2026-12-27
+last_verified: 2026-12-27

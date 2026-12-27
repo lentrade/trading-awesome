@@ -1,0 +1,9 @@
+name: U.S. Treasury Fiscal Data
+url: https://fiscaldata.treasury.gov/
+category: market-data
+description: U.S. Treasury Bureau of the Fiscal Service REST API for public debt, Treasury security auctions, average interest rates, and federal receipts and outlays.
+scope: U.S. federal finances and Treasury securities; Traditional markets; Research / automation
+api: '[API docs](https://fiscaldata.treasury.gov/api-documentation/) · [Debt to the Penny](https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny/) · Py/Go/PHP: direct HTTP'
+pricing: Free public access with no account or API key required ([API access](https://fiscaldata.treasury.gov/api-documentation/)).
+added: 2026-12-27
+last_verified: 2026-12-27

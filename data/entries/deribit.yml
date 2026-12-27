@@ -1,0 +1,9 @@
+name: Deribit
+url: https://www.deribit.com/
+category: crypto-exchanges
+description: Cryptocurrency derivatives exchange with a JSON-RPC API over HTTP and WebSocket for public market data, authenticated order management, and account data.
+scope: Crypto options, futures, and perpetuals; Crypto — derivatives; Brokerage / execution
+api: '[API docs](https://docs.deribit.com/) · [Testnet quickstart](https://docs.deribit.com/articles/deribit-quickstart) · Py/Go/PHP: direct HTTP or WebSocket'
+pricing: Public market data is free without an account. Trading fees vary by product and maker-taker tier ([fee schedule](https://support.deribit.com/hc/en-us/articles/25944746248989-Fees)).
+added: 2026-12-27
+last_verified: 2026-12-27
