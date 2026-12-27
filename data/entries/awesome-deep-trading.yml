@@ -6,5 +6,7 @@ scope: Multi-asset; ML research; education
 api: 'GitHub list · Py/Go/PHP: —'
 pricing: Open source; free.
 repo: https://github.com/cbailes/awesome-deep-trading
+status: deprecated
+deprecation_note: The curated list has not been updated since January 2021.
 added: 2026-09-12
-last_verified: 2026-09-12
+last_verified: 2026-12-26

@@ -1,0 +1,11 @@
+name: binance-liquidation-price
+url: https://github.com/axeautomate1-ui/binance-liquidation-price
+category: portfolio-risk
+description: Python CLI and local MCP server that estimate liquidation prices for isolated-margin positions on Binance USD-M futures, excluding fees and funding.
+scope: Binance USD-M perpetual futures (USDT- and USDC-margined); Crypto — derivatives
+api: '[Python CLI](https://github.com/axeautomate1-ui/binance-liquidation-price/blob/main/binliq.py) · [Local MCP setup](https://github.com/axeautomate1-ui/binance-liquidation-price#for-ai-assistants-mcp-server) · The [maintenance-margin tier boundary fix](https://github.com/axeautomate1-ui/binance-liquidation-price/commit/fc200237402eade04b6698713cc396c26a1d1e44) is currently only in `main`.'
+pricing: Free and open source under the [MIT license](https://github.com/axeautomate1-ui/binance-liquidation-price/blob/main/LICENSE).
+repo: https://github.com/axeautomate1-ui/binance-liquidation-price
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

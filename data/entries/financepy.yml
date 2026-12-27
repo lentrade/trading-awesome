@@ -1,10 +1,10 @@
 name: FinancePy
-url: https://github.com/domokane/FinancePy
+url: https://github.com/FinancePy-Org/FinancePy
 category: options-derivatives
 description: Python library for pricing and risk-management of equity, FX, fixed-income, and credit derivatives, with models, curves, and calendars.
 scope: Derivatives; fixed income; Research
-api: '[Docs](https://domokane.github.io/FinancePy/) · Py: [official](https://github.com/domokane/FinancePy) · Go/PHP: —'
+api: '[Docs](https://financepy-org.github.io/FinancePy/) · Py: [official](https://github.com/FinancePy-Org/FinancePy) · Go/PHP: —'
 pricing: Open source.
-repo: https://github.com/domokane/FinancePy
+repo: https://github.com/FinancePy-Org/FinancePy
 added: 2026-09-12
-last_verified: 2026-09-12
+last_verified: 2026-12-26

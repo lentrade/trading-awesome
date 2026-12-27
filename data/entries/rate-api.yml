@@ -1,0 +1,11 @@
+name: Rate-API
+url: https://rate-api.com/
+category: market-data
+description: REST API for exchange rates in 160+ currencies with conversion, historical rates, time series and fluctuation, plus crypto, stock and precious-metal prices, SDKs and a hosted MCP server.
+scope: 160+ fiat currencies; crypto, stocks and precious metals; Traditional markets; Forex / FX; Research / automation
+api: '[API docs](https://rate-api.com/docs/api) · Py: — · Go: — · PHP: [official](https://github.com/Vilgar/rate-api-php) · [MCP](https://github.com/Vilgar/rate-api-mcp)'
+pricing: Free tier with an API key; paid plans start at **$10/month**; see [official pricing](https://rate-api.com/pricing).
+repo: https://github.com/Vilgar/rate-api-mcp
+affiliation: vendor
+added: 2026-12-17
+last_verified: 2026-12-17

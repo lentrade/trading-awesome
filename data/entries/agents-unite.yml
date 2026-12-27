@@ -1,0 +1,11 @@
+name: Agents Unite
+url: https://github.com/rahiakil/agents-unite
+category: alternative-data
+description: Daily U.S. equity news and sentiment dataset with source links, price context, and partly backfilled history (50.87% next-day directional accuracy versus 51.06% for always predicting a rise in the project's test).
+scope: About 1,500 U.S. stocks and ETFs; Traditional markets; Research / automation
+api: '[JSON API docs](https://github.com/rahiakil/agents-unite/blob/main/API.md) · Py: [official](https://github.com/rahiakil/agents-unite/tree/main/src/agents_unite) · [Accuracy scorecard](https://github.com/rahiakil/agents-unite/blob/main/api/v1/accuracy.json)'
+pricing: Free API with no key required. The dataset and client are released under the [MIT license](https://github.com/rahiakil/agents-unite/blob/main/LICENSE).
+repo: https://github.com/rahiakil/agents-unite
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

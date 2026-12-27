@@ -23,7 +23,9 @@ from build_readme import generated_regions, render
 from common import (
     AFFILIATIONS,
     ENTRY_FIELDS,
+    PYPI_NAME_RE,
     README_FILE,
+    REPO_ROLES,
     REQUIRED_FIELDS,
     ROOT,
     SLUG_RE,
@@ -102,6 +104,12 @@ def check_entry(entry: Entry, category_ids: set[str], report: Report) -> None:
     if "repo" in data:
         if not REPO_RE.match(data["repo"]):
             report.error(path, "`repo` must look like https://github.com/<owner>/<repo>")
+    if "repo_role" in data and data["repo_role"] not in REPO_ROLES:
+        report.error(path, "`repo_role` must be project or sdk")
+    if "pypi" in data:
+        package = data["pypi"]
+        if not isinstance(package, str) or not PYPI_NAME_RE.fullmatch(package):
+            report.error(path, "`pypi` must be a PyPI project name")
     if data.get("category") not in category_ids:
         report.error(path, f"`category` must be one of: {', '.join(sorted(category_ids))}")
     if data.get("status", "active") not in STATUSES:

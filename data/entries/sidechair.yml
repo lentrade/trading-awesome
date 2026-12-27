@@ -1,0 +1,9 @@
+name: Sidechair
+url: https://sidechair.trading/
+category: charting-research
+description: Browser-based charting and trading education platform with a Pine Script v5/v6 editor, simulated strategy backtests, bar replay, and an AI tutor for user-defined strategies.
+scope: Selected U.S. equities, ETFs, indices, futures, and crypto; Traditional markets; Research / automation
+api: 'No public API identified · [Pine Script docs](https://sidechair.trading/pine/docs) · [Compatibility limits](https://sidechair.trading/pine/docs/guide/porting-from-tradingview#not-supported-yet)'
+pricing: Free includes charts, backtests, replay, and coaching for one strategy. Regular prices are **$44/month** for Pro and **$149/month** for Elite ([pricing](https://sidechair.trading/pricing)).
+added: 2026-12-26
+last_verified: 2026-12-26

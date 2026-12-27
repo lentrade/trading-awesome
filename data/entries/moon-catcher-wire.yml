@@ -1,0 +1,11 @@
+name: Moon Catcher Wire
+url: https://www.mooncatcherwire.com/
+category: signals
+description: Crypto news board that ranks stories from major publishers by AI market-impact score, with Bitcoin signals, a daily blog and a free read-only MCP server.
+scope: Crypto — spot / on-chain / DeFi; Research / automation
+api: '[API docs](https://www.mooncatcherwire.com/agents/) · Py/Go/PHP: —'
+pricing: Free, no account or API key; see [official pricing](https://www.mooncatcherwire.com/agents/).
+repo: https://github.com/TEA-Core/mooncatcherwire-mcp
+affiliation: vendor
+added: 2026-12-22
+last_verified: 2026-12-22

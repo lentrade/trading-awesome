@@ -1,0 +1,11 @@
+name: Kandle
+url: https://kernel-hunter.github.io/kandle/
+category: charting-research
+description: Browser charting app with technical indicators, drawing tools, bar replay, strategy backtests, and a local MCP server for reading charts, drawing levels, and running scripts.
+scope: Keyless crypto data from Binance, Coinbase, Bybit, OKX, Kraken; stocks and forex via provider key or own CSV; Crypto — spot / on-chain / DeFi; Traditional markets; Forex / FX; Research / automation
+api: '[Local MCP setup](https://github.com/Kernel-Hunter/kandle#use-it-with-your-ai-agent) · [Data sources](https://github.com/Kernel-Hunter/kandle#data-sources) · [CCXT setup](https://github.com/Kernel-Hunter/kandle/blob/main/docs/ccxt.md) (requires a separate HTTP backend)'
+pricing: Free and open source under the [MIT license](https://github.com/Kernel-Hunter/kandle/blob/main/LICENSE).
+repo: https://github.com/Kernel-Hunter/kandle
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

@@ -1,10 +1,9 @@
 name: Messari
-url: https://messari.io/
+url: https://docs.messari.io/introduction
 category: crypto-intelligence
-description: Crypto research and intelligence platform providing protocol, asset, market, and selected API data.
+description: Crypto research and data API in maintenance mode for existing integrations, with new integrations directed to the Blockworks API.
 scope: Crypto — spot / on-chain / DeFi; research
-api: '[API docs](https://docs.messari.io/introduction) · Py: [official](https://github.com/messari/messari-python-api) · Go: — · PHP: [community](https://github.com/codenix-sv/messari-api)'
-pricing: Public/free access exists for selected content; advanced data and enterprise terms are plan-dependent.
-repo: https://github.com/messari/messari-python-api
+api: '[Legacy Messari API docs](https://docs.messari.io/introduction) · [Blockworks API docs](https://docs.blockworks.com/introduction)'
+pricing: Legacy API access depends on the [existing plan](https://docs.messari.io/api-reference/permissions).
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26

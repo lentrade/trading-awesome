@@ -1,0 +1,10 @@
+name: Carbium
+url: https://carbium.sh/
+category: web3-defi
+description: 'Solana swap API for bots and apps: one call quotes a trade across pools and launch curves, a second returns the unsigned transaction for the wallet you already use, with your own fee in it if you set one.'
+scope: Solana swaps, prices, RPC and gRPC streams; Crypto — spot / on-chain / DeFi; Research / automation
+api: '[API docs](https://carbium.sh/docs/quote) · Py: [official](https://github.com/carbium-sh/carbium-py) · Go: [official](https://github.com/carbium-sh/carbium-go) · PHP: — · TS: [official](https://github.com/carbium-sh/carbium-js) · Rust: [official](https://github.com/carbium-sh/carbium-rs) · [MCP](https://carbium.sh/sdk/mcp)'
+pricing: 'Quotes are free: 30 calls a minute without a key, 10 a second on the free quote plan. Paid quote plans start at **$7/month**, RPC plans at **$20/month**. The standard router fee is **0.05%**; see [official pricing](https://carbium.sh/pricing.md).'
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

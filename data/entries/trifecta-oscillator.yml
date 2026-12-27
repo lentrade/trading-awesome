@@ -1,0 +1,11 @@
+name: Trifecta Oscillator
+url: https://trifectasignals.com/oscillator
+category: feature-engineering
+description: Daily U.S. equity breadth oscillator that grades closing readings from oversold to overbought and publishes JSON history back to 1999, with readings before October 2018 reconstructed from index fund data.
+scope: U.S. equity market breadth; Traditional markets; Research / automation
+api: '[API docs](https://trifectasignals.com/api#oscillator) · [JSON feed](https://trifectasignals.com/oscillator.json) · Py/Go/PHP: —'
+pricing: Free, with no account or API key required. Public display requires [attribution](https://github.com/trifectasignals/oscillator-feed#terms).
+repo: https://github.com/trifectasignals/oscillator-feed
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

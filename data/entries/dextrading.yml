@@ -1,0 +1,10 @@
+name: DexTrading
+url: https://dextrading.com/
+category: crypto-intelligence
+description: On-chain trader rankings by realised profit, token safety checks and narrative tracking for Solana, BNB Chain, Base and ETH, with a free read-only MCP server.
+scope: Solana, BNB Chain, Base and Ethereum DEX tokens; Hyperliquid and Aster perps; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[API docs](https://dextrading.com/mcp) · Py: [official](https://github.com/harrywalkr/langchain-dextrading) · Go: — · PHP: — · [MCP](https://dextrading.com/mcp)'
+pricing: 'Free: the data, token safety checks and the MCP server are free to use; trading and copying through DexTrading charge a per-trade fee shown on the site; see [official pricing](https://dextrading.com/pricing).'
+affiliation: vendor
+added: 2026-12-12
+last_verified: 2026-12-12

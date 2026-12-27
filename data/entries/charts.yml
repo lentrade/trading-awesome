@@ -1,0 +1,10 @@
+name: Charts
+url: https://chartsgg.com/
+category: charting-research
+description: Browser charting platform with Pine Script indicators, MQL4/MQL5 support on paid plans, Telegram alerts, and crypto analytics for liquidations, funding rates, and open interest.
+scope: Crypto spot and perpetuals; stocks; commodities; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Traditional markets; Forex / FX; Research / automation
+api: '[MCP server docs](https://chartsgg.com/mcp-server) · Py/Go/PHP: —'
+pricing: Free tier. Plus is **$25/month** or **$240/year**, and Premium is **$50/month** or **$480/year** ([official pricing](https://chartsgg.com/pricing)).
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

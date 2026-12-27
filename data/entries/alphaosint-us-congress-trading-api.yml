@@ -1,0 +1,11 @@
+name: AlphaOSINT US Congress Trading API
+url: https://alphaosint.com/sources/congress-financial-disclosures/
+category: signals
+description: Returns delayed U.S. House and Senate STOCK Act trade disclosures as JSON via Apify REST and MCP, with filters by member, ticker, and transaction date.
+scope: U.S. equities; congressional transaction disclosures; Traditional markets; Research / automation
+api: '[API docs](https://apify.com/johnvc/us-congress-financial-disclosures-and-stock-trading-data/api) · Py: [official Apify client](https://github.com/apify/apify-client-python) · Go/PHP: — · [Python example](https://github.com/johnisanerd/Apify-Congressional-Trading-Data-Scraper) ([MIT license](https://github.com/johnisanerd/Apify-Congressional-Trading-Data-Scraper/blob/main/LICENSE) applies only to the example)'
+pricing: Apify's Free plan lists **$0.0019 per transaction**, **$0.001 per run**, and **$0.00001 per dataset item** ([official pricing](https://apify.com/johnvc/us-congress-financial-disclosures-and-stock-trading-data/pricing)).
+repo: https://github.com/johnisanerd/Apify-Congressional-Trading-Data-Scraper
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

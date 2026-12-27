@@ -1,0 +1,11 @@
+name: AlphaSift
+url: https://alphasift.zhulinsen.tech/
+category: charting-research
+description: Multifactor equity screener with a Python CLI, local web workbench, STDIO MCP server, walk-forward validation for Chinese A-shares, and a public track record of simulated results.
+scope: Equities in China, the U.S., Hong Kong, Japan, South Korea, Taiwan, and India; Traditional markets; Research / automation
+api: '[Local API and MCP docs](https://github.com/ZhuLinsen/alphasift/blob/main/docs/ecosystem.md) · Py: [official](https://github.com/ZhuLinsen/alphasift) · Go/PHP: — · [Simulation results](https://github.com/ZhuLinsen/alphasift/tree/track-record)'
+pricing: Free and open source under the [Apache 2.0 license](https://github.com/ZhuLinsen/alphasift/blob/main/LICENSE).
+repo: https://github.com/ZhuLinsen/alphasift
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

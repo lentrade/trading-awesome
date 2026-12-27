@@ -1,10 +1,10 @@
 name: OpenBB
-url: https://openbb.co/
+url: https://openbq.org/
 category: market-data
-description: Modular financial-research platform that standardizes access to data providers, analytics extensions, Python workflows, and self-hosted FastAPI endpoints.
+description: Financial data integration platform originally developed by OpenBB and now stewarded by the OpenBQ Foundation, with Python access and a self-hosted REST API.
 scope: Multi-asset research; data integration; Research / automation
-api: '[Docs](https://docs.openbb.co/odp/python) · Py: [official](https://github.com/OpenBB-finance/OpenBB) · REST API: [official](https://docs.openbb.co/odp/python/quickstart/rest_api) · Go/PHP: —'
-pricing: Open Data Platform is AGPLv3; commercial licensing is available for proprietary network services.
-repo: https://github.com/OpenBB-finance/OpenBB
+api: '[Docs](https://docs.openbb.co/odp/python) · Py: [official](https://github.com/openbq-org/OpenBB) · REST API: [official](https://docs.openbb.co/odp/python/quickstart/rest_api) · Go/PHP: —'
+pricing: Open Data Platform is open source under the [Apache 2.0 license](https://github.com/openbq-org/OpenBB/blob/develop/LICENSE).
+repo: https://github.com/openbq-org/OpenBB
 added: 2026-08-24
-last_verified: 2026-08-24
+last_verified: 2026-12-26

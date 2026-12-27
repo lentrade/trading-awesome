@@ -1,0 +1,11 @@
+name: Pine Strategies Backtested
+url: https://github.com/xozxro/pine-strategies-backtested
+category: backtesting
+description: Collection of Pine Script v6 strategies and indicators with Sidechair backtests comparing strategy results on ten years of daily SPY data with buy and hold after commission and slippage.
+scope: SPY daily bars and selected other instruments; Traditional markets; Research / automation
+api: 'No public API identified · [Pine scripts](https://github.com/xozxro/pine-strategies-backtested/tree/main/strategies) · [JSON results](https://github.com/xozxro/pine-strategies-backtested/blob/main/results.json) · Py/Go/PHP: —'
+pricing: Free and open source under the [MIT license](https://github.com/xozxro/pine-strategies-backtested/blob/main/LICENSE).
+repo: https://github.com/xozxro/pine-strategies-backtested
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

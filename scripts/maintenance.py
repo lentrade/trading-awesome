@@ -4,8 +4,8 @@ Commands:
     links           Check every link; report broken links and primary sites that now
                     redirect to a different domain (a common sign of a hijacked or
                     sold domain).
-    stale           Report entries not verified recently and source repositories that
-                    are archived, missing, or inactive.
+    stale           Report entries not verified recently, repository problems, and
+                    projects without recent pushes or PyPI uploads.
     publish-readme  Regenerate README.md and commit it to the default branch if it
                     changed (used after merges, with the GitHub App token).
 
@@ -25,7 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 from build_readme import render
 from common import README_FILE, as_date, load_categories, load_entries, load_policy, today
 from github_api import GitHub, GitHubError, neutralize
-from netcheck import fetch, repo_health
+from netcheck import fetch, latest_pypi_upload, repo_health
 from policy import links_in
 
 REPORTS = {
@@ -48,6 +48,8 @@ def collect_links(entries) -> dict[str, list[tuple[str, bool]]]:
 
 
 def links_report(entries) -> tuple[str, bool]:
+    policy = load_policy().get("maintenance") or {}
+    status_exceptions = policy.get("link_status_exceptions") or {}
     links = collect_links(entries)
     with ThreadPoolExecutor(max_workers=12) as pool:
         results = dict(zip(links, pool.map(fetch, links)))
@@ -57,10 +59,11 @@ def links_report(entries) -> tuple[str, bool]:
         owners = links[url]
         names = ", ".join(sorted({n for n, _ in owners}))
         primary = any(is_primary for _, is_primary in owners)
-        if result.broken:
-            broken.append(f"| {names} | {'site' if primary else 'link'} | {url} | {neutralize(result.describe())} |")
-        elif result.unverifiable:
+        exception_statuses = status_exceptions.get(url, {}).get("statuses", ())
+        if result.unverifiable or result.status in exception_statuses:
             unverifiable.append(f"- {names}: {url} ({result.describe()})")
+        elif result.broken:
+            broken.append(f"| {names} | {'site' if primary else 'link'} | {url} | {neutralize(result.describe())} |")
         if primary and result.final_url and result.moved_domain:
             moved.append(f"| {names} | {url} | {neutralize(result.final_url)} |")
 
@@ -82,8 +85,7 @@ def links_report(entries) -> tuple[str, bool]:
         lines += ["## Broken links", "", "| Entry | Kind | URL | Result |", "| --- | --- | --- | --- |", *broken, ""]
     if unverifiable:
         lines += [
-            "<details><summary>Could not verify automatically (bot protection or rate limits): "
-            f"{len(unverifiable)}</summary>",
+            f"<details><summary>Could not verify automatically: {len(unverifiable)}</summary>",
             "",
             *unverifiable,
             "",
@@ -98,6 +100,7 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
     policy = (load_policy().get("maintenance") or {})
     stale_after = int(policy.get("stale_after_days", 180))
     inactive_days = int(policy.get("repo_inactive_days", 365))
+    inactivity_exceptions = policy.get("repo_inactivity_exceptions") or {}
 
     stale = []
     for entry in entries:
@@ -108,12 +111,20 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
 
     repo_problems = []
     if gh is not None:
+        uploads = {}
         for entry in entries:
-            repo = entry.data.get("repo")
-            if repo and entry.data.get("status") != "deprecated":
-                problems = repo_health(gh, repo, inactive_days=inactive_days)
-                if problems:
-                    repo_problems.append(f"| {entry.name} | {repo} | {'; '.join(problems)} |")
+            data = entry.data
+            repo = data.get("repo")
+            if not repo or data.get("status") == "deprecated":
+                continue
+            check_inactivity = data.get("repo_role") != "sdk" and repo not in inactivity_exceptions
+            threshold = inactive_days if check_inactivity else None
+            package = data.get("pypi") if threshold is not None else None
+            if package and package not in uploads:
+                uploads[package] = latest_pypi_upload(package)
+            problems = repo_health(gh, repo, inactive_days=threshold, latest_upload=uploads.get(package))
+            if problems:
+                repo_problems.append(f"| {entry.name} | {repo} | {'; '.join(problems)} |")
 
     lines = []
     if stale:
@@ -131,7 +142,7 @@ def stale_report(entries, gh: GitHub | None) -> tuple[str, bool]:
         lines += ["## Source repositories needing attention", "",
                   "| Entry | Repository | Problem |", "| --- | --- | --- |", *repo_problems, ""]
     if not lines:
-        lines.append("All entries were verified recently and their repositories look active.")
+        lines.append("No entries or repositories need attention.")
     return "\n".join(lines), bool(stale or repo_problems)
 
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import socket
 import ssl
 import urllib.error
@@ -11,7 +12,7 @@ import urllib.request
 from dataclasses import dataclass, field
 from urllib.parse import urlsplit
 
-from common import REPO_URL
+from common import PYPI_NAME_RE, REPO_URL
 from policy import registrable_domain
 
 USER_AGENT = f"Mozilla/5.0 (compatible; trading-awesome-linkcheck/1.0; +{REPO_URL})"
@@ -119,8 +120,42 @@ def domain_registered(domain: str) -> dt.date | None:
     return None
 
 
-def repo_health(gh, repo_url: str, *, inactive_days: int) -> list[str]:
-    """Problems with a GitHub repository (archived, gone, inactive, unlicensed)."""
+def latest_pypi_upload(project: str) -> dt.datetime | None:
+    """Return the latest non-yanked upload from the public PyPI index."""
+    if not PYPI_NAME_RE.fullmatch(project):
+        return None
+    normalized = re.sub(r"[-_.]+", "-", project).lower()
+    request = urllib.request.Request(f"https://pypi.org/simple/{normalized}/", headers={
+        "User-Agent": USER_AGENT, "Accept": "application/vnd.pypi.simple.v1+json",
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=10) as response:
+            data = json.load(response)
+    except (OSError, ValueError):
+        return None
+    files = data.get("files") if isinstance(data, dict) else None
+    if not isinstance(files, list):
+        return None
+    now = dt.datetime.now(dt.timezone.utc)
+    latest = None
+    for file in files:
+        if not isinstance(file, dict) or file.get("yanked"):
+            continue
+        timestamp = file.get("upload-time")
+        if not isinstance(timestamp, str) or not timestamp.endswith("Z"):
+            continue
+        try:
+            uploaded = dt.datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if uploaded.tzinfo is not None and uploaded <= now and (latest is None or uploaded > latest):
+            latest = uploaded
+    return latest
+
+
+def repo_health(gh, repo_url: str, *, inactive_days: int | None,
+                latest_upload: dt.datetime | None = None) -> list[str]:
+    """Check repository health and, when requested, project activity."""
     parts = urlsplit(repo_url)
     full_name = "/".join([p for p in parts.path.split("/") if p][:2])
     info = gh.repo_info(full_name)
@@ -130,10 +165,14 @@ def repo_health(gh, repo_url: str, *, inactive_days: int) -> list[str]:
     if info.get("archived"):
         problems.append("repository is archived")
     pushed = info.get("pushed_at")
-    if pushed:
-        age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(pushed.replace("Z", "+00:00"))).days
-        if age > inactive_days:
-            problems.append(f"no pushes for {age} days")
+    if pushed and inactive_days is not None:
+        now = dt.datetime.now(dt.timezone.utc)
+        age = (now - dt.datetime.fromisoformat(pushed.replace("Z", "+00:00"))).days
+        if age > inactive_days and (latest_upload is None or (now - latest_upload).days > inactive_days):
+            message = f"no pushes for {age} days"
+            if latest_upload is not None:
+                message += f" (last PyPI upload {latest_upload.date().isoformat()})"
+            problems.append(message)
     if info.get("html_url", "").lower() != f"https://github.com/{full_name}".lower():
         problems.append(f"repository moved to {info.get('html_url')}")
     return problems

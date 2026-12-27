@@ -1,0 +1,10 @@
+name: AssetFeed
+url: https://assetfeed.com/
+category: alternative-data
+description: REST API and hosted MCP server for asset mentions, sentiment, and extracted events, with source post links and publication and ingestion timestamps.
+scope: Crypto, stocks, ETFs, forex, and commodities; Traditional markets; Forex / FX; Research / automation
+api: '[REST API docs](https://assetfeed.com/docs/market-data) · [MCP setup](https://github.com/assetfeed/assetfeed-mcp) (server code is closed source) · Py/Go/PHP: —'
+pricing: Free plan includes **100 credits per month**. Lite costs **$8/month** and has a **12-hour data delay** ([official pricing](https://assetfeed.com/pricing)).
+affiliation: vendor
+added: 2026-12-26
+last_verified: 2026-12-26

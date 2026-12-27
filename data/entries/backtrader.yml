@@ -1,10 +1,12 @@
 name: Backtrader
-url: https://www.backtrader.com/
+url: https://github.com/mementum/backtrader
 category: backtesting
 description: Mature Python framework for event-driven strategy backtesting, indicators, analyzers, feeds, and broker integrations.
 scope: Traditional markets; Forex / FX; crypto; Research / automation
-api: '[Docs](https://www.backtrader.com/docu/) · Py: [official](https://github.com/mementum/backtrader) · Go/PHP: —'
+api: '[Official source and setup](https://github.com/mementum/backtrader#installation) · [Examples](https://github.com/mementum/backtrader/tree/master/samples)'
 pricing: Open source; maintenance cadence and integrations should be evaluated before production use.
 repo: https://github.com/mementum/backtrader
+status: deprecated
+deprecation_note: The latest Python release was published in April 2023, and broker integrations rely on legacy clients such as IbPy.
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-26
