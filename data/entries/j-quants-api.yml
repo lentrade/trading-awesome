@@ -1,0 +1,11 @@
+name: J-Quants API
+url: https://www.jpx.co.jp/english/markets/other-data-services/j-quants-api/
+category: market-data
+description: Japan Exchange Group REST API for Japanese stock prices, listed securities, and company financial statements, with index and derivatives datasets available on paid plans.
+scope: Japanese equities, indices, and listed derivatives; Traditional markets; Research / automation
+api: '[V2 API docs](https://jpx-jquants.com/en/spec/quickstart) · [Coverage by plan](https://jpx-jquants.com/en/spec/data-spec) · Py: [official](https://github.com/J-Quants/jquants-api-client-python) · Go/PHP: direct HTTP'
+pricing: Free with an API key includes two years of stock prices and financial summaries with a 12-week delay. Light costs **¥1,650/month** including tax ([plans](https://jpx-jquants.com/en)). Individual plans are for personal use. Redistribution, commercial use, and academic use are outside the [standard terms](https://jpx-jquants.com/en/termsofservice#article-8-purpose-of-use).
+repo: https://github.com/J-Quants/jquants-api-client-python
+repo_role: sdk
+added: 2026-12-27
+last_verified: 2026-12-27
