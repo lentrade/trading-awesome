@@ -1,0 +1,11 @@
+name: BitMEX
+url: https://www.bitmex.com/
+category: crypto-exchanges
+description: Former cryptocurrency exchange that introduced the crypto perpetual swap and offered REST and WebSocket APIs.
+scope: Crypto perpetuals and futures (historical); Crypto — derivatives
+api: 'Exchange API discontinued · [Historical API examples](https://github.com/BitMEX/api-connectors)'
+pricing: Trading has ended. Remaining balances are subject to account fees ([closure notice](https://www.bitmex.com/wind-down/)).
+status: deprecated
+deprecation_note: All exchange operations ended on September 23, 2026.
+added: 2026-12-27
+last_verified: 2026-12-27
