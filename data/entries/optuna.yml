@@ -1,0 +1,11 @@
+name: Optuna
+url: https://optuna.org/
+category: ai-ml
+description: Python framework for hyperparameter optimization with dynamic search spaces, samplers, early stopping for unpromising trials, and parallel and multi-objective optimization.
+scope: Model tuning and experiment analysis; Research / automation
+api: '[Docs](https://optuna.readthedocs.io/en/stable/) · Py: [official](https://github.com/optuna/optuna) · Go/PHP: —'
+pricing: Free and open source under the [MIT license](https://github.com/optuna/optuna/blob/master/LICENSE).
+repo: https://github.com/optuna/optuna
+pypi: optuna
+added: 2026-12-27
+last_verified: 2026-12-27
