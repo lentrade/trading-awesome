@@ -1,0 +1,9 @@
+name: Norgate Data
+url: https://norgatedata.com/
+category: market-data
+description: Historical end-of-day market data with delisted equities and historical index membership on eligible plans for backtests with a changing universe.
+scope: U.S., Australian, and Canadian equities; indices and futures; Traditional markets; Research / automation
+api: '[Integration docs](https://norgatedata.com/accessibility.php) · Py: official local client requires the [Windows Data Updater](https://norgatedata.com/ndu-overview.php) database · Go/PHP: —'
+pricing: Subscriptions vary by market, tier, and term. For U.S. equities, Platinum and Diamond include delisted securities and historical index constituents ([pricing and coverage](https://norgatedata.com/prices.php)).
+added: 2026-12-27
+last_verified: 2026-12-27

@@ -1,0 +1,9 @@
+name: FINRA TRACE
+url: https://www.finra.org/filing-reporting/trace
+category: market-data
+description: FINRA's reporting and dissemination system for U.S. over-the-counter fixed-income trades, with market aggregates in the Fixed Income API and separate trade-level historical datasets.
+scope: U.S. Treasuries, corporate and agency bonds, and securitized products; Traditional markets; Research / automation
+api: '[Fixed Income API](https://developer.finra.org/node/1171) · [Historical datasets](https://www.finra.org/filing-reporting/trace/historic-academic-data) · Py/Go/PHP: direct HTTP for API datasets'
+pricing: Public API credentials provide access to public datasets at no charge up to 10 GB of downloads per month ([API access](https://developer.finra.org/support)). Enhanced historical trade files are licensed separately ([TRACE pricing](https://www.finra.org/filing-reporting/trace/pricing)).
+added: 2026-12-27
+last_verified: 2026-12-27
