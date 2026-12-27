@@ -1,0 +1,11 @@
+name: Quiver Quantitative
+url: https://api.quiverquant.com/
+category: alternative-data
+description: Alternative data service with REST and MCP access to U.S. congressional trades, insider transactions, 13F holdings, corporate lobbying, and government contracts.
+scope: U.S. equities and public disclosures; Traditional markets; Research / automation
+api: '[REST API docs](https://api.quiverquant.com/docs) · [MCP](https://api.quiverquant.com/docs/mcp-server) · Py: [official](https://github.com/Quiver-Quantitative/python-api) · Go/PHP: direct HTTP'
+pricing: Hobbyist is **$30/month** with monthly billing. Trader is **$75/month** with monthly billing and adds datasets including insider transactions and 13F holdings. Both plans exclude commercial use rights ([pricing](https://api.quiverquant.com/pricing/)).
+repo: https://github.com/Quiver-Quantitative/python-api
+repo_role: sdk
+added: 2026-12-27
+last_verified: 2026-12-27

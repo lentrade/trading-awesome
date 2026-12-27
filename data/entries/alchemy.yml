@@ -1,0 +1,9 @@
+name: Alchemy
+url: https://www.alchemy.com/
+category: web3-defi
+description: Managed blockchain nodes with JSON-RPC and WebSocket endpoints plus indexed data APIs for token balances, transfers, NFTs, and webhook notifications.
+scope: Ethereum, other EVM networks, Solana, and additional chains; Crypto — spot / on-chain / DeFi; Research / automation
+api: '[API docs](https://www.alchemy.com/docs) · [Chain RPC reference](https://www.alchemy.com/docs/chains) · Py/Go/PHP: direct HTTP or WebSocket'
+pricing: Free includes 30 million compute units per month. Pay As You Go costs **$0.50 per million** for the first 300 million units each month and **$0.45 per million** above that ([pricing](https://www.alchemy.com/pricing)).
+added: 2026-12-27
+last_verified: 2026-12-27
