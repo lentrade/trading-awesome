@@ -1,0 +1,10 @@
+name: Portfolio Performance
+url: https://www.portfolio-performance.info/en/
+category: portfolio-risk
+description: Desktop application that imports trades and cash flows from CSV and supported broker PDFs and calculates time-weighted returns and internal rates of return across accounts.
+scope: Multi-account portfolio tracking and return analysis; Traditional markets; Research / automation
+api: '[Import formats](https://help.portfolio-performance.info/en/reference/file/import/) · [Performance methodology](https://help.portfolio-performance.info/en/concepts/performance/) · No public API identified'
+pricing: Free desktop application for Windows, macOS, and Linux under the [Eclipse Public License 1.0](https://github.com/portfolio-performance/portfolio/blob/master/LICENSE).
+repo: https://github.com/portfolio-performance/portfolio
+added: 2026-12-27
+last_verified: 2026-12-27

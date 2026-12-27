@@ -1,0 +1,11 @@
+name: Tardis.dev
+url: https://tardis.dev/
+category: crypto-intelligence
+description: Tick-level cryptocurrency archive with trades, order-book snapshots and incremental L2 updates, funding rates, and liquidations, available as CSV or replayable exchange-native messages.
+scope: Crypto exchange market data and order-book replay; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[HTTP API docs](https://docs.tardis.dev/api/http-api-reference) · [Local replay with Tardis Machine](https://docs.tardis.dev/tardis-machine/quickstart) · Py: [official](https://github.com/tardis-dev/tardis-python) · Go/PHP: direct HTTP'
+pricing: Historical data for the first day of each month is free without a key. Paid plans vary by market coverage and billing interval. Professional and Business include the raw replay API ([plans and terms](https://docs.tardis.dev/faq/billing-and-subscriptions)).
+repo: https://github.com/tardis-dev/tardis-python
+repo_role: sdk
+added: 2026-12-27
+last_verified: 2026-12-27
