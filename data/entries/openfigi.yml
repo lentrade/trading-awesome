@@ -1,0 +1,9 @@
+name: OpenFIGI
+url: https://www.openfigi.com/
+category: market-data
+description: Public REST API that maps identifiers such as ISINs and exchange tickers to Financial Instrument Global Identifiers (FIGIs) and supports instrument search and filtering.
+scope: Multi-asset instrument identifiers and reference data; Traditional markets; Research / automation
+api: '[API docs](https://www.openfigi.com/api/documentation) · [OpenAPI spec](https://www.openfigi.com/api/openapi-spec) · Py/Go/PHP: direct HTTP'
+pricing: Free. The mapping API allows 25 requests per minute per IP without a key or 250 per minute with a free API key ([rate limits](https://www.openfigi.com/api/documentation#rate-limits)).
+added: 2026-12-27
+last_verified: 2026-12-27
