@@ -1,0 +1,10 @@
+name: StockSharp
+url: https://stocksharp.com/en/store/strategy-designer/
+category: charting-research
+description: Trading platform with a visual strategy builder, C# and Python scripting, and tools for historical backtesting, optimization, and live execution.
+scope: Stocks, futures, options, forex, and crypto via connectors; Traditional markets; Forex / FX; Research / automation
+api: '[.NET backtesting docs](https://doc.stocksharp.com/en/topics/api/testing) · [StockSharp core source](https://github.com/StockSharp/StockSharp)'
+pricing: Free plan includes one connector for desktop apps. Premium costs **$995 for the first year** ([plans](https://stocksharp.com/en/pricing/)). The core source is published under a [proprietary license](https://github.com/StockSharp/StockSharp/blob/master/LICENSE).
+repo: https://github.com/StockSharp/StockSharp
+added: 2026-12-27
+last_verified: 2026-12-27

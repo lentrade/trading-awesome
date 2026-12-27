@@ -1,0 +1,11 @@
+name: Bitfinex
+url: https://www.bitfinex.com/
+category: crypto-exchanges
+description: Cryptocurrency exchange with REST and WebSocket APIs for public market data, authenticated order management, and margin funding.
+scope: Crypto spot, margin, and derivatives; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Brokerage / execution
+api: '[API V2 docs](https://docs.bitfinex.com/docs/introduction) · Py: [official](https://github.com/bitfinexcom/bitfinex-api-py) · Go: [official](https://github.com/bitfinexcom/bitfinex-api-go) · PHP: [official](https://github.com/bitfinexcom/bitfinex-api-php)'
+pricing: Public API access requires no account. Maker and taker fees are **0%** for eligible spot, margin, and derivatives trades. Funding and withdrawal fees may still apply ([fee schedule](https://www.bitfinex.com/fees/)).
+repo: https://github.com/bitfinexcom/bitfinex-api-py
+repo_role: sdk
+added: 2026-12-27
+last_verified: 2026-12-27
