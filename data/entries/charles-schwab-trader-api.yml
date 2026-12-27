@@ -1,0 +1,11 @@
+name: Charles Schwab Trader API
+url: https://developer.schwab.com/products/trader-api--individual
+category: brokerage
+description: OAuth 2.0 brokerage API for individual developers to access Schwab account balances, positions, and market data and to submit and manage orders.
+scope: U.S. equities, ETFs, and listed options; Traditional markets; Brokerage / execution
+api: '[Developer setup](https://developer.schwab.com/user-guides/apis-and-apps/create-an-app) · Py: [community schwab-py](https://github.com/alexgolec/schwab-py) · Go/PHP: direct HTTP'
+pricing: Access requires developer approval and an eligible Schwab brokerage account. Trading fees vary by product ([brokerage pricing](https://www.schwab.com/pricing)).
+repo: https://github.com/alexgolec/schwab-py
+repo_role: sdk
+added: 2026-12-27
+last_verified: 2026-12-27

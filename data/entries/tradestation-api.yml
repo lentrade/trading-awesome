@@ -1,0 +1,9 @@
+name: TradeStation API
+url: https://api.tradestation.com/docs/
+category: brokerage
+description: Brokerage REST API with HTTP streaming for market data, positions, and orders, plus a separate simulator for testing trade integrations.
+scope: U.S. equities, options, and futures; Traditional markets; Brokerage / execution
+api: '[API v3 specification](https://api.tradestation.com/docs/specification/) · [Simulator docs](https://api.tradestation.com/docs/fundamentals/sim-vs-live/) · [API key access](https://api.tradestation.com/docs/faq/) · Py/Go/PHP: direct HTTP'
+pricing: No API subscription fee for funded brokerage customers ([API access](https://www.tradestation.com/platforms-and-tools/trading-api/)). Brokerage commissions and market data fees can apply.
+added: 2026-12-27
+last_verified: 2026-12-27
