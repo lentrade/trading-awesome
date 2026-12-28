@@ -1,0 +1,11 @@
+name: CryptoToolHub
+url: https://huain12.github.io/cryptotoolhub/
+category: portfolio-risk
+description: Browser-based crypto calculators for profit, DCA, leverage, liquidation, staking and mining, with live prices and market news.
+scope: Crypto spot and derivatives calculators; Crypto — spot / on-chain / DeFi; Crypto — derivatives
+api: 'No public API identified · Py/Go/PHP: —'
+pricing: Free. No sign-up required; see [official pricing](https://huain12.github.io/cryptotoolhub/).
+repo: https://github.com/huain12/cryptotoolhub
+affiliation: vendor
+added: 2026-12-28
+last_verified: 2026-12-28
