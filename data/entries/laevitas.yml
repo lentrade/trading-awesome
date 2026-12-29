@@ -1,0 +1,9 @@
+name: Laevitas
+url: https://www.laevitas.ch/
+category: crypto-intelligence
+description: Crypto derivatives dashboards and APIs for options chains, trade flows, Greeks, volatility surfaces, and futures funding, basis, and open interest.
+scope: Crypto options, dated futures, perpetuals, and spot across exchanges; Crypto — derivatives; Crypto — spot / on-chain / DeFi; Research / automation
+api: '[API V2 docs](https://apiv2.laevitas.ch/swagger) · Py/Go/PHP: direct HTTP or WebSocket'
+pricing: Free dashboard includes one week of history. Premium costs **$50/month per seat** and includes one year of dashboard history. Enterprise starts at **$500/month per seat** and includes API access ([plans](https://www.laevitas.ch/#pricing)). Eligible data requests also support [pay-per-request credits](https://apiv2.laevitas.ch/x402/).
+added: 2026-12-29
+last_verified: 2026-12-29

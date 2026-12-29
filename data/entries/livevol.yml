@@ -1,0 +1,9 @@
+name: LiveVol
+url: https://www.livevol.com/analytics-platforms/
+category: options-derivatives
+description: Cboe web platform for U.S. options analysis with scanners, volatility skew charts, trade flow, and earnings analytics, plus historical options time and sales in Pro.
+scope: U.S. listed options and underlying equities; Traditional markets; Research / automation
+api: '[Core and Pro comparison](https://www.livevol.com/analytics-platforms/) · Pro includes LiveVol Excel · [Cboe All Access API](https://datashop.cboe.com/cboe-all-access-api) sold separately'
+pricing: 15-day free trial. Core costs **$105/month** and Pro costs **$420/month per user** for 1–4 users on monthly billing, before market-data fees and taxes ([platform pricing](https://datashop.cboe.com/livevol-pro)).
+added: 2026-12-29
+last_verified: 2026-12-29
