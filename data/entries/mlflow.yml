@@ -1,0 +1,11 @@
+name: MLflow
+url: https://mlflow.org/
+category: ai-ml
+description: Experiment tracking and model registry with run parameters, metrics, and artifacts, plus model versioning and links from registered models to their training runs.
+scope: Experiment tracking, model registry, and reproducibility; Research / automation
+api: '[Tracking docs](https://www.mlflow.org/docs/latest/ml/tracking/) · [REST API](https://www.mlflow.org/docs/latest/api_reference/rest-api.html) · Py: [official](https://github.com/mlflow/mlflow) · Go/PHP: direct HTTP'
+pricing: Free to self-host under [Apache 2.0](https://github.com/mlflow/mlflow/blob/master/LICENSE.txt). Managed hosting is priced separately.
+repo: https://github.com/mlflow/mlflow
+pypi: mlflow
+added: 2026-12-29
+last_verified: 2026-12-29
