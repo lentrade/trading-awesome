@@ -1,0 +1,10 @@
+name: dYdX Chain
+url: https://docs.dydx.exchange/introduction-onboarding_faqs
+category: crypto-exchanges
+description: Decentralized order-book exchange for perpetual futures. A read-only indexer serves market and account data, and clients submit orders to chain nodes.
+scope: Crypto perpetual futures; Market data and trade execution
+api: '[Indexer REST client](https://docs.dydx.exchange/api_integration-clients/indexer_client) · [WebSocket client](https://docs.dydx.exchange/api_integration-clients/socket_client) · [Order submission via node client](https://docs.dydx.exchange/api_integration-clients/validator_client) · Py/TS: [official clients](https://github.com/dydxprotocol/v4-clients)'
+pricing: '[Maker and taker trading fees](https://help.dydx.trade/en/articles/166995-trading-fees-on-dydx) vary by tier and market.'
+repo: https://github.com/dydxprotocol/v4-chain
+added: 2026-12-29
+last_verified: 2026-12-29
