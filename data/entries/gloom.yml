@@ -1,0 +1,11 @@
+name: Gloom
+url: https://gloom.sh/
+category: charting-research
+description: MIT-licensed market research app for desktop, browser, and command line with charts, financials, SEC filings, options chains, news, and portfolio tracking, plus a hosted MCP server.
+scope: U.S. and international equities, ETFs, options, futures, and FX; Traditional markets; Research / automation
+api: '[REST API docs](https://gloom.sh/docs/rest-api) (Pro) · Py/Go/PHP: — · [MCP](https://gloom.sh/docs/mcp) · Market data and Ask Gloom run on [closed-source Gloom Cloud](https://github.com/gloom-sh/gloomberb#data-and-privacy)'
+pricing: Free includes quotes delayed by 15 minutes and 50 MCP calls per day with delayed data. Plus costs **$29/month** and Pro costs **$99/month**, including REST API access ([pricing](https://gloom.sh/pricing)).
+repo: https://github.com/gloom-sh/gloomberb
+affiliation: vendor
+added: 2026-12-29
+last_verified: 2026-12-29
