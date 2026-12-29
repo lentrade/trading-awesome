@@ -1,0 +1,9 @@
+name: Coinalyze
+url: https://coinalyze.net/
+category: crypto-intelligence
+description: Cryptocurrency derivatives dashboard and REST API providing current and historical open interest, funding rates, and liquidations across supported exchanges.
+scope: Crypto futures and perpetuals, with spot market data; Crypto — derivatives; Research / automation
+api: '[API docs](https://api.coinalyze.net/v1/doc/) · Py/Go/PHP: direct HTTP'
+pricing: Free API key with 40 calls per minute. Intraday history retains 1,500 to 2,000 data points per interval, while daily history is retained ([API limits](https://api.coinalyze.net/v1/doc/)).
+added: 2026-12-29
+last_verified: 2026-12-29

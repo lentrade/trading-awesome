@@ -1,0 +1,9 @@
+name: OptionMetrics
+url: https://optionmetrics.com/
+category: options-derivatives
+description: IvyDB datasets provide historical options quotes, volume, open interest, implied volatility, and Greeks, with U.S. end-of-day equity and index options history from January 1996.
+scope: Equity, ETF, and index options in North America, Europe, and Asia-Pacific; Traditional markets; Research / automation
+api: 'No public API identified · [IvyDB US data](https://optionmetrics.com/united-states/) · [WRDS dataset and data dictionary](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/optionmetrics/)'
+pricing: Licensed datasets with quote-based pricing ([contact sales](https://optionmetrics.com/contact/)). WRDS access requires an OptionMetrics data subscription ([WRDS access requirements](https://wrds-www.wharton.upenn.edu/pages/analytics/option-suite-by-wrds/)).
+added: 2026-12-29
+last_verified: 2026-12-29
