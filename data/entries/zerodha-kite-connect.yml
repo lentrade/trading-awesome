@@ -1,0 +1,12 @@
+name: Zerodha Kite Connect
+url: https://zerodha.com/products/api/
+category: brokerage
+description: Brokerage REST API for managing orders, positions, and holdings, with live WebSocket quotes and historical candles on the Connect plan.
+scope: Indian equities, derivatives, and commodities; Brokerage / execution
+api: '[API docs](https://www.kite.trade/docs/connect/v3/) · Py: [official](https://github.com/zerodha/pykiteconnect) (`kiteconnect`) · Go: [official](https://github.com/zerodha/gokiteconnect)'
+pricing: '[Personal](https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/what-are-the-charges-for-kite-apis) is free for order and portfolio management. Connect costs **₹500/month per app** and includes live WebSocket quotes and historical candles.'
+repo: https://github.com/zerodha/pykiteconnect
+repo_role: sdk
+pypi: kiteconnect
+added: 2026-12-29
+last_verified: 2026-12-29

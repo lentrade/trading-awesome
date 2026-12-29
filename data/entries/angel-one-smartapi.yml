@@ -1,0 +1,12 @@
+name: Angel One SmartAPI
+url: https://smartapi.angelone.in/
+category: brokerage
+description: Brokerage REST and WebSocket API for managing orders and portfolios and accessing historical candles and streaming quotes.
+scope: Indian equities, derivatives, and commodities; Brokerage / execution
+api: '[API docs](https://smartapi.angelone.in/docs/Edis/) · Live API orders require a [registered static IP](https://smartapi.angelone.in/exchange-regulations) · Py: [official](https://github.com/angel-one/smartapi-python) (`smartapi-python`)'
+pricing: '[API access](https://smartapi.angelone.in/faq) is free, including historical data. Brokerage charges apply.'
+repo: https://github.com/angel-one/smartapi-python
+repo_role: sdk
+pypi: smartapi-python
+added: 2026-12-29
+last_verified: 2026-12-29
