@@ -1,0 +1,9 @@
+name: MlFinLab
+url: https://hudsonthames.org/mlfinlab/
+category: feature-engineering
+description: Python library from Hudson & Thames for financial machine learning, with tick, volume, and dollar bars, triple-barrier labeling, fractional differentiation, and feature importance.
+scope: Financial ML; feature engineering; Research
+api: 'Py: local package with installation docs and example notebooks in the [subscriber portal](https://portal.hudsonthames.org/) · Go/PHP: —'
+pricing: Proprietary. [Business](https://hudsonthames.org/mlfinlab/) costs £100 per user per month plus VAT and includes a commercial license. Enterprise pricing is customized.
+added: 2026-12-29
+last_verified: 2026-12-29
