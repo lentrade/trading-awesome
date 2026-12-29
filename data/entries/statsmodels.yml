@@ -1,0 +1,11 @@
+name: statsmodels
+url: https://www.statsmodels.org/
+category: ai-ml
+description: Python library for statistical modeling and inference with regression, hypothesis tests, and time-series tools including SARIMAX, vector autoregression, and diagnostic tests.
+scope: Econometrics, statistical forecasting, and model diagnostics; Research / automation
+api: '[Docs](https://www.statsmodels.org/stable/) · [Time-series API](https://www.statsmodels.org/stable/tsa.html) · Py: [official](https://github.com/statsmodels/statsmodels) · Go/PHP: —'
+pricing: Free and open source under [BSD 3-Clause](https://github.com/statsmodels/statsmodels/blob/main/LICENSE.txt).
+repo: https://github.com/statsmodels/statsmodels
+pypi: statsmodels
+added: 2026-12-29
+last_verified: 2026-12-29

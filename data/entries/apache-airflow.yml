@@ -1,0 +1,10 @@
+name: Apache Airflow
+url: https://airflow.apache.org/
+category: infrastructure
+description: Python-based orchestrator for scheduling and monitoring batch workflows as dependency graphs, with task retries, historical backfills, and a web UI.
+scope: Scheduled data ingestion, historical backfills, and research pipelines; Research / automation
+api: '[Docs](https://airflow.apache.org/docs/apache-airflow/stable/) · [REST API v2](https://airflow.apache.org/docs/apache-airflow/stable/stable-rest-api-ref.html) · Py: [official API client](https://github.com/apache/airflow-client-python) · Go/PHP: direct HTTP'
+pricing: Free to self-host under [Apache 2.0](https://github.com/apache/airflow/blob/main/LICENSE). Managed hosting is priced separately.
+repo: https://github.com/apache/airflow
+added: 2026-12-29
+last_verified: 2026-12-29

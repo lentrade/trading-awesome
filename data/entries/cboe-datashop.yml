@@ -1,0 +1,9 @@
+name: Cboe DataShop
+url: https://datashop.cboe.com/
+category: options-derivatives
+description: Cboe marketplace for U.S. listed-options trade files and quote intervals with NBBO data, plus a subscription API for options and equity data.
+scope: U.S. stock, ETF, and index options; Traditional markets; Research / automation
+api: '[All Access API reference](https://www.livevol.com/apis/technical-reference/) · [Option Quotes](https://datashop.cboe.com/option-quote-intervals) · [Option Trades](https://datashop.cboe.com/option-trades) · Py/Go/PHP: direct HTTP'
+pricing: Historical file prices vary by product and order. The All Access API offers a 14-day trial with 500 points per day. Tier 3 costs **$2,499/month** before overages and market-data licenses. Live or delayed option prices require an OPRA subscription ([fees and entitlements](https://datashop.cboe.com/cboe-all-access-api)).
+added: 2026-12-29
+last_verified: 2026-12-29

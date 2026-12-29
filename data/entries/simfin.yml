@@ -1,0 +1,11 @@
+name: SimFin
+url: https://www.simfin.com/en/
+category: market-data
+description: U.S. equity data provider offering quarterly and annual financial statements, historical share prices, and derived financial ratios through a web API and bulk CSV downloads.
+scope: U.S. equities and company fundamentals; Traditional markets; Research / automation
+api: '[Data API and bulk downloads](https://www.simfin.com/en/fundamental-data-download/) · [Python API docs](https://simfin.readthedocs.io/en/stable/index.html) · Py: [official](https://github.com/SimFin/simfin) · Go/PHP: direct HTTP'
+pricing: Free account includes API and bulk CSV access with five years of fundamentals. Start includes ten years and costs **$15/month** billed annually ([pricing](https://www.simfin.com/en/prices/)).
+repo: https://github.com/SimFin/simfin
+repo_role: sdk
+added: 2026-12-29
+last_verified: 2026-12-29

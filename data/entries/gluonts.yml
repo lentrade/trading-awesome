@@ -1,0 +1,11 @@
+name: GluonTS
+url: https://ts.gluon.ai/stable/
+category: ai-ml
+description: Python toolkit for probabilistic time-series forecasting with models such as DeepAR, dataset loaders, and tools for backtesting and evaluating forecast distributions.
+scope: Probabilistic forecasting, neural models, and forecast evaluation; Research / automation
+api: '[Docs](https://ts.gluon.ai/stable/) · Py: [official](https://github.com/awslabs/gluonts) · Go/PHP: —'
+pricing: Free and open source under [Apache 2.0](https://github.com/awslabs/gluonts/blob/dev/LICENSE).
+repo: https://github.com/awslabs/gluonts
+pypi: gluonts
+added: 2026-12-29
+last_verified: 2026-12-29

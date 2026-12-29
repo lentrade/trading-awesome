@@ -1,0 +1,11 @@
+name: sktime
+url: https://www.sktime.net/
+category: ai-ml
+description: Python framework with a scikit-learn-style API for time-series forecasting, classification, regression, clustering, and anomaly detection, with tools for pipelines and temporal validation.
+scope: Time-series modeling and evaluation; Research / automation
+api: '[API reference](https://www.sktime.net/docs/api-reference/) · Py: [official](https://github.com/sktime/sktime) · Go/PHP: —'
+pricing: Free and open source under [BSD 3-Clause](https://github.com/sktime/sktime/blob/main/LICENSE).
+repo: https://github.com/sktime/sktime
+pypi: sktime
+added: 2026-12-29
+last_verified: 2026-12-29

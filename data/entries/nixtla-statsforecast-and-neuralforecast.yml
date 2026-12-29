@@ -1,0 +1,11 @@
+name: Nixtla (StatsForecast and NeuralForecast)
+url: https://nixtlaverse.nixtla.io/
+category: ai-ml
+description: Two Python libraries for time-series forecasting, with statistical models such as AutoARIMA and AutoETS in StatsForecast and neural models such as N-BEATS and NHITS in NeuralForecast.
+scope: Statistical baselines, neural forecasting, and time-series cross-validation; Research / automation
+api: '[StatsForecast docs](https://nixtlaverse.nixtla.io/statsforecast/index.html) · [NeuralForecast docs](https://nixtlaverse.nixtla.io/neuralforecast/docs/getting-started/introduction.html) · Py: [StatsForecast](https://github.com/Nixtla/statsforecast) and [NeuralForecast](https://github.com/Nixtla/neuralforecast), both official · Go/PHP: —'
+pricing: Both libraries are free and open source under Apache 2.0 ([StatsForecast license](https://github.com/Nixtla/statsforecast/blob/main/LICENSE), [NeuralForecast license](https://github.com/Nixtla/neuralforecast/blob/main/LICENSE)).
+repo: https://github.com/Nixtla/statsforecast
+pypi: statsforecast
+added: 2026-12-29
+last_verified: 2026-12-29

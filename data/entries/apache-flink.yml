@@ -1,0 +1,10 @@
+name: Apache Flink
+url: https://flink.apache.org/
+category: infrastructure
+description: Distributed engine for stateful processing of live streams and bounded datasets, with event-time windows, checkpoint recovery, and SQL and DataStream APIs.
+scope: Market-data aggregation, event processing, and streaming ETL; Research / automation
+api: '[Docs](https://nightlies.apache.org/flink/flink-docs-stable/) · [Job management REST API](https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/rest_api/) · Py: [official PyFlink](https://github.com/apache/flink/tree/master/flink-python) · Go/PHP: direct HTTP for job management'
+pricing: Free to self-host under [Apache 2.0](https://github.com/apache/flink/blob/master/LICENSE). Managed hosting is priced separately.
+repo: https://github.com/apache/flink
+added: 2026-12-29
+last_verified: 2026-12-29
