@@ -1,0 +1,10 @@
+name: Prefect
+url: https://www.prefect.io/
+category: infrastructure
+description: Python workflow orchestrator that turns functions into flows and tasks with scheduling, retries, execution tracking, and deployment to worker infrastructure.
+scope: Data ingestion, recurring research jobs, and batch automation; Research / automation
+api: '[Prefect 3 docs](https://www.prefect.io/docs/v3/get-started) · [REST API](https://www.prefect.io/docs/v3/api-ref/rest-api) · Py: [official](https://github.com/PrefectHQ/prefect) · Go/PHP: direct HTTP'
+pricing: Free to self-host under [Apache 2.0](https://github.com/PrefectHQ/prefect/blob/main/LICENSE). Prefect Cloud Hobby is free for up to five deployments and two users. Starter costs **$100/month** ([Cloud pricing](https://www.prefect.io/pricing)).
+repo: https://github.com/PrefectHQ/prefect
+added: 2026-12-29
+last_verified: 2026-12-29
