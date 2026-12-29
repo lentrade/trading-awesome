@@ -1,0 +1,11 @@
+name: Flipside Crypto
+url: https://github.com/FlipsideCrypto/sdk
+category: crypto-intelligence
+description: Former on-chain analytics platform that offered curated blockchain datasets, a self-serve SQL workspace, and a query API.
+scope: Historical coverage of Ethereum, Solana, and other chains; Crypto — spot / on-chain / DeFi; Research / automation
+api: 'Legacy self-serve API discontinued · Py: [archived official SDK](https://github.com/FlipsideCrypto/sdk/tree/main/python)'
+pricing: No current self-serve plan. SonarX took over existing data contracts ([sale announcement](https://www.einpresswire.com/article/913502316/flipside-sells-blockchain-data-business-to-sonarx-commits-fully-to-edisyl-enterprise-ai-platform)).
+status: deprecated
+deprecation_note: The self-serve SQL workspace closed after the blockchain data business was sold to [SonarX](https://sonarx.com/blog/sonarx-acquires-flipside-crypto-blockchain-data-business) in May 2026.
+added: 2026-12-29
+last_verified: 2026-12-29

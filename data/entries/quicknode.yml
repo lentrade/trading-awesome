@@ -1,0 +1,9 @@
+name: QuickNode
+url: https://www.quicknode.com/
+category: web3-defi
+description: Managed blockchain nodes with HTTP and WebSocket RPC endpoints, plus Streams and webhooks for delivering real-time and historical on-chain data.
+scope: Ethereum, Solana, Bitcoin, and other supported networks; Crypto — spot / on-chain / DeFi; Research / automation
+api: '[RPC and API docs](https://www.quicknode.com/docs/welcome) · [Streams docs](https://www.quicknode.com/docs/streams) · Py/Go/PHP: direct HTTP or WebSocket'
+pricing: One-month free trial includes 10 million API credits. Build costs **$49/month** when billed monthly and includes 80 million API credits per month ([pricing](https://www.quicknode.com/pricing)).
+added: 2026-12-29
+last_verified: 2026-12-29
