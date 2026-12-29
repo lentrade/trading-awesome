@@ -1,0 +1,9 @@
+name: CoinDesk Data
+url: https://data.coindesk.com/
+category: crypto-intelligence
+description: Formerly CCData, provides normalized historical and real-time crypto spot and derivatives data, including trades, order books, open interest, and funding rates.
+scope: Cross-exchange crypto spot and derivatives market data; Research / automation
+api: '[CoinDesk Data API](https://developers.coindesk.com/documentation/data-api/introduction) · [REST and WebSocket delivery](https://data.coindesk.com/data-delivery) · Legacy CryptoCompare Min API is deprecated.'
+pricing: 'The free CoinDesk Data API tier was [retired on May 21, 2026](https://data.coindesk.com/blogs/changes-to-coindesk-data-indices-api-free-tier-access). API access requires a subscription.'
+added: 2026-12-29
+last_verified: 2026-12-29

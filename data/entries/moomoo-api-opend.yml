@@ -1,0 +1,12 @@
+name: Moomoo API (OpenD)
+url: https://open.moomoo.com/
+category: brokerage
+description: Brokerage API for quotes, account data, and live or paper trading through the OpenD gateway or a hosted REST and WebSocket API.
+scope: Equities, ETFs, options, and futures across supported markets including Hong Kong and the U.S.; Coverage varies by brokerage entity and account permissions
+api: '[OpenD gateway](https://openapi.moomoo.com/moomoo-api-doc/en/opend/opend-intro.html) · Py: [official OpenD SDK](https://github.com/MoomooOpen/py-moomoo-api) (`moomoo-api`) · [Hosted REST and WebSocket docs](https://open.moomoo.com/api/overview/getting-started)'
+pricing: No extra charge for API calls. Standard brokerage fees apply, and some quotes require a [paid market data entitlement](https://openapi.moomoo.com/moomoo-api-doc/en/intro/authority.html).
+repo: https://github.com/MoomooOpen/py-moomoo-api
+repo_role: sdk
+pypi: moomoo-api
+added: 2026-12-29
+last_verified: 2026-12-29
