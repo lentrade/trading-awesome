@@ -1,0 +1,10 @@
+name: Temporal
+url: https://temporal.io/
+category: infrastructure
+description: Durable workflow orchestration that records execution history so scheduled and long-running tasks can resume after worker failures, with configurable retries for activities.
+scope: Data ingestion, reconciliation, and scheduled research workflows; Research / automation
+api: '[Docs](https://docs.temporal.io/) · [Self-hosting guide](https://docs.temporal.io/self-hosted-guide) · Py: [official](https://github.com/temporalio/sdk-python) · Go: [official](https://github.com/temporalio/sdk-go) · PHP: [official](https://github.com/temporalio/sdk-php)'
+pricing: Self-hosted server is open source under [MIT](https://github.com/temporalio/temporal/blob/main/LICENSE). [Temporal Cloud](https://temporal.io/pricing) pay-as-you-go starts at **$50 per million Actions** with no base monthly fee. Storage is billed separately.
+repo: https://github.com/temporalio/temporal
+added: 2026-12-29
+last_verified: 2026-12-29
