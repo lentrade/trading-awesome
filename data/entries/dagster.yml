@@ -1,0 +1,11 @@
+name: Dagster
+url: https://dagster.io/
+category: infrastructure
+description: Python data orchestrator that models tables, files, and trained models as assets with tracked dependencies, partitioned backfills, and data quality checks.
+scope: Data pipelines, dataset refreshes, and model training workflows; Research / automation
+api: '[Docs](https://dagster.io/docs) · [GraphQL API](https://dagster.io/docs/api/graphql) · Py: [official](https://github.com/dagster-io/dagster) · Go/PHP: direct GraphQL'
+pricing: Free to self-host under [Apache 2.0](https://github.com/dagster-io/dagster/blob/master/LICENSE). Dagster+ Solo starts at **$10/month** plus **$0.04 per credit**, with separate serverless compute charges ([pricing](https://dagster.io/pricing)). Dagster remains a distinct supported product [under Prefect](https://dagster.io/prefect).
+repo: https://github.com/dagster-io/dagster
+pypi: dagster
+added: 2026-12-29
+last_verified: 2026-12-29
