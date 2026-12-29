@@ -1,0 +1,10 @@
+name: ZeroMQ
+url: https://zeromq.org/
+category: infrastructure
+description: Brokerless asynchronous messaging library with publish/subscribe, request/reply, and pipeline patterns over TCP, IPC, and in-process transports.
+scope: Market-data distribution and messaging between services; Research / automation
+api: '[libzmq API reference](https://libzmq.readthedocs.io/en/latest/) · Py: [official](https://github.com/zeromq/pyzmq) · Go: [official](https://github.com/zeromq/goczmq) (CZMQ) · PHP: [project binding](https://github.com/zeromq/php-zmq)'
+pricing: Free and open source. The libzmq core uses [MPL 2.0](https://zeromq.org/license/). Language bindings have their own licenses.
+repo: https://github.com/zeromq/libzmq
+added: 2026-12-29
+last_verified: 2026-12-29

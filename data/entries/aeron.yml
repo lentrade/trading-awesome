@@ -1,0 +1,10 @@
+name: Aeron
+url: https://aeron.io/
+category: infrastructure
+description: Low-latency message transport over UDP unicast, UDP multicast, and IPC, with Aeron Archive for stream recording and replay and Aeron Cluster for replicated services.
+scope: Market-data and order-event transport, stream replay, and fault-tolerant services; Research / automation
+api: '[Transport, Archive, and Cluster docs](https://aeron.io/docs/) · [Java and C/C++ clients](https://github.com/aeron-io/aeron) · Py/Go/PHP: —'
+pricing: Open-source core under [Apache 2.0](https://github.com/aeron-io/aeron/blob/master/LICENSE). [Aeron Premium](https://aeron.io/premium-docs/overview/index.html) is sold by subscription and adds commercial components and support.
+repo: https://github.com/aeron-io/aeron
+added: 2026-12-29
+last_verified: 2026-12-29
