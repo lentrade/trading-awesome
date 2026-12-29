@@ -1,0 +1,10 @@
+name: TradingAgents
+url: https://github.com/TauricResearch/TradingAgents
+category: ai-ml
+description: Terminal research assistant that delegates equity, macro, quantitative, and risk analysis to specialist LLM agents and cites sources for reported figures.
+scope: Equity and macro research, valuation, and portfolio risk analysis
+api: '[CLI installation](https://github.com/TauricResearch/TradingAgents/blob/main/docs/install.md) for Linux and macOS (`@tauric/tradingagents`) · [Model configuration](https://github.com/TauricResearch/TradingAgents/blob/main/docs/models.md) for hosted and self-hosted models'
+pricing: Free CLI under [Apache-2.0](https://github.com/TauricResearch/TradingAgents/blob/main/LICENSE). Built-in financial data requires a Tauric API key and uses account credits. External model charges depend on the provider.
+repo: https://github.com/TauricResearch/TradingAgents
+added: 2026-12-29
+last_verified: 2026-12-29

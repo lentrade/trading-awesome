@@ -1,0 +1,9 @@
+name: Quantocracy
+url: https://quantocracy.com/
+category: education
+description: Curated aggregator of quantitative and systematic trading blogs covering strategy research, backtesting, portfolio construction, and market analysis.
+scope: Quantitative trading research and education
+api: '[RSS feed](https://feeds.feedburner.com/Quantocracy) · Email digest'
+pricing: Free to browse and subscribe.
+added: 2026-12-29
+last_verified: 2026-12-29
