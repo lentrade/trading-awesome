@@ -3,8 +3,9 @@ url: https://github.com/bukosabino/ta
 category: feature-engineering
 description: Pure-Python indicator library built around pandas series for momentum, trend, volatility, and volume features.
 scope: Multi-asset technical analysis; Research
-api: '[Docs](https://technical-analysis-library-in-python.readthedocs.io/) · Py: [official](https://github.com/bukosabino/ta) · Go/PHP: —'
-pricing: Open source.
+api: '[Docs](https://technical-analysis-library-in-python.readthedocs.io/en/latest/) · Py: [official](https://github.com/bukosabino/ta) (`ta`, latest PyPI release 0.11.0 in November 2023) · Go/PHP: —'
+pricing: Free and open source under [MIT](https://github.com/bukosabino/ta/blob/master/LICENSE).
 repo: https://github.com/bukosabino/ta
+pypi: ta
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-29

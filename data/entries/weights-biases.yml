@@ -1,0 +1,11 @@
+name: Weights & Biases
+url: https://www.coreweave.com/products/coreweave-forge/weights-and-biases-models
+category: ai-ml
+description: W&B Models in CoreWeave Forge tracks and compares machine-learning experiments, versions datasets and model artifacts, and runs hyperparameter sweeps.
+scope: Experiment tracking, model and dataset versioning, and hyperparameter tuning; Research / automation
+api: '[Docs](https://docs.coreweave.com/products/wandb) · Py: [official SDK](https://github.com/wandb/wandb) · Go/PHP: —'
+pricing: The Python SDK is [MIT-licensed](https://github.com/wandb/wandb/blob/main/LICENSE). The hosted Free plan includes up to five Models seats and 5 GB of storage per month. Pro starts at **$60/month** on monthly billing ([Forge pricing](https://www.coreweave.com/forge-pricing)).
+repo: https://github.com/wandb/wandb
+repo_role: sdk
+added: 2026-12-29
+last_verified: 2026-12-29
