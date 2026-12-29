@@ -50,7 +50,7 @@ In addition to the main directory, this repository includes focused guides for s
 | [13. Options, volatility & derivatives analytics](#13-options-volatility--derivatives-analytics) | Options-flow analytics, volatility surfaces, Greeks, and derivatives pricing |
 | [14. Alternative data & external intelligence](#14-alternative-data--external-intelligence) | Satellite, web, credit-card, app, and non-traditional data sources |
 | [15. Web3, DeFi & MEV infrastructure](#15-web3-defi--mev-infrastructure) | DeFi protocols, yield analytics, MEV tools, and smart-contract data |
-| [16. Education, competitions & quant communities](#16-education-competitions--quant-communities) | Learning platforms, research tournaments, strategy databases, and academic papers |
+| [16. Education, competitions & quant communities](#16-education-competitions--quant-communities) | Learning platforms, research tournaments, strategy databases, academic papers, and [books](#books-on-quantitative-trading) |
 | [Which service should I choose?](#which-service-should-i-choose) | Practical starting points for common trading and research tasks |
 
 ---
@@ -561,6 +561,29 @@ Quantitative finance is a field where skill development, peer review, and reprod
 | **[SSRN](https://www.ssrn.com/)** | Working-paper repository with extensive coverage of quantitative finance, asset pricing, and algorithmic-trading research. | Traditional markets; quantitative research; macro | [API](https://www.ssrn.com/) · Py/Go/PHP: — | Free to read and submit; some papers may have publisher paywalls after journal acceptance. |
 | **[WorldQuant BRAIN](https://www.worldquantbrain.com/)** | Global quantitative-research platform for discovering, backtesting, and simulating alphas across international equity markets. | Traditional markets; quantitative research; competitions | [Platform](https://www.worldquantbrain.com/) · Py: [research SDK](https://www.worldquantbrain.com/) · Go/PHP: — | Free research platform; compensation and licensing terms apply to submitted alphas. |
 <!-- END GENERATED:table:education -->
+
+### Books on quantitative trading
+
+#### Systematic trading
+
+- Robert Carver, [*Systematic Trading*](https://www.harriman-house.com/authors/robert-carver/systematic-trading/9780857194459) — designing trading rules, sizing positions, and combining strategies into a portfolio.
+- Robert Carver, [*Advanced Futures Trading Strategies*](https://www.harriman-house.com/authors/robert-carver/advanced-futures-trading-strategies/9780857199690) — futures strategies, instrument selection, and the role of trading costs in strategy design.
+- Ernest P. Chan, [*Quantitative Trading*](https://www.wiley.com/en-us/shop/general-finance-investments/quantitative-trading-how-to-build-your-own-algorithmic-trading-business-revised-edition-2nd-edition-p-9781394378043) (revised 2nd ed.) — finding strategy ideas, backtesting, paper trading, and managing risk.
+- Ernest P. Chan, [*Algorithmic Trading*](https://www.wiley.com/en-us/shop/general-finance-investments/algorithmic-trading-winning-strategies-and-their-rationale-p-9781118676998) — the rationale and implementation of mean-reversion and momentum strategies.
+- Ernest P. Chan, [*Machine Trading*](https://www.wiley.com/en-us/shop/general-finance-investments/machine-trading-deploying-computer-algorithms-to-conquer-the-markets-p-9781119244066) — applying machine learning to strategy research, with examples from intraday trading and several asset classes.
+
+#### Market microstructure
+
+- Larry Harris, [*Trading and Exchanges*](https://academic.oup.com/book/52292) — how order types, execution priority, and market structure affect liquidity and trading costs.
+
+#### Options
+
+- Sheldon Natenberg, [*Option Volatility & Pricing*](https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html) (2nd ed.) — option valuation, volatility, hedging, and position risk.
+
+#### Financial machine learning
+
+- Marcos López de Prado, [*Advances in Financial Machine Learning*](https://www.wiley.com/en-us/shop/general-finance-investments/advances-in-financial-machine-learning-p-9781119482109) — financial data labeling, purged cross-validation, and backtest overfitting.
+- Marcos López de Prado, [*Machine Learning for Asset Managers*](https://www.cambridge.org/core/books/machine-learning-for-asset-managers/6D9211305EA2E425D33A9F38D0AE3545) — applying clustering, feature importance, and portfolio construction methods in asset management.
 
 ---
 
