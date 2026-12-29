@@ -1,0 +1,11 @@
+name: stockstats
+url: https://github.com/jealous/stockstats
+category: feature-engineering
+description: Python library that wraps pandas OHLCV data and computes technical indicators such as RSI, MACD, ATR, and Bollinger Bands on demand.
+scope: Multi-asset technical analysis; Research
+api: '[Quick start](https://github.com/jealous/stockstats#quick-start) · Py: [`stockstats`](https://pypi.org/project/stockstats/) · Go/PHP: —'
+pricing: Free and open source under a [three-clause BSD license](https://github.com/jealous/stockstats/blob/master/LICENSE.txt).
+repo: https://github.com/jealous/stockstats
+pypi: stockstats
+added: 2026-12-29
+last_verified: 2026-12-29

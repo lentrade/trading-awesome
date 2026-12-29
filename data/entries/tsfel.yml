@@ -1,0 +1,11 @@
+name: TSFEL
+url: https://tsfel.readthedocs.io/en/latest/
+category: feature-engineering
+description: Time Series Feature Extraction Library for Python. Extracts statistical, temporal, spectral, and fractal features from time series with configurable windows and support for custom features.
+scope: General-purpose time-series feature extraction; Research / automation
+api: '[Feature reference](https://tsfel.readthedocs.io/en/latest/descriptions/feature_list.html) · Py: [`tsfel`](https://pypi.org/project/tsfel/) · Go/PHP: —'
+pricing: Free and open source under [BSD-3-Clause](https://github.com/fraunhoferportugal/tsfel/blob/master/LICENSE.txt).
+repo: https://github.com/fraunhoferportugal/tsfel
+pypi: tsfel
+added: 2026-12-29
+last_verified: 2026-12-29
