@@ -1,0 +1,10 @@
+name: PerformanceAnalytics
+url: https://github.com/braverock/PerformanceAnalytics
+category: portfolio-risk
+description: R package for analyzing asset and portfolio return series, with weighted portfolio returns, Sharpe ratios, drawdowns, value at risk, and expected shortfall.
+scope: Multi-asset portfolio performance and risk analysis; Research
+api: '[Reference manual](https://cran.r-project.org/web/packages/PerformanceAnalytics/refman/PerformanceAnalytics.html) · R: [`PerformanceAnalytics` on CRAN](https://cran.r-project.org/web/packages/PerformanceAnalytics/index.html)'
+pricing: Free and open source under GPL-2 or GPL-3.
+repo: https://github.com/braverock/PerformanceAnalytics
+added: 2026-12-29
+last_verified: 2026-12-29
