@@ -1,0 +1,9 @@
+name: CoinTracking
+url: https://cointracking.info/
+category: portfolio-risk
+description: Crypto portfolio tracker that imports transactions from exchanges, wallets, and CSV files, tracks balances and realized gains, and generates tax reports.
+scope: Crypto, DeFi and NFTs; Portfolio tracking and tax reporting
+api: '[Account Data API](https://cointracking.info/api/api.php) requires an API key and secret and is available on Pro and higher tiers.'
+pricing: '[Free](https://cointracking.info/pricing) covers portfolio tracking. Tax reports start with Starter ($49 or €39/year, up to 200 transactions). Automatic sync and Data API access start with Pro.'
+added: 2026-12-29
+last_verified: 2026-12-29

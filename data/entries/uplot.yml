@@ -1,0 +1,10 @@
+name: uPlot
+url: https://leeoniya.github.io/uPlot/
+category: visualization
+description: Canvas 2D plotting library for streaming time series, line and area charts, bars, and OHLC data, with synchronized cursors and zoom.
+scope: Time-series visualization; Market dashboards; Monitoring
+api: '[Examples](https://leeoniya.github.io/uPlot/demos/index.html) · JS/TS: `uplot` on npm'
+pricing: Free and open source under [MIT](https://github.com/leeoniya/uPlot/blob/master/LICENSE).
+repo: https://github.com/leeoniya/uPlot
+added: 2026-12-29
+last_verified: 2026-12-29
