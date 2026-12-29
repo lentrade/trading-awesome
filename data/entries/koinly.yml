@@ -1,0 +1,9 @@
+name: Koinly
+url: https://koinly.io/
+category: portfolio-risk
+description: Tracks crypto holdings, matches transfers between wallets, calculates capital gains, and generates country-specific tax reports from imported transactions.
+scope: Crypto, DeFi and NFTs; Portfolio tracking and tax reporting
+api: '[Import guide](https://support.koinly.io/en/articles/9489972-how-do-i-add-transactions) · Exchange API sync, wallet imports, and CSV · No public API for account data documented'
+pricing: '[Free plan](https://koinly.io/pricing/) includes portfolio tracking and a gains preview for up to 10,000 transactions across the account. Tax reports start with Newbie ($49 per tax year, 100 transactions).'
+added: 2026-12-29
+last_verified: 2026-12-29
