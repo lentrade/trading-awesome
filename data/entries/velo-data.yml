@@ -1,0 +1,11 @@
+name: Velo Data
+url: https://velo.xyz/
+category: crypto-intelligence
+description: Crypto market dashboard and HTTP API for spot and derivatives data, including open interest, funding rates, liquidations, order-book levels, and options term structure.
+scope: Crypto spot, futures, perpetuals, and options across exchanges; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[API docs](https://docs.velo.xyz/api/) · [TypeScript SDK docs](https://docs.velo.xyz/sdks/) · Py: [official](https://github.com/velodataorg/velo-python) · Go/PHP: direct HTTP'
+pricing: API keys cost **$199/month**. Monthly subscriptions include three months of history. Annual subscriptions include the full available history ([API pricing and access](https://docs.velo.xyz/api/)).
+repo: https://github.com/velodataorg/velo-python
+repo_role: sdk
+added: 2026-12-29
+last_verified: 2026-12-29
