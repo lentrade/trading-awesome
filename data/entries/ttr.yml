@@ -1,0 +1,10 @@
+name: TTR
+url: https://github.com/joshuaulrich/TTR
+category: feature-engineering
+description: R package for calculating technical indicators such as RSI, MACD, and Bollinger Bands, with rolling-window and volatility functions for financial time series.
+scope: Technical trading rules and feature engineering; Research
+api: '[Reference manual](https://cran.r-project.org/web/packages/TTR/refman/TTR.html) · R: [`TTR` on CRAN](https://cran.r-project.org/web/packages/TTR/index.html)'
+pricing: Free and open source under GPL version 2 or later.
+repo: https://github.com/joshuaulrich/TTR
+added: 2026-12-29
+last_verified: 2026-12-29

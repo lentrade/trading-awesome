@@ -1,0 +1,10 @@
+name: quantmod
+url: https://github.com/joshuaulrich/quantmod
+category: feature-engineering
+description: R toolkit for importing market data with getSymbols, transforming OHLC series, and overlaying technical indicators on financial charts.
+scope: Financial time series and technical analysis; Research
+api: '[Reference manual](https://cran.r-project.org/web/packages/quantmod/refman/quantmod.html) · R: [`quantmod` on CRAN](https://cran.r-project.org/web/packages/quantmod/)'
+pricing: Free and open source under GPL-3. Data access terms depend on the source.
+repo: https://github.com/joshuaulrich/quantmod
+added: 2026-12-29
+last_verified: 2026-12-29
