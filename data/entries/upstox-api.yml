@@ -1,0 +1,12 @@
+name: Upstox API
+url: https://upstox.com/developer/api-documentation/
+category: brokerage
+description: Brokerage REST and WebSocket API for order management, positions, historical candles, and streaming quotes, with a sandbox for supported order operations.
+scope: Indian equities, futures, options, and commodities; Brokerage / execution
+api: '[Sandbox](https://upstox.com/developer/api-documentation/sandbox/) uses a separate token for supported order placement, modification, and cancellation endpoints · Py: [official](https://github.com/upstox/upstox-python) (`upstox-python-sdk`)'
+pricing: '[Trading and market data APIs](https://upstox.com/trading-api/) are free to access. Brokerage charges apply.'
+repo: https://github.com/upstox/upstox-python
+repo_role: sdk
+pypi: upstox-python-sdk
+added: 2026-12-29
+last_verified: 2026-12-29
