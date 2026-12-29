@@ -1,0 +1,9 @@
+name: Elite Trader
+url: https://www.elitetrader.com/et/
+category: education
+description: Trading forum with dedicated boards for automated trading, order execution, strategy scripting, brokerage, and data feeds, plus discussions by asset class.
+scope: Stocks, futures, options, forex, and other markets; Trading discussion
+api: '[Automated Trading forum](https://www.elitetrader.com/et/forums/automated-trading.48/)'
+pricing: Free to browse public forums. Registration is required to post.
+added: 2026-12-29
+last_verified: 2026-12-29
