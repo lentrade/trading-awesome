@@ -3,7 +3,7 @@ url: https://www.freqtrade.io/en/stable/
 category: backtesting
 description: Crypto trading bot with strategy development, backtesting, hyperparameter optimization, dry-run, and live exchange execution. Its built-in FreqAI module trains and retrains machine learning models for market forecasts.
 scope: Crypto; Research / automation; Brokerage / execution
-api: '[Docs](https://www.freqtrade.io/en/stable/) · [FreqAI docs](https://www.freqtrade.io/en/stable/freqai/) · Py: [official](https://github.com/freqtrade/freqtrade) · Go/PHP: —'
+api: '[Docs](https://www.freqtrade.io/en/stable/) · [FreqAI docs](https://www.freqtrade.io/en/stable/freqai/) · Py: [official](https://github.com/freqtrade/freqtrade) · Go/PHP: — · [Discord](https://discord.gg/p7nuUNVfP7)'
 pricing: Open source; exchange, hosting, and data costs are separate.
 repo: https://github.com/freqtrade/freqtrade
 added: 2026-07-27
