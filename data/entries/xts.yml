@@ -1,0 +1,10 @@
+name: xts
+url: https://github.com/joshuaulrich/xts
+category: feature-engineering
+description: R package extending zoo with timestamp-indexed time series, date-range subsetting, joins on the time index, and OHLC aggregation to coarser intervals.
+scope: Financial time-series preparation and feature engineering; Research
+api: '[Reference manual](https://cran.r-project.org/web/packages/xts/refman/xts.html) · R: [`xts` on CRAN](https://cran.r-project.org/web/packages/xts/)'
+pricing: Free and open source under GPL version 2 or later.
+repo: https://github.com/joshuaulrich/xts
+added: 2026-12-29
+last_verified: 2026-12-29
