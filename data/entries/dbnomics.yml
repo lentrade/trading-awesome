@@ -1,0 +1,9 @@
+name: DBnomics
+url: https://db.nomics.world/
+category: market-data
+description: Aggregates public economic and financial time series from providers such as the IMF, OECD, and World Bank into a common format accessible through a web catalog and JSON API.
+scope: Global macroeconomic and financial statistics; Traditional markets; Research / automation
+api: '[Web API docs](https://docs.db.nomics.world/web-api/) · [OpenAPI reference](https://api.db.nomics.world/v22/apidocs) · Py: [official](https://git.nomics.world/dbnomics/dbnomics-python-client) · Go/PHP: direct HTTP'
+pricing: Free. The aggregated database is distributed under the Open Database License (ODbL), and underlying data remains subject to each source provider’s terms ([license terms](https://db.nomics.world/about)).
+added: 2026-12-29
+last_verified: 2026-12-29

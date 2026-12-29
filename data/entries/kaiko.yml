@@ -1,10 +1,10 @@
 name: Kaiko
 url: https://www.kaiko.com/
 category: crypto-intelligence
-description: Institutional crypto market-data, derivatives, index, and analytics provider for research, risk, and trading workflows.
-scope: Crypto — spot; Crypto — derivatives; market data
-api: '[API docs](https://docs.kaiko.com/) · Py: — · Go: [official](https://github.com/kaikodata/kaiko-go-sdk) · PHP: —'
-pricing: Enterprise-focused; pricing is on request.
+description: Institutional crypto market-data and index provider that includes Amberdata's derivatives analytics and on-chain data.
+scope: Crypto exchange data, derivatives analytics, and blockchain data; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[Kaiko API docs](https://docs.kaiko.com/) · [Amberdata integration](https://www.kaiko.com/news/amberdata-is-now-fully-integrated-into-kaiko) (Kaiko REST APIs and Kaiko Stream since November 2026) · Py: — · Go: [official](https://github.com/kaikodata/kaiko-go-sdk) · PHP: —'
+pricing: Enterprise pricing is on request ([trial, demo, and quote requests](https://www.kaiko.com/contact-kaiko)).
 repo: https://github.com/kaikodata/kaiko-go-sdk
 added: 2026-07-27
-last_verified: 2026-07-27
+last_verified: 2026-12-29
