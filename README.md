@@ -15,6 +15,8 @@ Reliable trading infrastructure is a prerequisite for serious research and autom
 
 Entries are sorted **alphabetically within each category**, and each one records when it was last verified against the provider's site. Inclusion weighs breadth and reliability of data or execution capability, API maturity, developer ecosystem, workflow relevance, distinctive specialization, and public accessibility. Inclusion in the list is deliberately not a claim about market share, investment returns, or the quality of any individual strategy.
 
+Use **Trading Awesome** to compare brokers, data feeds, and analytics services by market coverage, API and SDK availability, and public pricing. For quantitative finance libraries across programming languages, see [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant). For strategy papers, implementation examples, and systematic trading tutorials, see [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading).
+
 ## 📚 Supplementary Guides
 
 In addition to the main directory, this repository includes focused guides for specific needs:
