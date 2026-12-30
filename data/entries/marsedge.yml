@@ -1,0 +1,11 @@
+name: MarsEdge
+url: https://marsedge.vip/en/spread/
+category: options-derivatives
+description: Cross-venue analytics for perpetual futures, with top-of-book spreads, historical spread baselines, liquidity estimates, and funding-rate comparisons.
+scope: Perpetual futures on crypto assets and tokenized U.S. equities and ETFs; Centralized and on-chain venues; Research / automation
+api: '[OpenAPI spec](https://marsedge.vip/openapi.json) · [Hosted MCP](https://marsedge.vip/mcp) · [MIT-licensed TypeScript MCP server](https://github.com/akgod/marsedge-mcp)'
+pricing: 'Public REST and hosted MCP are free and keyless, with no daily or monthly request quotas. The [per-IP limit](https://marsedge.vip/en/spread/openapi/#rate-limits-pricing) is **25 requests/s** (burst **50**). The optional [self-hosted bot](https://marsedge.vip/en/automation/#operate) has no subscription fee and charges **0.002% of the executed volume per leg**.'
+repo: https://github.com/akgod/marsedge-mcp
+affiliation: vendor
+added: 2026-12-30
+last_verified: 2026-12-30
