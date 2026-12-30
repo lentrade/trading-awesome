@@ -1,10 +1,10 @@
 name: GribStream
 url: https://gribstream.com/
 category: alternative-data
-description: GribStream provides current and archived weather forecasts through a REST API so energy analysts can compare model runs for the same location and delivery hour.
+description: Weather forecast API with an archive of model runs for the same location and delivery hour. Comparing runs helps researchers study revisions to expected power demand, gas demand, and wind generation.
 scope: Global weather forecasts for power, natural gas and agricultural commodities; Research / automation
-api: '[API docs](https://gribstream.com/docs) · Py: [official](https://github.com/GribStream/python-client) · Go: — · PHP: — · [MCP](https://github.com/GribStream/gribstream-mcp)'
+api: '[API docs](https://gribstream.com/docs) · The [`asOf` cutoff](https://gribstream.com/faq) for `/timeseries` filters by model initialization time (`forecasted_at`). Publication and API availability can occur later. · Py: [official](https://github.com/GribStream/python-client) · Go: — · PHP: — · [MCP](https://github.com/GribStream/gribstream-mcp)'
 pricing: Free tier with 1,200 credits per day. Paid plans start at $9.90/month; see [official pricing](https://gribstream.com/#pricing).
 affiliation: vendor
 added: 2026-12-29
-last_verified: 2026-12-29
+last_verified: 2026-12-30
