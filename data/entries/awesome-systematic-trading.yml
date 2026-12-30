@@ -1,0 +1,10 @@
+name: Awesome Systematic Trading
+url: https://github.com/paperswithbacktest/awesome-systematic-trading
+category: education
+description: Curated list by Papers With Backtest that indexes published systematic trading strategies by asset class and collects libraries, books, tutorials, and courses.
+scope: Systematic strategy research, backtesting, and education
+api: '[Strategy index](https://github.com/paperswithbacktest/awesome-systematic-trading#strategies) · [Libraries and packages](https://github.com/paperswithbacktest/awesome-systematic-trading#libraries-and-packages)'
+pricing: Free to browse the public GitHub list.
+repo: https://github.com/paperswithbacktest/awesome-systematic-trading
+added: 2026-12-30
+last_verified: 2026-12-30
