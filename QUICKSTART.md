@@ -233,6 +233,121 @@ print("Report saved to report.html")
 
 ---
 
+## Path 5: "I want to replay a crypto order book"
+
+### Goal
+
+Rebuild the Binance spot BTC/USDT order book from recorded Level 2 (L2) snapshots and updates, then inspect the fills of one simulated market order in NautilusTrader. L2 records the aggregate size at each price level.
+
+### 1. Download a free L2 sample
+
+Tardis.dev makes the first UTC day of each month available without an API key. Download the [January 1, 2020 BTCUSDT archive](https://datasets.tardis.dev/v1/binance/incremental_book_L2/2020/01/01/BTCUSDT.csv.gz) (about 30 MB) as `binance_l2_btcusdt.csv.gz`. The `incremental_book_L2` file contains the opening snapshot and subsequent updates. A replacement snapshot resets the book after a reconnect. Keep the original row order and start at a snapshot if you trim the data. [Tardis CSV docs](https://docs.tardis.dev/downloadable-csv-files/data-types#incremental_book_l2)
+
+```bash
+curl -fL 'https://datasets.tardis.dev/v1/binance/incremental_book_L2/2020/01/01/BTCUSDT.csv.gz' -o binance_l2_btcusdt.csv.gz
+```
+
+### 2. Run the replay
+
+Use a virtual environment with Python 3.12–3.14. This example uses the [NautilusTrader 1.231.0 API](https://github.com/nautechsystems/nautilus_trader/releases/tag/v1.231.0).
+
+```bash
+python -m pip install nautilus_trader==1.231.0
+```
+
+Save this as `replay_l2.py` next to the archive and run `python replay_l2.py`. The loader reads the compressed CSV directly. The example uses an opening slice of the file and drops the final batch because the read limit can cut it mid-update.
+
+```python
+from nautilus_trader.adapters.tardis import TardisCSVDataLoader
+from nautilus_trader.backtest.engine import BacktestEngine
+from nautilus_trader.backtest.models import LatencyModel, MakerTakerFeeModel
+from nautilus_trader.config import BacktestEngineConfig, DataEngineConfig, LoggingConfig
+from nautilus_trader.model.currencies import USDT
+from nautilus_trader.model.data import OrderBookDeltas
+from nautilus_trader.model.enums import AccountType, BookType, OmsType, OrderSide
+from nautilus_trader.model.objects import Money
+from nautilus_trader.test_kit.providers import TestInstrumentProvider
+from nautilus_trader.trading.strategy import Strategy
+
+instrument = TestInstrumentProvider.btcusdt_binance()
+latency_ms = 50
+
+
+class BuyOnce(Strategy):
+    def __init__(self):
+        super().__init__()
+        self.submitted = False
+
+    def on_start(self):
+        self.subscribe_order_book_deltas(instrument.id, BookType.L2_MBP)
+
+    def on_stop(self):
+        self.unsubscribe_order_book_deltas(instrument.id)
+
+    def on_order_book_deltas(self, _deltas):
+        if self.submitted:
+            return
+        book = self.cache.order_book(instrument.id)
+        bid, ask = book.best_bid_price(), book.best_ask_price()
+        if bid is None or ask is None or bid >= ask:
+            return
+        self.submitted = True
+        print(f"At submission: bid={bid}, ask={ask}, latency={latency_ms} ms")
+        self.submit_order(self.order_factory.market(
+            instrument_id=instrument.id,
+            order_side=OrderSide.BUY,
+            quantity=instrument.make_qty(0.5),
+        ))
+
+
+loader = TardisCSVDataLoader(
+    instrument_id=instrument.id,
+    price_precision=instrument.price_precision,
+    size_precision=instrument.size_precision,
+)
+deltas = loader.load_deltas("binance_l2_btcusdt.csv.gz", limit=50_000)
+batches = OrderBookDeltas.batch(deltas)[:-1]
+
+engine = BacktestEngine(BacktestEngineConfig(
+    data_engine=DataEngineConfig(emit_quotes_from_book=True),
+    logging=LoggingConfig(log_level="WARNING"),
+    run_analysis=False,
+))
+try:
+    engine.add_venue(
+        venue=instrument.id.venue,
+        oms_type=OmsType.NETTING,
+        account_type=AccountType.CASH,
+        starting_balances=[Money(10_000, USDT)],
+        book_type=BookType.L2_MBP,
+        latency_model=LatencyModel(base_latency_nanos=latency_ms * 1_000_000),
+        fee_model=MakerTakerFeeModel(),
+        liquidity_consumption=True,
+        trade_execution=False,
+    )
+    engine.add_instrument(instrument)
+    engine.add_data(batches)
+    engine.add_strategy(BuyOnce())
+    engine.run()
+    fills = engine.trader.generate_fills_report()
+    if fills.empty:
+        print("No simulated fills.")
+    else:
+        print(fills[["last_qty", "last_px", "commission"]].to_string(index=False))
+finally:
+    engine.dispose()
+```
+
+### 3. Read the fills and test the assumptions
+
+On this sample, the best ask at submission was 7,196.18 USDT. The 0.5 BTC order filled across five price levels at a volume-weighted average of 7,196.30 USDT with a 50 ms delay and 7,196.25 USDT with zero delay.
+
+- **Spread and depth.** Compare the simulated fill prices and quantities with the best ask at submission. A market buy can fill across several ask levels if the best ask has insufficient displayed size. `liquidity_consumption=True` tracks consumed size between updates. The historical feed stays fixed, so the replay cannot model how other traders would react to your order.
+- **Latency and fees.** Change `latency_ms` from `50` to `0` and rerun. The 50 ms delay is a fixed assumption for order arrival. The test instrument supplies a 0.10% taker fee for this example. Use the fee schedule and measured delays for your own setup when evaluating a strategy.
+- **Passive orders.** This run uses book updates and a market order. L2 gives size at a price level, so it leaves your exact position in the queue unknown. To test passive limit orders, add recorded trades and evaluate a queue or fill model. Report how the results change under different assumptions. [NautilusTrader matching and fills](https://github.com/nautechsystems/nautilus_trader/blob/v1.231.0/docs/concepts/backtesting/fill-prices-and-matching.md)
+
+---
+
 ## Common Pitfalls for Beginners
 
 ### 1. Overfitting

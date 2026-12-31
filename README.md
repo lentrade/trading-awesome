@@ -648,7 +648,7 @@ There is no universal "best" service. Start with the narrowest tool that satisfi
 | Chinese equities and macro data | [AkShare](https://github.com/akfamily/akshare) or [TuShare](https://github.com/waditu/tushare) | Widest free A-share and China macro coverage; sources are public endpoints of varying stability. |
 | Unified prediction-market trading API | [pmxt](https://github.com/pmxt-dev/pmxt) | CCXT-style normalization across event-contract venues; verify venue coverage and maintenance cadence. |
 | Crypto WebSocket data ingestion | [Cryptofeed](https://github.com/bmoscon/cryptofeed) | Normalized multi-exchange feeds including books, funding, and liquidations; you operate the pipelines. |
-| HFT / order-book backtesting | [hftbacktest](https://github.com/nkaz001/hftbacktest) | Queue-position- and latency-aware simulation on full book data; requires quality tick data. |
+| HFT / order-book backtesting | [NautilusTrader](https://nautilustrader.io/) | Replay L2 or L3 data with configurable execution assumptions. [Try the L2 replay quick start](QUICKSTART.md#path-5-i-want-to-replay-a-crypto-order-book). |
 | LLM trading agents | [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) | Multi-agent research workflow; treat output as research input, not as signals. |
 | Self-hosted portfolio tracking | [Ghostfolio](https://ghostfol.io/) | Open-source aggregation and performance analysis; you operate the instance and data connections. |
 
