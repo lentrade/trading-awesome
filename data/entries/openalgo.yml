@@ -1,0 +1,10 @@
+name: OpenAlgo
+url: https://www.openalgo.in/
+category: brokerage
+description: Self-hosted trading platform that provides a unified API for supported Indian brokers and an Analyzer Mode that simulates order execution.
+scope: Indian equities, derivatives, and commodities through supported brokers; Traditional markets; Brokerage / execution
+api: '[REST API docs](https://docs.openalgo.in/api-documentation/v1) · [Analyzer Mode](https://docs.openalgo.in/developers/design-documentation/configuration) · Py: [official](https://github.com/marketcalls/openalgo-python-library) · Go: [official](https://github.com/marketcalls/openalgo-go) · PHP: direct HTTP'
+pricing: Free to self-host under [AGPL 3.0](https://github.com/marketcalls/openalgo/blob/main/License.md). Brokerage and hosting costs are separate.
+repo: https://github.com/marketcalls/openalgo
+added: 2026-12-31
+last_verified: 2026-12-31
