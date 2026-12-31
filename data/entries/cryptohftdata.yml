@@ -1,0 +1,9 @@
+name: CryptoHFTData
+url: https://www.cryptohftdata.com/
+category: crypto-intelligence
+description: Historical crypto market data in hourly Parquet files, including L2 order book snapshots and updates, trades, funding, open interest, and liquidations.
+scope: Crypto exchange history from 2025, with start dates varying by venue and dataset; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[API docs and Python SDK](https://www.cryptohftdata.com/docs) · [Dataset schemas and samples](https://www.cryptohftdata.com/datasets) · Go/PHP: direct HTTP'
+pricing: 'Free without an account or API key up to 60 file downloads per minute per IP. A free account provides an API key that removes this limit and enables S3-compatible bulk downloads. Redistribution requires a separate license. See [pricing and permitted use](https://www.cryptohftdata.com/pricing).'
+added: 2026-12-31
+last_verified: 2026-12-31

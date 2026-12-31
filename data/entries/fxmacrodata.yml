@@ -1,0 +1,12 @@
+name: FXMacroData
+url: https://fxmacrodata.com/
+category: market-data
+description: REST API for macroeconomic releases and central-bank data, with publication timestamps, release calendars, and historical revisions where available.
+scope: Macroeconomic releases, policy rates, and FX data; Traditional markets; Forex / FX; Research / automation
+api: '[API reference](https://fxmacrodata.com/documentation/reference) · Py: [official](https://github.com/fxmacrodata/fxmacrodata) · Go/PHP: direct HTTP'
+pricing: 'Free without an account or API key: up to 100 requests per day, with the most recent 90 days of U.S. macro releases available on a 15-minute delay. Individual access to full available history and non-USD data starts at **$50/month**. See [free access](https://fxmacrodata.com/support) and [plans](https://fxmacrodata.com/subscribe).'
+repo: https://github.com/fxmacrodata/fxmacrodata
+repo_role: sdk
+pypi: fxmacrodata
+added: 2026-12-31
+last_verified: 2026-12-31
