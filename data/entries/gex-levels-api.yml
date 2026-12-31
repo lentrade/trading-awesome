@@ -3,8 +3,8 @@ url: https://gex-levels.com/api
 category: options-derivatives
 description: REST API for U.S. options positioning, including projected NQ and ES levels, strike-level gamma exposure and per-symbol source timestamps.
 scope: U.S. equity, ETF and index options, NQ and ES projections; Traditional markets; Research / automation
-api: '[API docs](https://gex-levels.com/api/docs) · Py/Go/PHP: —'
-pricing: Paid access from **$14.99** per 30 days at the regular rate, before tax. No free trial. Coverage and quotas vary by plan; see [official pricing](https://gex-levels.com/api#plans).
+api: '[API docs](https://gex-levels.com/api/docs) · [Official Python and TypeScript SDKs](https://gex-levels.com/api/docs#developer-start) · Go/PHP: —'
+pricing: 'Levels costs **$14.99 per 30 days** at the regular rate before tax and includes **10,000 requests per period**. Strike-level GEX requires Structure or higher. No free trial for market data. The [free sandbox](https://gex-levels.com/api/sandbox) uses synthetic data without a key. Market data is for [private use only](https://gex-levels.com/api/legal). See [official pricing](https://gex-levels.com/api#plans).'
 affiliation: vendor
 added: 2026-12-31
 last_verified: 2026-12-31
