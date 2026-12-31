@@ -1,0 +1,10 @@
+name: AGGR
+url: https://charts.aggr.trade/
+category: crypto-intelligence
+description: Browser dashboard that aggregates live trades from multiple crypto exchanges by time, market, and side and displays liquidations where exchange feeds provide them.
+scope: Cross-exchange trade flow and liquidations; Crypto — spot / on-chain / DeFi; Crypto — derivatives
+api: '[Source and self-hosting docs](https://github.com/Tucsky/aggr) · Uses exchange WebSocket feeds · Py/Go/PHP: —'
+pricing: Free browser dashboard and open-source self-hosting under [GPL 3.0](https://github.com/Tucsky/aggr/blob/master/LICENSE).
+repo: https://github.com/Tucsky/aggr
+added: 2026-12-31
+last_verified: 2026-12-31
