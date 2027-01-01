@@ -12,7 +12,7 @@ Thanks for helping keep this list accurate and useful. This guide covers who can
 | Report a scam, phishing, or hijacked link | Report it **privately**, see [SECURITY.md](SECURITY.md). |
 | Improve the guides (Quick Start, FAQ, Comparisons) | Open a pull request, or suggest it with the [**Suggest an improvement**](https://github.com/lentrade/trading-awesome/issues/new?template=feedback.yml) form. |
 
-> **Do not edit the tables in `README.md` by hand.** They are generated from [`data/entries/`](data/entries/) and rebuilt automatically after every merge. CI rejects hand edits to the generated tables.
+> **Edit [`data/entries/`](data/entries/) to update the catalog.** The publishing bot rebuilds the README tables and [searchable CSV](data/catalog.csv) after merge. CI rejects hand edits to generated content.
 
 ## Who can submit
 
@@ -133,7 +133,7 @@ Text fields must fit on one line and must not contain `|`, HTML, images, bare UR
 
 1. **Automated checks.** The submission bot or the PR guard checks the contributor rules. CI validates every entry file (required fields, link policy, wording, duplicates), loads the links of changed entries, and runs the unit tests.
 2. **Human review.** A maintainer checks accuracy, relevance, neutrality, and the affiliation disclosure. Nothing is merged automatically.
-3. **Publish.** After merge, a workflow regenerates `README.md` from the data files.
+3. **Publish.** After merge, a workflow regenerates `README.md` and `data/catalog.csv` from the data files.
 
 Typical review time is **3–7 days**.
 
@@ -156,7 +156,8 @@ A **compromised or malicious** link is removed immediately; see [SECURITY.md](SE
 python -m pip install --require-hashes -r scripts/requirements.txt
 python scripts/validate.py              # check every entry
 python scripts/validate.py --base main  # also apply the rules for changed entries
-python scripts/build_readme.py          # optional: preview README.md
+python scripts/build_readme.py          # optional preview of README.md and data/catalog.csv
+python scripts/build_readme.py --check  # check both outputs without writing files
 python -m unittest discover -s tests    # run the tests
 ```
 

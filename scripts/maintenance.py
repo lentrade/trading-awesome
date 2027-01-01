@@ -6,8 +6,8 @@ Commands:
                     sold domain).
     stale           Report entries not verified recently, repository problems, and
                     projects without recent pushes or PyPI uploads.
-    publish-readme  Regenerate README.md and commit it to the default branch if it
-                    changed (used after merges, with the GitHub App token).
+    publish-readme  Regenerate README.md and data/catalog.csv and publish any changes
+                    together after merges using the GitHub App token.
 
 Reports print to stdout. With --issue, the report is kept in a single tracking
 issue that is updated on each run and closed when everything is clean.
@@ -22,8 +22,8 @@ import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from build_readme import render
-from common import README_FILE, as_date, load_categories, load_entries, load_policy, today
+from build_readme import changed_outputs
+from common import ROOT, as_date, load_entries, load_policy, today
 from github_api import GitHub, GitHubError, neutralize
 from netcheck import fetch, latest_pypi_upload, repo_health
 from policy import links_in
@@ -161,20 +161,19 @@ def upsert_report_issue(gh: GitHub, kind: str, body: str, has_findings: bool) ->
 
 
 def publish_readme(gh: GitHub, branch: str, base_sha: str) -> int:
-    current = README_FILE.read_text(encoding="utf-8")
-    updated = render(current, load_entries(), load_categories())
-    if updated == current:
-        print("README.md is up to date; nothing to publish.")
+    files = {path.relative_to(ROOT).as_posix(): text for path, text in changed_outputs().items()}
+    if not files:
+        print("README.md and data/catalog.csv are up to date.")
         return 0
     try:
-        gh.commit_files(branch, base_sha, {"README.md": updated}, "Regenerate README from data/entries",
+        gh.commit_files(branch, base_sha, files, "Обновить каталог из data/entries",
                         force=False, create=False)
     except GitHubError as exc:
         if exc.status == 422:
-            print(f"{branch} moved since this run started; the next run will publish the README.")
+            print(f"{branch} moved since this run started. The next run will publish the catalog.")
             return 0
         raise
-    print("README.md regenerated and committed.")
+    print("Published " + ", ".join(files))
     return 0
 
 
@@ -189,13 +188,12 @@ def main() -> int:
 
     repo = os.environ.get("GITHUB_REPOSITORY", "lentrade/trading-awesome")
     gh = None if args.no_github else GitHub(repo)
-    entries = load_entries()
-
     if args.command == "publish-readme":
         if gh is None or not args.base_sha:
             parser.error("publish-readme needs GitHub access and --base-sha")
         return publish_readme(gh, args.branch, args.base_sha)
 
+    entries = load_entries()
     if args.command == "links":
         body, findings = links_report(entries)
     else:

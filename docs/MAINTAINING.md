@@ -14,20 +14,21 @@ Issue form ──► submission.yml ──► contributor checks ──► conte
 Direct PR ──► pr-guard.yml (API only, never runs PR code) ──► labels / comment / close
           └─► ci.yml (tests, validate changed entries, load their links)
 
-Merge to main ──► publish-readme.yml ──► README.md regenerated and committed by the app
+Merge to main ──► publish-readme.yml ──► app updates README.md and data/catalog.csv together
 Every Monday  ──► maintenance.yml ──► "Link check report" and "Stale entries report" issues
 ```
 
 | File | Purpose |
 | --- | --- |
-| `data/entries/*.yml` | One file per entry; the source of truth for the README tables |
-| `data/categories.yml` | Section ids, numbers, and titles (must match the README headings and the form dropdown) |
+| `data/entries/*.yml` | One file per entry, shared by the README and CSV |
+| `data/categories.yml` | Section IDs, numbers and titles, plus groups and short titles for the contents |
+| `data/catalog.csv` | Searchable index of active entries with plain-text fields and provider URLs |
 | `.github/submission-policy.yml` | Thresholds, rate limits, blocklists |
 | `scripts/submission.py` | Issue form → checks → pull request |
 | `scripts/pr_guard.py` | Rules for pull requests opened directly |
 | `scripts/validate.py` | Schema and policy validation (CI) |
-| `scripts/build_readme.py` | Renders the generated regions of `README.md` |
-| `scripts/maintenance.py` | Weekly link and staleness reports; README publishing |
+| `scripts/build_readme.py` | Renders the generated regions of `README.md` and the CSV |
+| `scripts/maintenance.py` | Weekly link and staleness reports and catalog publishing |
 
 ## One-time setup
 
@@ -112,6 +113,7 @@ The workflows that need the app (`submission.yml`, `publish-readme.yml`) run in 
 python -m pip install --require-hashes -r scripts/requirements.txt
 python -m unittest discover -s tests
 python scripts/validate.py
+python scripts/build_readme.py --check             # compare both outputs with the current YAML
 python scripts/maintenance.py links --no-github      # full link check, prints a report
 python scripts/submission.py --event event.json --offline   # replay a saved issues event
 ```
