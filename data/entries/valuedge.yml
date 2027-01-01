@@ -3,8 +3,8 @@ url: https://valuedge.app
 category: charting-research
 description: Stock research platform and hosted MCP for intrinsic value estimates, company fundamentals, comparisons, and daily technical indicators, without trade execution.
 scope: Public equities; Traditional markets; Research / automation
-api: '[API docs](https://valuedge.app/connect) · Py/Go/PHP: — · [MCP](https://valuedge.app/mcp/stock-analysis)'
-pricing: Free tier; paid ValuEdge plans start at **$14.99/month**. MCP access is included in paid plans; see the [official pricing page](https://valuedge.app/pricing) for current plan details.
+api: '[MCP docs](https://valuedge.app/connect) · [Stock Analysis MCP](https://valuedge.app/mcp/stock-analysis) offers ticker lookup without signing in. Daily technical analysis requires OAuth and uses the account research allowance. · Py/Go/PHP: —'
+pricing: Lite costs **$14.99/month** for new subscriptions. Free accounts have a shared allowance of **3 stock research uses per 7 days**. See [official pricing](https://valuedge.app/pricing).
 affiliation: vendor
 added: 2026-12-01
 last_verified: 2027-01-01
