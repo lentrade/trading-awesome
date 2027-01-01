@@ -1,0 +1,10 @@
+name: ta4j
+url: https://github.com/ta4j/ta4j
+category: feature-engineering
+description: Java library for technical indicators, composable strategy rules, and backtesting on OHLCV time series.
+scope: Technical analysis and strategy research on the JVM; Research / automation
+api: '[Java: `ta4j-core`](https://github.com/ta4j/ta4j#install-in-seconds) requires Java 25+ · [Backtesting guide](https://ta4j.github.io/ta4j-wiki/Backtesting.html) · Py/Go/PHP: —'
+pricing: Free and open source under the [MIT license](https://github.com/ta4j/ta4j#license-and-risk).
+repo: https://github.com/ta4j/ta4j
+added: 2026-12-31
+last_verified: 2026-12-31
