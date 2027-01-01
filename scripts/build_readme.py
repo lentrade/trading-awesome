@@ -125,7 +125,7 @@ def render(readme: str, entries: list[Entry], categories: list[Category]) -> str
             body = render_table(by_category[arg])
         elif key == "count":
             return f"{match.group(1)}{len(active)}{match.group(4)}"
-        elif key in ("category-count", "category-count:summary"):
+        elif key == "category-count":
             return f"{match.group(1)}{len(categories)}{match.group(4)}"
         elif key == "recent":
             body = render_recent(active)

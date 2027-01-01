@@ -1,5 +1,6 @@
 import csv
 import io
+import re
 import sys
 import tempfile
 import unittest
@@ -21,6 +22,12 @@ class BuildTest(unittest.TestCase):
         current = README_FILE.read_text(encoding="utf-8")
         once = render(current, load_entries(), load_categories())
         self.assertEqual(render(once, load_entries(), load_categories()), once)
+
+    def test_contents_and_anchor_are_outside_collapsible_sections(self):
+        readme = README_FILE.read_text(encoding="utf-8")
+        visible = re.sub(r"<details\b.*?</details>", "", readme, flags=re.DOTALL | re.IGNORECASE)
+        self.assertIn("\n## Table of Contents\n", visible)
+        self.assertIn("contents", generated_regions(visible))
 
     def test_tables_are_sorted(self):
         regions = generated_regions(README_FILE.read_text(encoding="utf-8"))
@@ -48,7 +55,7 @@ class CatalogTest(unittest.TestCase):
         self.categories = [Category("feeds", 1, "Feeds, FX & equities", "Markets", "Feeds")]
         self.template = "\n".join(
             f"<!-- BEGIN GENERATED:{key} --><!-- END GENERATED:{key} -->"
-            for key in ("count", "category-count", "category-count:summary", "contents", "recent", "table:feeds")
+            for key in ("count", "category-count", "contents", "recent", "table:feeds")
         )
         self.entries = [
             Entry(Path(name + ".yml"), {
@@ -65,7 +72,6 @@ class CatalogTest(unittest.TestCase):
         regions = generated_regions(render(self.template, self.entries, self.categories))
         self.assertEqual(regions["count"], "2")
         self.assertEqual(regions["category-count"], "1")
-        self.assertEqual(regions["category-count:summary"], "1")
         self.assertIn("[Feeds](#1-feeds-fx--equities) (2)", regions["contents"])
         self.assertEqual(regions["recent"].strip(),
                          "**3 Jan 2026** · [Zulu](https://zulu.example/) · [alpha](https://alpha.example/)")

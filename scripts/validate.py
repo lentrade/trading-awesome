@@ -167,7 +167,7 @@ def check_same_site(entry: Entry, entries: list[Entry], report: Report) -> None:
 def check_readme(categories, report: Report) -> None:
     readme = README_FILE.read_text(encoding="utf-8")
     regions = generated_regions(readme)
-    for key in ("count", "category-count", "category-count:summary", "recent", "contents"):
+    for key in ("count", "category-count", "recent", "contents"):
         if key not in regions:
             report.error(README_FILE, f"missing generated region for `{key}`")
     if "](data/catalog.csv)" not in readme:
