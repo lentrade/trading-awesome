@@ -19,7 +19,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from build_readme import generated_regions, render, render_catalog
+from build_readme import generated_regions, render, render_catalog, render_heading
 from common import (
     AFFILIATIONS,
     CATALOG_FILE,
@@ -173,8 +173,8 @@ def check_readme(categories, report: Report) -> None:
     if "](data/catalog.csv)" not in readme:
         report.error(README_FILE, "missing link to the searchable catalog")
     for category in categories:
-        if f"## {category.heading}\n" not in readme:
-            report.error(README_FILE, f"missing heading `## {category.heading}`")
+        if regions.get(f"heading:{category.id}", "").strip() != render_heading(category):
+            report.error(README_FILE, f"missing or incorrect generated heading for `{category.id}`")
         if f"table:{category.id}" not in regions:
             report.error(README_FILE, f"missing table marker for `{category.id}`")
         if f"](#{category.anchor})" not in regions.get("contents", ""):

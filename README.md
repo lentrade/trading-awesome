@@ -74,9 +74,9 @@ The tables and CSV are generated from the same YAML records. The [editorial crit
 
 </details>
 
----
-
-## 1. Brokerage, execution & algorithmic trading
+<!-- BEGIN GENERATED:heading:brokerage -->
+## <br>1. Brokerage, execution & algorithmic trading
+<!-- END GENERATED:heading:brokerage -->
 
 These tools are the strongest starting points when a workflow needs more than data: they support automated orders, brokerage integration, paper/live trading, or research-to-execution deployment. Regulatory eligibility and supported instruments can differ by country, account type, and product entity.
 
@@ -108,9 +108,9 @@ These tools are the strongest starting points when a workflow needs more than da
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 2. Traditional markets, macro & multi-asset data
+<!-- BEGIN GENERATED:heading:market-data -->
+## <br>2. Traditional markets, macro & multi-asset data
+<!-- END GENERATED:heading:market-data -->
 
 For quantitative strategies and investment research, data quality depends on more than an endpoint count. Verify entitlement terms, adjustment basis, exchange coverage, latency, corporate-action treatment, and whether a data field is real-time, delayed, end-of-day, or derived. These providers span a practical range from accessible developer APIs to specialist institutional feeds.
 
@@ -165,9 +165,9 @@ For quantitative strategies and investment research, data quality depends on mor
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 3. Crypto exchange APIs & interoperability
+<!-- BEGIN GENERATED:heading:crypto-exchanges -->
+## <br>3. Crypto exchange APIs & interoperability
+<!-- END GENERATED:heading:crypto-exchanges -->
 
 Exchange APIs combine public market-data feeds with private account and order endpoints. They are powerful but operationally sensitive: use IP restrictions, least-privilege keys, subaccounts, testnet/paper environments where available, and exchange-specific rate-limit handling. Availability, leverage, derivatives access, and fees can be restricted by jurisdiction.
 
@@ -190,9 +190,9 @@ Exchange APIs combine public market-data feeds with private account and order en
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 4. Crypto market intelligence & on-chain analytics
+<!-- BEGIN GENERATED:heading:crypto-intelligence -->
+## <br>4. Crypto market intelligence & on-chain analytics
+<!-- END GENERATED:heading:crypto-intelligence -->
 
 On-chain analytics and crypto intelligence tools help traders evaluate network activity, wallet behavior, exchange flows, token economics, liquidation risk, social attention, and decentralized-finance activity. These signals are contextual rather than deterministic; they should be combined with market structure, liquidity, and risk controls rather than treated as standalone trade triggers.
 
@@ -237,9 +237,9 @@ On-chain analytics and crypto intelligence tools help traders evaluate network a
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 5. Charting, research & no-code decision support
+<!-- BEGIN GENERATED:heading:charting-research -->
+## <br>5. Charting, research & no-code decision support
+<!-- END GENERATED:heading:charting-research -->
 
 These services are valuable to discretionary and hybrid workflows even when they do not provide a general public trading API. They prioritize charting, dashboards, research, portfolio views, AI-assisted analysis, or no-code strategy experimentation. API access should never be inferred from a web dashboard, embedded widget, Pine Script environment, or broker integration.
 
@@ -272,9 +272,9 @@ These services are valuable to discretionary and hybrid workflows even when they
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 6. Signal providers & event intelligence
+<!-- BEGIN GENERATED:heading:signals -->
+## <br>6. Signal providers & event intelligence
+<!-- END GENERATED:heading:signals -->
 
 A signal is an input to a decision process, not a promise of profit. This section prioritizes tools that turn price action, indicators, news, sentiment, or user-defined rules into alerts and machine-readable events. Before automating an action, test for repainting, duplicate delivery, stale events, clock drift, webhook retries, and the difference between an informational alert and an executable order instruction.
 
@@ -301,9 +301,9 @@ A signal is an input to a decision process, not a promise of profit. This sectio
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 7. Trading infrastructure & event-driven systems
+<!-- BEGIN GENERATED:heading:infrastructure -->
+## <br>7. Trading infrastructure & event-driven systems
+<!-- END GENERATED:heading:infrastructure -->
 
 These are general-purpose infrastructure projects rather than signal generators. They become trading tools when used to ingest ticks, retain historical events, distribute market and order messages, calculate analytics, and monitor production systems. Architecture should follow measured throughput, latency, recovery, ordering, and retention requirements—not fashion.
 
@@ -334,9 +334,9 @@ These are general-purpose infrastructure projects rather than signal generators.
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 8. Backtesting engines & trading frameworks
+<!-- BEGIN GENERATED:heading:backtesting -->
+## <br>8. Backtesting engines & trading frameworks
+<!-- END GENERATED:heading:backtesting -->
 
 Backtests are models of execution, not recordings of achievable returns. Compare engines by data model, event ordering, corporate actions, fee and slippage support, order semantics, portfolio accounting, reproducibility, and the path from research to live deployment. Guard explicitly against look-ahead bias, survivorship bias, overfitting, and unrealistic liquidity assumptions.
 
@@ -365,9 +365,9 @@ Backtests are models of execution, not recordings of achievable returns. Compare
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 9. Portfolio analytics & risk
+<!-- BEGIN GENERATED:heading:portfolio-risk -->
+## <br>9. Portfolio analytics & risk
+<!-- END GENERATED:heading:portfolio-risk -->
 
 These libraries answer different questions: some explain realized performance, while others construct allocations under assumptions about expected returns, covariance, constraints, or tail risk. Do not treat an optimizer's precise weights as precise knowledge; validate estimation error, turnover, capacity, costs, constraints, and out-of-sample stability.
 
@@ -398,9 +398,9 @@ These libraries answer different questions: some explain realized performance, w
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 10. AI & machine-learning frameworks
+<!-- BEGIN GENERATED:heading:ai-ml -->
+## <br>10. AI & machine-learning frameworks
+<!-- END GENERATED:heading:ai-ml -->
 
 AI frameworks can accelerate forecasting, representation learning, language analysis, research automation, and experimentation, but they do not solve data leakage, non-stationarity, execution costs, or weak validation. Financial LLM and reinforcement-learning projects in particular should be treated as research infrastructure until they pass realistic walk-forward, paper-trading, operational, and risk review.
 
@@ -429,9 +429,9 @@ AI frameworks can accelerate forecasting, representation learning, language anal
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 11. Feature engineering & technical analysis
+<!-- BEGIN GENERATED:heading:feature-engineering -->
+## <br>11. Feature engineering & technical analysis
+<!-- END GENERATED:heading:feature-engineering -->
 
 Feature libraries make transformations repeatable; they do not make a feature predictive. Every rolling calculation, normalization, label, or learned representation must respect event time, publication delay, asset availability, and train/test boundaries. Pin formulas and package versions when indicator parity matters across research and production.
 
@@ -458,9 +458,9 @@ Feature libraries make transformations repeatable; they do not make a feature pr
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 12. Financial visualization
+<!-- BEGIN GENERATED:heading:visualization -->
+## <br>12. Financial visualization
+<!-- END GENERATED:heading:visualization -->
 
 Visualization libraries differ from data vendors: most render data that you must source, license, normalize, and stream yourself. Evaluate update performance, time-zone handling, accessibility, annotation needs, export requirements, mobile behavior, and commercial licensing before selecting a charting layer.
 
@@ -481,9 +481,9 @@ Visualization libraries differ from data vendors: most render data that you must
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 13. Options, volatility & derivatives analytics
+<!-- BEGIN GENERATED:heading:options-derivatives -->
+## <br>13. Options, volatility & derivatives analytics
+<!-- END GENERATED:heading:options-derivatives -->
 
 Options and derivatives analytics require specialized data: implied-volatility surfaces, Greeks, skew, term structure, and open-interest distribution. These tools differ from general market-data APIs because they model non-linear payoff structures and sensitivity measures that change with spot, time, and volatility. Always verify whether a provider returns model-based or exchange-reported Greeks, and whether historical surfaces are end-of-day or intraday.
 
@@ -511,9 +511,9 @@ Options and derivatives analytics require specialized data: implied-volatility s
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 14. Alternative data & external intelligence
+<!-- BEGIN GENERATED:heading:alternative-data -->
+## <br>14. Alternative data & external intelligence
+<!-- END GENERATED:heading:alternative-data -->
 
 Alternative data sources can provide signals that are orthogonal to price and volume, but they also introduce unique challenges: collection bias, lag, coverage gaps, and compliance constraints. Evaluate whether a dataset has sufficient history for backtesting, whether it can be replicated or is exclusive, and whether its alpha decays as adoption grows.
 
@@ -539,9 +539,9 @@ Alternative data sources can provide signals that are orthogonal to price and vo
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 15. Web3, DeFi & MEV infrastructure
+<!-- BEGIN GENERATED:heading:web3-defi -->
+## <br>15. Web3, DeFi & MEV infrastructure
+<!-- END GENERATED:heading:web3-defi -->
 
 Decentralized-finance infrastructure spans protocol analytics, yield optimization, MEV extraction, smart-contract monitoring, and cross-chain bridges. These tools sit closer to execution and infrastructure than to traditional market-data APIs: they interact with on-chain state, mempool transactions, and smart-contract events. Use them with appropriate wallet security, gas-management, and slippage controls.
 
@@ -563,9 +563,9 @@ Decentralized-finance infrastructure spans protocol analytics, yield optimizatio
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## 16. Education, competitions & quant communities
+<!-- BEGIN GENERATED:heading:education -->
+## <br>16. Education, competitions & quant communities
+<!-- END GENERATED:heading:education -->
 
 Quantitative finance is a field where skill development, peer review, and reproducible research matter as much as capital and data. These platforms offer structured learning, competitive practice, curated research, and open-source discovery. They do not replace a trading strategy, but they can accelerate the path from idea to validated hypothesis.
 

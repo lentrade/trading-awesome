@@ -29,6 +29,16 @@ class BuildTest(unittest.TestCase):
         self.assertIn("\n## Table of Contents\n", visible)
         self.assertIn("contents", generated_regions(visible))
 
+    def test_category_headings_keep_mobile_clearance_and_original_anchors(self):
+        categories = load_categories()
+        readme = render(README_FILE.read_text(encoding="utf-8"), [], categories)
+        regions = generated_regions(readme)
+        for category in categories:
+            with self.subTest(category=category.id):
+                heading = regions[f"heading:{category.id}"].strip()
+                self.assertEqual(heading, f"## <br>{category.heading}")
+                self.assertEqual(regions["contents"].count(f"](#{category.anchor})"), 1)
+
     def test_tables_are_sorted(self):
         regions = generated_regions(README_FILE.read_text(encoding="utf-8"))
         for key, body in regions.items():
