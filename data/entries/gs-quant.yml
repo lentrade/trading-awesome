@@ -1,0 +1,11 @@
+name: GS Quant
+url: https://github.com/goldmansachs/gs-quant
+category: portfolio-risk
+description: Goldman Sachs Python toolkit with standalone time-series analytics and integrations for derivatives pricing and portfolio risk.
+scope: Financial time-series analysis, derivatives valuation, and portfolio risk; Traditional markets; Research / automation
+api: '[Installation and API access](https://github.com/goldmansachs/gs-quant#gs-quant) · Py: [official package](https://pypi.org/project/gs-quant/)'
+pricing: 'The Python toolkit is free under [Apache 2.0](https://github.com/goldmansachs/gs-quant/blob/master/LICENSE). Hosted pricing and risk APIs require Goldman Sachs credentials issued to [institutional clients](https://pypi.org/project/gs-quant/).'
+repo: https://github.com/goldmansachs/gs-quant
+pypi: gs-quant
+added: 2027-01-01
+last_verified: 2027-01-01
