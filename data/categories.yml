@@ -1,49 +1,82 @@
 # Sections of the list. `number` and `title` must match the README headings.
+# The compact contents use `group` and `short_title` without changing those headings.
 - id: brokerage
   number: 1
   title: "Brokerage, execution & algorithmic trading"
+  group: Execution & infrastructure
+  short_title: Brokers
 - id: market-data
   number: 2
   title: "Traditional markets, macro & multi-asset data"
+  group: Markets & data
+  short_title: Markets & macro
 - id: crypto-exchanges
   number: 3
   title: "Crypto exchange APIs & interoperability"
+  group: Execution & infrastructure
+  short_title: Exchange APIs
 - id: crypto-intelligence
   number: 4
   title: "Crypto market intelligence & on-chain analytics"
+  group: Markets & data
+  short_title: Crypto data
 - id: charting-research
   number: 5
   title: "Charting, research & no-code decision support"
+  group: Research & strategy
+  short_title: Charting
 - id: signals
   number: 6
   title: "Signal providers & event intelligence"
+  group: Research & strategy
+  short_title: Signals
 - id: infrastructure
   number: 7
   title: "Trading infrastructure & event-driven systems"
+  group: Execution & infrastructure
+  short_title: Infrastructure
 - id: backtesting
   number: 8
   title: "Backtesting engines & trading frameworks"
+  group: Research & strategy
+  short_title: Backtesting
 - id: portfolio-risk
   number: 9
   title: "Portfolio analytics & risk"
+  group: Research & strategy
+  short_title: Portfolio & risk
 - id: ai-ml
   number: 10
   title: "AI & machine-learning frameworks"
+  group: Build & learn
+  short_title: AI & ML
 - id: feature-engineering
   number: 11
   title: "Feature engineering & technical analysis"
+  group: Build & learn
+  short_title: Technical analysis
 - id: visualization
   number: 12
   title: "Financial visualization"
+  group: Build & learn
+  short_title: Visualization
 - id: options-derivatives
   number: 13
   title: "Options, volatility & derivatives analytics"
+  group: Markets & data
+  short_title: Derivatives
 - id: alternative-data
   number: 14
   title: "Alternative data & external intelligence"
+  group: Markets & data
+  short_title: Alternative data
 - id: web3-defi
   number: 15
   title: "Web3, DeFi & MEV infrastructure"
+  group: Execution & infrastructure
+  short_title: Web3 & DeFi
 - id: education
   number: 16
   title: "Education, competitions & quant communities"
+  group: Build & learn
+  short_title: Education

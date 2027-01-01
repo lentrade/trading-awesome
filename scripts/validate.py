@@ -1,10 +1,10 @@
-"""Validate data/entries/*.yml, the README markers, and the issue forms.
+"""Validate data/entries/*.yml, the generated catalog, and the issue forms.
 
 Usage:
     python scripts/validate.py                    # structural checks for every entry
     python scripts/validate.py --base origin/main # also apply editorial rules to entries
                                                   # changed since the base ref, and reject
-                                                  # hand edits to generated README tables
+                                                  # hand edits to generated content
 
 Errors exit with status 1. Warnings are printed but do not fail the run. When
 running inside GitHub Actions, findings are emitted as file annotations.
@@ -19,9 +19,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-from build_readme import generated_regions, render
+from build_readme import generated_regions, render, render_catalog
 from common import (
     AFFILIATIONS,
+    CATALOG_FILE,
     ENTRY_FIELDS,
     PYPI_NAME_RE,
     README_FILE,
@@ -165,12 +166,18 @@ def check_same_site(entry: Entry, entries: list[Entry], report: Report) -> None:
 
 def check_readme(categories, report: Report) -> None:
     readme = README_FILE.read_text(encoding="utf-8")
+    regions = generated_regions(readme)
+    for key in ("count", "category-count", "category-count:summary", "recent", "contents"):
+        if key not in regions:
+            report.error(README_FILE, f"missing generated region for `{key}`")
+    if "](data/catalog.csv)" not in readme:
+        report.error(README_FILE, "missing link to the searchable catalog")
     for category in categories:
         if f"## {category.heading}\n" not in readme:
             report.error(README_FILE, f"missing heading `## {category.heading}`")
-        if f"<!-- BEGIN GENERATED:table:{category.id} -->" not in readme:
+        if f"table:{category.id}" not in regions:
             report.error(README_FILE, f"missing table marker for `{category.id}`")
-        if f"](#{category.anchor})" not in readme:
+        if f"](#{category.anchor})" not in regions.get("contents", ""):
             report.warning(README_FILE, f"table of contents does not link to #{category.anchor}")
 
 
@@ -233,6 +240,8 @@ def main() -> int:
     check_collection(entries, report)
     check_readme(categories, report)
     check_forms(categories, report)
+    if not CATALOG_FILE.is_file():
+        report.error(CATALOG_FILE, "missing catalog. Run python scripts/build_readme.py")
 
     if args.base:
         changed = set(changed_files(args.base))
@@ -242,7 +251,11 @@ def main() -> int:
                 check_same_site(entry, entries, report)
                 if args.online:
                     check_online(entry, report)
-        if "README.md" in changed:
+        # A YAML-only PR leaves both generated files to the post-merge publisher.
+        if "data/catalog.csv" in changed and not report.errors:
+            if CATALOG_FILE.read_text(encoding="utf-8") != render_catalog(entries, categories):
+                report.error(CATALOG_FILE, "edit the YAML and run python scripts/build_readme.py")
+        if "README.md" in changed and not report.errors:
             before = base_readme(args.base)
             after = README_FILE.read_text(encoding="utf-8")
             if before is not None:
@@ -251,7 +264,7 @@ def main() -> int:
                 # is a hand edit that the next rebuild would silently discard.
                 old, new = generated_regions(before), generated_regions(after)
                 fresh = generated_regions(render(after, entries, categories))
-                edited = sorted(k for k in new if k in old and new[k] not in (old[k], fresh.get(k)))
+                edited = sorted(k for k in new if new[k] not in (old.get(k), fresh.get(k)))
                 if edited:
                     report.error(README_FILE, "generated tables were edited by hand ("
                                  + ", ".join(edited) + "); edit data/entries/*.yml instead")

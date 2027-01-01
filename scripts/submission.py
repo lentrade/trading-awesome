@@ -434,7 +434,7 @@ def pr_body(out: Outcome, issue_number: int, author: str, trust: TrustResult, ki
     affiliation = out.data.get("affiliation")
     if affiliation and affiliation != "none":
         lines += ["", f"> **Disclosure:** the submitter reports a relationship with this service (`{affiliation}`)."]
-    lines += ["", "README.md is regenerated automatically after merge.", "", f"Closes #{issue_number}"]
+    lines += ["", "README.md and data/catalog.csv update automatically after merge.", "", f"Closes #{issue_number}"]
     return "\n".join(lines)
 
 

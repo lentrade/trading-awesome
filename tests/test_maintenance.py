@@ -4,14 +4,36 @@ import json
 import sys
 import unittest
 import urllib.error
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from common import Entry, today  # noqa: E402
-from maintenance import links_report, stale_report  # noqa: E402
+from common import CATALOG_FILE, README_FILE, Entry, today  # noqa: E402
+from maintenance import links_report, publish_readme, stale_report  # noqa: E402
 from netcheck import FetchResult, latest_pypi_upload  # noqa: E402
+
+
+class PublishTest(unittest.TestCase):
+    def test_publishes_only_changed_files_in_one_commit(self):
+        cases = [
+            ({README_FILE: "readme", CATALOG_FILE: "csv"}, {"README.md": "readme", "data/catalog.csv": "csv"}),
+            ({CATALOG_FILE: "csv"}, {"data/catalog.csv": "csv"}),
+            ({README_FILE: "readme"}, {"README.md": "readme"}),
+            ({}, {}),
+        ]
+        for changes, files in cases:
+            gh = Mock()
+            with (self.subTest(files=list(files)), patch("maintenance.changed_outputs", return_value=changes),
+                  redirect_stdout(io.StringIO())):
+                self.assertEqual(publish_readme(gh, "main", "abc"), 0)
+                if not changes:
+                    gh.commit_files.assert_not_called()
+                    continue
+                gh.commit_files.assert_called_once()
+                self.assertEqual(gh.commit_files.call_args.args[:3], ("main", "abc", files))
+                self.assertEqual(gh.commit_files.call_args.kwargs, {"force": False, "create": False})
 
 
 class LinksReportTest(unittest.TestCase):
