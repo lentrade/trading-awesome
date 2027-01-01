@@ -1,0 +1,11 @@
+name: OpenPineScript
+url: https://github.com/be-thomas/OpenPineScript
+category: backtesting
+description: Local compiler and runtime for Pine Script v1–v6 indicators and strategy backtests using user-supplied OHLCV data.
+scope: Pine Script strategy research on local data; Research / automation
+api: '[CLI and JavaScript docs](https://be-thomas.github.io/OpenPineScript/) · CLI requires Node.js 20+ · Py: [official wrapper](https://github.com/be-thomas/OpenPineScript#-why-openpinescript) · Go/PHP: — · [Pine v6 order execution](https://github.com/be-thomas/OpenPineScript/blob/main/docs/common/CONFORMANCE.md) has yet to be verified against TradingView backtest results.'
+pricing: Free and open source under [GPL 3.0](https://github.com/be-thomas/OpenPineScript/blob/main/LICENSE).
+repo: https://github.com/be-thomas/OpenPineScript
+pypi: openpinescript
+added: 2027-01-01
+last_verified: 2027-01-01

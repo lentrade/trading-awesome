@@ -1,0 +1,10 @@
+name: RustQuant
+url: https://github.com/avhz/RustQuant
+category: options-derivatives
+description: Rust library for pricing options and calculating Greeks, with analytical models, binomial trees, and Monte Carlo methods.
+scope: Vanilla options and selected exotic contracts; Traditional markets; Research / automation
+api: '[Rust crate docs](https://docs.rs/RustQuant/latest/RustQuant/) · [Instrument models](https://docs.rs/RustQuant_instruments/latest/RustQuant_instruments/) · Py/Go/PHP: —'
+pricing: Free and open source under either [MIT](https://github.com/avhz/RustQuant/blob/main/LICENSE-MIT.md) or [Apache 2.0](https://github.com/avhz/RustQuant/blob/main/LICENSE-APACHE.md).
+repo: https://github.com/avhz/RustQuant
+added: 2027-01-01
+last_verified: 2027-01-01

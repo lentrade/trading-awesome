@@ -1,0 +1,12 @@
+name: 0xArchive
+url: https://0xarchive.io/
+category: crypto-intelligence
+description: Market data service for Hyperliquid and Lighter with REST access and WebSocket replay, including wallet-attributed Hyperliquid L4 and account-attributed Lighter L3 order books.
+scope: Venue-specific order books, trades, funding, open interest, and liquidations; Crypto — spot / on-chain / DeFi; Crypto — derivatives; Research / automation
+api: '[API docs](https://docs.0xarchive.io/) · Py: [official](https://github.com/0xArchiveIO/sdk-python) · TypeScript and Rust: [official SDKs](https://docs.0xarchive.io/sdks) · Go/PHP: direct HTTP'
+pricing: 'Free with one API key: **50,000 credits/month**, **15 requests/s**, 3 concurrent queries, and 30 days of history. WebSocket limits are 2 connections, 10 subscriptions per connection, and 10× standard replay. After the first 30 days of the account, Free history ends yesterday (UTC). Build starts at **$49/month** and unlocks current-day market data, live streams, and the full retained archive. See [limits](https://docs.0xarchive.io/rate-limits) and [pricing](https://0xarchive.io/pricing).'
+repo: https://github.com/0xArchiveIO/sdk-python
+repo_role: sdk
+pypi: oxarchive
+added: 2027-01-01
+last_verified: 2027-01-01
