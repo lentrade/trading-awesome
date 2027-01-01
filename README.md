@@ -1,61 +1,15 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/cover-dark.jpg">
+  <img src="docs/images/cover-light.jpg" alt="" width="1440" height="264">
+</picture>
+
 # Awesome Trading Services, Market Data APIs & Crypto Analytics
 
-![Trading awesome](https://i.postimg.cc/SstfKwXF/trading-awesome-github.jpg)
+Explore **<!-- BEGIN GENERATED:count -->304<!-- END GENERATED:count --> active trading services and open-source tools**. Compare market coverage, APIs, SDKs, and public pricing for algorithmic trading and quantitative research.
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/sindresorhus/awesome)
-[![GitHub stars](https://img.shields.io/github/stars/lentrade/trading-awesome?style=flat-square&logo=github&label=Stars)](https://github.com/lentrade/trading-awesome/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/lentrade/trading-awesome?style=flat-square&logo=github&label=Forks)](https://github.com/lentrade/trading-awesome/forks)
-[![Last commit](https://img.shields.io/github/last-commit/lentrade/trading-awesome?style=flat-square&logo=git&label=Updated)](https://github.com/lentrade/trading-awesome/commits/main)
-[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
-[![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
+**[Browse catalog](#table-of-contents)** · [Quick Start](QUICKSTART.md) · [Compare tools](COMPARISON.md) · [Suggest a resource](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml)
 
-> A curated directory of **<!-- BEGIN GENERATED:count -->304<!-- END GENERATED:count --> trading services and open-source tools** for algorithmic traders, quantitative researchers, developers, and active investors. It covers broker and exchange APIs, stock and forex data, cryptocurrency market data, on-chain analytics, signal intelligence, backtesting, portfolio analytics, AI research, feature engineering, infrastructure, financial visualization, **options and derivatives analytics**, **alternative data**, and **Web3 / DeFi infrastructure**.
-
-Reliable trading infrastructure is a prerequisite for serious research and automation. This list makes it easier to compare **market-data APIs**, **brokerage APIs**, **crypto exchange APIs**, **forex platforms**, and **on-chain analytics tools** without treating fundamentally different products as interchangeable. It is intended as a practical discovery resource—not as an endorsement or a trading recommendation.
-
-Entries are sorted **alphabetically within each category**, and each one records when it was last verified against the provider's site. Inclusion weighs breadth and reliability of data or execution capability, API maturity, developer ecosystem, workflow relevance, distinctive specialization, and public accessibility. Inclusion in the list is deliberately not a claim about market share, investment returns, or the quality of any individual strategy.
-
-Use **Trading Awesome** to compare brokers, data feeds, and analytics services by market coverage, API and SDK availability, and public pricing. For quantitative finance libraries across programming languages, see [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant). For strategy papers, implementation examples, and systematic trading tutorials, see [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading).
-
-## 📚 Supplementary Guides
-
-In addition to the main directory, this repository includes focused guides for specific needs:
-
-| Guide | Who it's for | What it covers |
-|-------|-------------|----------------|
-| [🚀 Quick Start Guide](QUICKSTART.md) | Beginners | Step-by-step paths to your first backtest, paper trade, or data fetch in under 30 minutes |
-| [⚖️ Detailed Comparisons](COMPARISON.md) | Evaluators | Side-by-side matrices across brokers, data APIs, crypto exchanges, backtesters, and more |
-| [❓ FAQ](FAQ.md) | Everyone | Answers to common questions about choosing services, pricing, data quality, security, and legal |
-| [🤝 Contributing](CONTRIBUTING.md) | Contributors | How to propose new entries, update pricing, vendor rules, and the editorial criteria |
-| [🛡️ Security](SECURITY.md) | Everyone | How to report scam, phishing, or hijacked links, and how the list protects itself |
-
----
-
-## Table of Contents
-
-| Section | What it covers |
-| --- | --- |
-| [Recently added](#recently-added) | The newest entries across all sections |
-| [How to use this list](#how-to-use-this-list) | Coverage labels, API and SDK conventions, and pricing caveats |
-| [1. Brokerage, execution & algorithmic trading](#1-brokerage-execution--algorithmic-trading) | Multi-asset brokers, trading platforms, and automation frameworks |
-| [2. Traditional markets, macro & multi-asset data](#2-traditional-markets-macro--multi-asset-data) | Equities, options, futures, forex, fundamentals, macro, and news APIs |
-| [3. Crypto exchange APIs & interoperability](#3-crypto-exchange-apis--interoperability) | Programmatic spot and derivatives execution |
-| [4. Crypto market intelligence & on-chain analytics](#4-crypto-market-intelligence--on-chain-analytics) | On-chain, DeFi, derivatives, social, and wallet intelligence |
-| [5. Charting, research & no-code decision support](#5-charting-research--no-code-decision-support) | Visual research, dashboards, AI analysis, and no-code strategy tools |
-| [6. Signal providers & event intelligence](#6-signal-providers--event-intelligence) | Alerts, news events, sentiment, strategy triggers, and signal routing |
-| [7. Trading infrastructure & event-driven systems](#7-trading-infrastructure--event-driven-systems) | Databases, streams, messaging, metrics, and operational dashboards |
-| [8. Backtesting engines & trading frameworks](#8-backtesting-engines--trading-frameworks) | Research engines, simulation, paper trading, and live deployment frameworks |
-| [9. Portfolio analytics & risk](#9-portfolio-analytics--risk) | Performance reports, allocation, risk models, and portfolio optimization |
-| [10. AI & machine-learning frameworks](#10-ai--machine-learning-frameworks) | Financial ML, reinforcement learning, LLM research, and agent orchestration |
-| [11. Feature engineering & technical analysis](#11-feature-engineering--technical-analysis) | Indicators, time-series features, labeling, and research transformations |
-| [12. Financial visualization](#12-financial-visualization) | Embeddable charts, dashboards, candlesticks, and research graphics |
-| [13. Options, volatility & derivatives analytics](#13-options-volatility--derivatives-analytics) | Options-flow analytics, volatility surfaces, Greeks, and derivatives pricing |
-| [14. Alternative data & external intelligence](#14-alternative-data--external-intelligence) | Satellite, web, credit-card, app, and non-traditional data sources |
-| [15. Web3, DeFi & MEV infrastructure](#15-web3-defi--mev-infrastructure) | DeFi protocols, yield analytics, MEV tools, and smart-contract data |
-| [16. Education, competitions & quant communities](#16-education-competitions--quant-communities) | Learning platforms, research tournaments, strategy databases, academic papers, and [books](#books-on-quantitative-trading) |
-| [Which service should I choose?](#which-service-should-i-choose) | Practical starting points for common trading and research tasks |
-
----
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/sindresorhus/awesome) [![GitHub stars](https://img.shields.io/github/stars/lentrade/trading-awesome?style=flat-square&logo=github&label=Stars)](https://github.com/lentrade/trading-awesome/stargazers)
 
 ## Recently added
 
@@ -74,15 +28,29 @@ In addition to the main directory, this repository includes focused guides for s
 | 2026-12-31 | [GEX Levels API](https://gex-levels.com/api) | [13. Options, volatility & derivatives analytics](#13-options-volatility--derivatives-analytics) |
 <!-- END GENERATED:recent -->
 
-Want to add a service? Use the [submission form](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml); see [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
+## Table of Contents
 
----
+- **Markets & data** · [2. Traditional markets & macro](#2-traditional-markets-macro--multi-asset-data) · [4. Crypto intelligence](#4-crypto-market-intelligence--on-chain-analytics) · [13. Options & volatility](#13-options-volatility--derivatives-analytics) · [14. Alternative data](#14-alternative-data--external-intelligence)
+- **Execution & infrastructure** · [1. Brokers & execution](#1-brokerage-execution--algorithmic-trading) · [3. Crypto exchange APIs](#3-crypto-exchange-apis--interoperability) · [7. Trading infrastructure](#7-trading-infrastructure--event-driven-systems) · [15. Web3, DeFi & MEV](#15-web3-defi--mev-infrastructure)
+- **Research & strategy** · [5. Charting & research](#5-charting-research--no-code-decision-support) · [6. Signals & events](#6-signal-providers--event-intelligence) · [8. Backtesting](#8-backtesting-engines--trading-frameworks) · [9. Portfolio & risk](#9-portfolio-analytics--risk)
+- **Build & learn** · [10. AI & ML](#10-ai--machine-learning-frameworks) · [11. Features & technical analysis](#11-feature-engineering--technical-analysis) · [12. Visualization](#12-financial-visualization) · [16. Education & communities](#16-education-competitions--quant-communities)
+
+[Which service should I choose?](#which-service-should-i-choose) · [Books on quantitative trading](#books-on-quantitative-trading)
+
+## 📚 Supplementary Guides
+
+[FAQ](FAQ.md) for pricing, data quality, and common questions · [Contributing](CONTRIBUTING.md) for submission and editorial rules · [Security](SECURITY.md) for reporting suspicious links
 
 ## How to use this list
 
+Entries are listed alphabetically within each section. The [YAML records](data/entries/) contain the dates each entry was added and verified. For related resources, see [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) for quantitative finance libraries and [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading) for strategy papers, implementations, and tutorials.
+
+<details>
+<summary>API, coverage, and pricing conventions</summary>
+
 Every entry links to the provider's official site. The **API & packages** column always points to public documentation when a public API is available. `Py`, `Go`, and `PHP` link to a GitHub package only when a relevant repository could be identified. Packages marked **community** are not represented as first-party software; validate maintenance, licensing, security, and compatibility before production use.
 
-Each entry is stored as a small YAML file in [`data/entries/`](data/entries/) with the date it was added and last verified; the tables below are generated from those files. Listing is **not** an audit or an endorsement; see [SECURITY.md](SECURITY.md) for safety tips.
+The tables are generated from the YAML records. The [editorial criteria](CONTRIBUTING.md) cover data and execution capabilities, API maturity, workflow relevance, and public accessibility. See the [disclaimer](#disclaimer) and [security guidance](SECURITY.md) before relying on an entry.
 
 | Coverage label | Meaning |
 | --- | --- |
@@ -94,6 +62,8 @@ Each entry is stored as a small YAML file in [`data/entries/`](data/entries/) wi
 | **Research / automation** | Backtesting, charting, analytics, alerts, no-code workflows, or developer infrastructure |
 
 > **Pricing convention.** Prices are public entry prices or plan descriptions reported by providers at the reference date. They may change by region, exchange, data-entitlement, billing interval, user type, and promotional terms. "Custom" or "contact sales" means no reliable public price was found; it does not mean the product is free.
+
+</details>
 
 ---
 
