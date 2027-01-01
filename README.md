@@ -26,9 +26,6 @@
 **31 Dec 2026** · [ta4j](https://github.com/ta4j/ta4j) · [Point72 CSP](https://github.com/Point72/csp) · [OpenAlgo](https://www.openalgo.in/) · [GEX Levels API](https://gex-levels.com/api)
 <!-- END GENERATED:recent -->
 
-<details>
-<summary><strong>Browse all <!-- BEGIN GENERATED:category-count:summary -->16<!-- END GENERATED:category-count:summary --> categories</strong></summary>
-
 ## Table of Contents
 
 <!-- BEGIN GENERATED:contents -->
@@ -46,8 +43,6 @@
 <!-- END GENERATED:contents -->
 
 [Books on quantitative trading](#books-on-quantitative-trading) · [Which service should I choose?](#which-service-should-i-choose)
-
-</details>
 
 ## 📚 Supplementary Guides
 
