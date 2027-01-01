@@ -1,4 +1,4 @@
-# Sections of the list. `number` and `title` must match the README headings.
+# `number` and `title` generate the README headings, their anchors and the CSV category labels.
 # The compact contents use `group` and `short_title` without changing those headings.
 - id: brokerage
   number: 1

@@ -85,6 +85,12 @@ def render_contents(categories: list[Category], active: list[Entry]) -> str:
     return "\n\n".join(f"**{group}**<br>\n{' · '.join(links)}" for group, links in groups.items())
 
 
+def render_heading(category: Category) -> str:
+    # GitHub centers the permalink vertically. A leading break keeps the first
+    # of two lines below the sticky README bar without changing the fragment.
+    return f"## <br>{category.heading}"
+
+
 def csv_text(value: str) -> str:
     """Keep Markdown link labels and prevent formula evaluation in spreadsheet readers."""
     text = LINK_RE.sub(r"\1", value).replace("**", "").replace("`", "").strip()
@@ -119,10 +125,10 @@ def render(readme: str, entries: list[Entry], categories: list[Category]) -> str
         key = match.group("key")
         seen.add(key)
         kind, _, arg = key.partition(":")
-        if kind == "table":
+        if kind in {"heading", "table"}:
             if arg not in by_id:
                 raise SystemExit(f"README marker refers to unknown category '{arg}'")
-            body = render_table(by_category[arg])
+            body = render_heading(by_id[arg]) if kind == "heading" else render_table(by_category[arg])
         elif key == "count":
             return f"{match.group(1)}{len(active)}{match.group(4)}"
         elif key == "category-count":
