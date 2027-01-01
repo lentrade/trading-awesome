@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/cover-dark.jpg">
-  <img src="docs/images/cover-light.jpg" alt="" width="1440" height="264">
+  <img src="docs/images/cover-light.jpg" alt="" width="1440">
 </picture>
 
 # Awesome Trading Services, Market Data APIs & Crypto Analytics
