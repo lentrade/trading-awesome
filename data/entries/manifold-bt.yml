@@ -1,0 +1,11 @@
+name: Manifold-BT
+url: https://www.manifoldbt.com/
+category: backtesting
+description: Python backtesting library with a Rust simulation engine, parameter sweeps, and configurable execution models.
+scope: Multi-asset strategy research, from bar-based simulation to order book replay; Traditional markets; Crypto — derivatives; Research / automation
+api: '[Python API docs](https://www.manifoldbt.com/documentation) · Py: [official package](https://pypi.org/project/manifoldbt/) · Go/PHP: —'
+pricing: 'Community includes unlimited single backtests at one-minute resolution or coarser. The Researcher tier adds L2/L3 order book simulation and queue-position modeling. The Python interface is open source under Apache 2.0. The compiled Rust core is closed source and distributed under a [separate engine license](https://github.com/manifoldbt/manifoldbt/blob/master/LICENSE-ENGINE). See the [plan comparison](https://github.com/manifoldbt/manifoldbt#community-pro-researcher-and-firm).'
+repo: https://github.com/manifoldbt/manifoldbt
+pypi: manifoldbt
+added: 2027-01-01
+last_verified: 2027-01-01

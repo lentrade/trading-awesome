@@ -1,0 +1,10 @@
+name: Edge GEX Lab
+url: https://github.com/simonro/Edge-GEX-Lab
+category: options-derivatives
+description: Local dashboard that models option gamma exposure by strike and displays gamma flips, call and put walls, and heatmaps.
+scope: SPY, QQQ, SPX, NDX, and U.S. stocks with listed options; Traditional markets; Research / automation
+api: '[Setup and data sources](https://github.com/simonro/Edge-GEX-Lab#data-sources) · Local browser dashboard powered by Python'
+pricing: 'Free under the [MIT license](https://github.com/simonro/Edge-GEX-Lab/blob/main/LICENSE). Market data requires your own Alpaca API keys. Alpaca Free uses a 15-minute-delayed indicative options feed, and NDX requires a Schwab brokerage account and developer app.'
+repo: https://github.com/simonro/Edge-GEX-Lab
+added: 2027-01-01
+last_verified: 2027-01-01
