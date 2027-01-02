@@ -1,9 +1,10 @@
 name: Squelch
 url: https://squelchalerts.com/
 category: signals
-description: 'Telegram bot that alerts on statistically confirmed crypto signals: funding-rate z-score extremes, sized exchange whale flow, news catalysts confirmed by price reaction, and GoPlus-screened meme-coin/token-risk flags.'
-scope: Crypto — derivatives; Crypto — spot / on-chain / DeFi; Research / automation
+description: 'Web app and Telegram bot that send alerts on chosen coins and large stocks: sharp price moves, whale transfers, funding-rate extremes, open-interest spikes, liquidations and new exchange listings.'
+scope: Crypto — derivatives; Crypto — spot / on-chain / DeFi; Traditional markets; Research / automation
 api: 'No public API identified · Py/Go/PHP: —'
-pricing: $19/month flat subscription; 24-hour free trial; see [official site](https://squelchalerts.com/).
+pricing: $19 for 30 days, paid in crypto; 24-hour free trial; see [official site](https://squelchalerts.com/).
+affiliation: vendor
 added: 2026-09-11
-last_verified: 2026-09-11
+last_verified: 2027-01-02
