@@ -1,0 +1,12 @@
+name: Xanguard
+url: https://xanguard.tech/
+category: signals
+description: Monitors public X (Twitter) accounts for new and deleted posts, profile edits, follows and unfollows, and extracts text from images using OCR.
+scope: Social media events for crypto, prediction markets and equities; Research / automation
+api: '[API docs](https://docs.xanguard.tech/b2b/) · [OpenAPI](https://docs.xanguard.tech/openapi.json) · Py: [official](https://github.com/xanguard-tech/xanguard-sdk-py) · Go: [official](https://github.com/xanguard-tech/xanguard-sdk-go) · PHP: — · JS: [official](https://github.com/xanguard-tech/xanguard-sdk-js) · Rust: [official](https://github.com/xanguard-tech/xanguard-sdk-rs) · [MCP server](https://github.com/xanguard-tech/xanguard-mcp-server)'
+pricing: 'Free Telegram alerts for one X account. The [B2B plan](https://xanguard.tech/b2b/pricing/) includes WebSocket streaming and basic REST access for 10 accounts at **$49 per 30 days**. [REST Data](https://docs.xanguard.tech/b2b/rest/#rest-data) starts at **$149 per 30 days** for 15 million credits. [Payment in SOL](https://xanguard.tech/pricing/).'
+repo: https://github.com/xanguard-tech/xanguard-mcp-server
+repo_role: sdk
+affiliation: vendor
+added: 2027-01-02
+last_verified: 2027-01-02

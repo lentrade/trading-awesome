@@ -6,7 +6,7 @@
 
 # Awesome Trading
 
-**<!-- BEGIN GENERATED:count -->304<!-- END GENERATED:count --> tools in <!-- BEGIN GENERATED:category-count -->16<!-- END GENERATED:category-count --> categories.** Compare trading services, market data APIs and crypto analytics by coverage, SDKs and pricing.
+**<!-- BEGIN GENERATED:count -->305<!-- END GENERATED:count --> tools in <!-- BEGIN GENERATED:category-count -->16<!-- END GENERATED:category-count --> categories.** Compare trading services, market data APIs and crypto analytics by coverage, SDKs and pricing.
 
 **[Search catalog (CSV)](data/catalog.csv)** · [Browse categories](#table-of-contents) · [Compare tools](COMPARISON.md) · [Suggest a resource](https://github.com/lentrade/trading-awesome/issues/new?template=new-entry.yml)
 
@@ -21,9 +21,11 @@
 ## Recently added
 
 <!-- BEGIN GENERATED:recent -->
+**2 Jan 2027** · [Xanguard](https://xanguard.tech/)
+
 **1 Jan 2027** · [RustQuant](https://github.com/avhz/RustQuant) · [OpenPineScript](https://github.com/be-thomas/OpenPineScript) · [Manifold-BT](https://www.manifoldbt.com/) · [GS Quant](https://github.com/goldmansachs/gs-quant) · [Edge GEX Lab](https://github.com/simonro/Edge-GEX-Lab) · [0xArchive](https://0xarchive.io/)
 
-**31 Dec 2026** · [ta4j](https://github.com/ta4j/ta4j) · [Point72 CSP](https://github.com/Point72/csp) · [OpenAlgo](https://www.openalgo.in/) · [GEX Levels API](https://gex-levels.com/api)
+**31 Dec 2026** · [ta4j](https://github.com/ta4j/ta4j) · [Point72 CSP](https://github.com/Point72/csp) · [OpenAlgo](https://www.openalgo.in/)
 <!-- END GENERATED:recent -->
 
 ## Table of Contents
@@ -36,7 +38,7 @@
 [Markets & macro](#2-traditional-markets-macro--multi-asset-data) (44) · [Crypto data](#4-crypto-market-intelligence--on-chain-analytics) (33) · [Derivatives](#13-options-volatility--derivatives-analytics) (17) · [Alternative data](#14-alternative-data--external-intelligence) (15)
 
 **Research & strategy**<br>
-[Charting](#5-charting-research--no-code-decision-support) (22) · [Signals](#6-signal-providers--event-intelligence) (16) · [Backtesting](#8-backtesting-engines--trading-frameworks) (16) · [Portfolio & risk](#9-portfolio-analytics--risk) (20)
+[Charting](#5-charting-research--no-code-decision-support) (22) · [Signals](#6-signal-providers--event-intelligence) (17) · [Backtesting](#8-backtesting-engines--trading-frameworks) (16) · [Portfolio & risk](#9-portfolio-analytics--risk) (20)
 
 **Build & learn**<br>
 [AI & ML](#10-ai--machine-learning-frameworks) (18) · [Technical analysis](#11-feature-engineering--technical-analysis) (14) · [Visualization](#12-financial-visualization) (10) · [Education](#16-education-competitions--quant-communities) (17)
@@ -297,6 +299,7 @@ A signal is an input to a decision process, not a promise of profit. This sectio
 | **[Stocktwits](https://stocktwits.com/)** | Social network for traders with cashtag-tagged streams and trending-ticker rankings. | Traditional markets; crypto; social sentiment | API not accepting new registrations ([developer page](https://api.stocktwits.com/developers)) | Free web access; the public API is closed to new sign-ups. |
 | **[TrendSpider](https://trendspider.com/)** | Technical-analysis workspace with scanners, multi-factor alerts, strategy testing, cloud strategy bots, and outbound webhooks. | Traditional markets; Forex / FX; crypto; Research / automation | [Webhook docs](https://help.trendspider.com/articles/webhooks) · No general market-data API identified | Paid subscriptions; plan limits govern alerts, bots, data, and webhook availability. |
 | **[Trifecta Fear Gauge](https://trifectasignals.com/fear-gauge)** | Daily close-based U.S. stock market fear/greed gauge (0–100) built from six components, including momentum, volatility, breadth, and safe-haven demand; published as a keyless JSON and RSS feed with daily history since 2020. | U.S. equities market sentiment; Traditional markets; Research / automation | [API docs](https://github.com/trifectasignals/fear-gauge-feed) | Free; no API key or sign-up required. |
+| **[Xanguard](https://xanguard.tech/)** | Monitors public X (Twitter) accounts for new and deleted posts, profile edits, follows and unfollows, and extracts text from images using OCR. | Social media events for crypto, prediction markets and equities; Research / automation | [API docs](https://docs.xanguard.tech/b2b/) · [OpenAPI](https://docs.xanguard.tech/openapi.json) · Py: [official](https://github.com/xanguard-tech/xanguard-sdk-py) · Go: [official](https://github.com/xanguard-tech/xanguard-sdk-go) · JS: [official](https://github.com/xanguard-tech/xanguard-sdk-js) · Rust: [official](https://github.com/xanguard-tech/xanguard-sdk-rs) · [MCP server](https://github.com/xanguard-tech/xanguard-mcp-server) | Free Telegram alerts for one X account. The [B2B plan](https://xanguard.tech/b2b/pricing/) includes WebSocket streaming and basic REST access for 10 accounts at **$49 per 30 days**. [REST Data](https://docs.xanguard.tech/b2b/rest/#rest-data) starts at **$149 per 30 days** for 15 million credits. [Payment in SOL](https://xanguard.tech/pricing/). |
 <!-- END GENERATED:table:signals -->
 
 [↑ Back to contents](#table-of-contents)
