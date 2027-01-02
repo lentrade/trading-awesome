@@ -1,0 +1,11 @@
+name: QuantJourney Backtester
+url: https://backtester.quantjourney.cloud
+category: backtesting
+description: Python framework for backtesting multi-asset portfolios with position weights, individual orders, transaction costs and walk-forward validation.
+scope: Traditional markets; Research / automation
+api: 'No public API identified · Py: [official](https://github.com/QuantJourneyOrg/quantjourney-bt) · Go: — · PHP: —'
+pricing: Open source.
+repo: https://github.com/QuantJourneyOrg/quantjourney-bt
+affiliation: vendor
+added: 2027-01-02
+last_verified: 2027-01-02
