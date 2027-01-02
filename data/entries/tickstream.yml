@@ -1,0 +1,10 @@
+name: tickstream
+url: https://tick-stream.xyz/
+category: market-data
+description: REST and WebSocket API for CME, CBOT, NYMEX and COMEX futures ticks and order book depth, U.S. options chains and dealer gamma levels, with Python, Node, Go and Rust clients.
+scope: CME Group futures / U.S. options; Traditional markets
+api: '[API docs](https://tick-stream.xyz/docs) · Py: [official](https://github.com/Alx90s/tickstream-python) · Go: [official](https://github.com/Alx90s/tickstream-go) · PHP: — · [MCP](https://github.com/Alx90s/tickstream-mcp)'
+pricing: Free tier with 15-minute-delayed data; paid plans start at **$29/month**; see [official pricing](https://tick-stream.xyz/pricing).
+affiliation: vendor
+added: 2027-01-02
+last_verified: 2027-01-02
