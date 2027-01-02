@@ -617,9 +617,7 @@ Quantitative finance is a field where skill development, peer review, and reprod
 
 [↑ Back to contents](#table-of-contents)
 
----
-
-## Which service should I choose?
+## <br>Which service should I choose?
 
 There is no universal "best" service. Start with the narrowest tool that satisfies the actual workflow, then verify licensing, latency, geography, history depth, and operational limits. This matrix is a practical first stop, not a substitute for a proof of concept.
 
